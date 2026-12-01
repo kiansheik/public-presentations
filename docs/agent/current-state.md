@@ -1,8 +1,23 @@
 # Current State
 
-Last updated: 2026-08-26
+Last updated: 2026-12-01
 
-This is a Slidev repository for public presentations. The active deck lives under `decks/`; older starter decks still live at the repository root.
+## December 2026 delivery
+
+Four complete Yale/USP decks, PDFs, and presenter notes are on branch `codex/yale-usp-presentations-20261201`. Start with [DECEMBER_2026.md](../../DECEMBER_2026.md), [SOURCE_MAP.md](../../SOURCE_MAP.md), and [REVIEW.md](../../REVIEW.md). The author confirmed the November 14 manuscript as submitted and the UnB deck as the prior Chorus base. No dissertation edits were made.
+
+- Portuguese teaching: 21 slides, with interaction and optional activities for all three December 7 classes.
+- Historical linguistics: 29 slides, about 44 minutes of core material plus optional examples.
+- Chorus: 17 slides, comprising 14 discussion-support slides and three optional source/reference slides; separate short Beinecke speaking notes reuse this deck.
+- USP qualification: 29 slides, comprising 23 core and six supplements, with a 25–30-minute route, a shorter route, and a separate preparation document.
+
+The shared system uses `shared/december-2026/decks.json`, canonical examples, two Vue components, bundled Charis fonts, and scoped `styles/december-2026.css`. All six active decks build through `npm run build`. New exports and extracted notes are tracked in `deliverables/december-2026/`; temporary renders and web build output are not tracked.
+
+Final checks passed: all six web builds, all four PDF exports, 96 slides with 96 notes, all-page PDF rendering/visual review, and 96-slide DOM geometry/image/markup checks with no flags. The fresh grammar replay passed 42 output checks and five structural/annotation comparisons, without implying independent linguistic adjudication. See [verification](../../notes/december-2026/VERIFICATION.md) and the [handoff](session-handoffs/2026-12-01-yale-usp-presentations.md). No publishing or organizer communication was performed.
+
+## Earlier state and verification history
+
+This is a Slidev repository for public presentations. Active decks live under `decks/`; older starter decks still live at the repository root. The following dated entries preserve earlier work; the December section above describes the new delivery.
 
 Current decks:
 

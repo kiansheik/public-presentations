@@ -1,5 +1,5 @@
 import { spawnSync } from "node:child_process";
-import { mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -11,6 +11,7 @@ const slidevBin = fileURLToPath(
 );
 
 const decks = [
+  ...JSON.parse(readFileSync("shared/december-2026/decks.json", "utf8")),
   {
     file: "decks/oficina-unb.md",
     slug: "oficina-unb",

@@ -1,0 +1,38 @@
+@font-face{font-family:Charis;src:url('../public/assets/december-2026/fonts/CharisSIL-Regular.ttf')}
+@font-face{font-family:Charis;src:url('../public/assets/december-2026/fonts/CharisSIL-Bold.ttf');font-weight:700}
+@font-face{font-family:Charis;src:url('../public/assets/december-2026/fonts/CharisSIL-Italic.ttf');font-style:italic}
+.slidev-layout.dec26{background:#f8f5ee;color:#203b46;font-family:Charis,Georgia,serif;padding:48px 64px 54px;font-size:27px;line-height:1.34;border-top:8px solid #176a70}
+.dec26 h1,.dec26 h2,.dec26 h3{font-family:Charis,Georgia,serif;font-weight:700;color:#203b46;line-height:1.13}
+.dec26 h1{font-size:43px;margin:0 0 28px;max-width:1060px}
+.dec26 h2{font-size:31px;margin:20px 0 12px}.dec26 h3{font-size:26px;margin:12px 0}
+.dec26 p{margin:14px 0;line-height:1.34}.dec26 li{margin:13px 0;line-height:1.34}.dec26 ul,.dec26 ol{padding-left:1.1em}
+.dec26 strong{color:#176a70;font-weight:700}.dec26 a{color:#176a70;text-decoration:underline;text-underline-offset:3px}
+.dec26 .kicker{font-family:Arial,sans-serif;color:#8e4933;font-size:18px;letter-spacing:.09em;text-transform:uppercase;margin:0 0 18px}
+.dec26 .large{font-size:39px;line-height:1.3;margin:25px 0}.dec26 .lead{font-size:32px;max-width:950px}
+.dec26 .source{font-family:Arial,sans-serif;font-size:17px;line-height:1.35;color:#52636a;margin:24px 0 0}
+.dec26 .cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.dec26 .cols>*{min-width:0}.dec26 .cols p:first-child{margin-top:0}
+.dec26 img{max-width:100%;object-fit:contain;max-height:400px}
+.dec26 .facsimile{width:100%;height:180px;object-fit:contain;background:white}
+.dec26 blockquote{border-left:4px solid #b27b48;padding:8px 0 8px 24px;font-size:30px;line-height:1.3;background:transparent;margin:18px 0}
+.dec26 table{width:100%;border-collapse:collapse;font-size:24px;margin:15px 0}
+.dec26 th{color:#176a70;font-weight:700;text-align:left;border-bottom:2px solid #b5c4c2;padding:9px 12px}
+.dec26 td{padding:12px;border-bottom:1px solid #d3d7cf;vertical-align:top}
+.dec26 code{font-size:.85em;color:#234d56;background:#e8ece6;padding:2px 5px;overflow-wrap:anywhere}
+.dec26 pre{font-size:22px!important;line-height:1.45!important;padding:24px!important;border:1px solid #d3d7cf;background:#edf0ea!important}
+.dec26 pre code{background:none;padding:0;white-space:pre-wrap}
+.dec26 .example{margin:18px 0}.dec26 .example .form{font-size:36px;font-style:italic;margin:12px 0}
+.dec26 .example .gloss{font-family:Arial,sans-serif;font-size:21px;letter-spacing:.02em}.dec26 .example .translation{font-size:27px}
+.dec26 .example .label{font-size:18px;color:#8e4933;font-family:Arial,sans-serif}
+.dec26 .example-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.dec26 .process{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:45px 0;font-size:27px}
+.dec26 .process .arrow{color:#b27b48;font-size:38px}
+.dec26 .small{font-size:23px}.dec26 .optional{color:#8e4933;font-size:19px}
+.dec26 .cover{padding-top:55px}.dec26 .cover h1{font-size:56px;max-width:1000px;line-height:1.12;margin-bottom:30px}
+.dec26 .cover .subtitle{font-size:30px}.dec26 .cover .byline{font-family:Arial,sans-serif;font-size:22px;margin-top:55px}
+.dec26 .discussion{font-size:32px;border-left:4px solid #b27b48;padding-left:25px;margin:32px 0}
+/* Older decks and the default theme also define these generic names. */
+.slidev-layout.dec26 p,.slidev-layout.dec26 h1+p{opacity:1}
+.slidev-layout.dec26 .subtitle,.slidev-layout.dec26 .translation{color:#203b46;opacity:1;text-shadow:none}
+.slidev-layout.dec26 .example .translation{font-size:27px!important;font-family:Charis,Georgia,serif;color:#203b46!important;opacity:1!important}
+.slidev-layout.dec26 .cover .subtitle{font-size:30px}

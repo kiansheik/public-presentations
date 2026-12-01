@@ -1,0 +1,61 @@
+# Delivery verification
+
+1 December 2026. This record describes the delivered files, not advisor, institutional, community, or classroom approval. Exact source/PDF hashes and page counts are in [the artifact manifest](../../deliverables/december-2026/qa/manifest.json).
+
+## Final artifacts and checks
+
+| Deck | Slides / PDF pages | Notes | Visual inspection |
+|---|---:|---:|---|
+| Portuguese classes | 21 | 21 | Every page rendered and reviewed; changed pages rechecked |
+| Historical linguistics | 29 | 29 | Every final page rendered at 1400 pixels and reviewed in eight contact sheets |
+| Chorus discussion | 17 | 17 | Every page rendered and reviewed; changed pages rechecked |
+| USP qualification | 29 | 29 | Every page rendered and reviewed; delivered changes and dense pages rechecked |
+
+- `npm run build` passed for all six active decks, including UnB and ENAPOL. The existing deck sources were preserved.
+- `node scripts/december-2026.mjs pdf` exported all four complete PDFs. Qualification was exported again after its final cover/font adjustment.
+- `node scripts/december-2026.mjs notes` generated one note section per slide; the installed Slidev parser confirms 96 slides and no missing notes.
+- `node scripts/check-december-layout.mjs` passed on the final sources: 96 slides, zero geometry flags, zero broken images, and zero escaped markup blocks. Its full results are in [layout.json](../../deliverables/december-2026/qa/layout.json).
+- Poppler rendered all PDF pages. Visual review covered text fit, contrast, source-image use, diacritics, tables, code, citations, and optional/reference slides. [A/C report](visual-review-ac.md) and [D report](qualification-visual-review.md) retain the observations and final PDF hashes.
+- Final staged `git diff --cached --check` passed after normalizing Markdown hard-break syntax and license line endings. No dependency or lockfile changes were needed.
+
+No Playwright screenshots were taken. Chromium supplied PDF export and DOM checks; visual inspection used PDF page renderings. The DOM check is a bounds/image/markup check and does not by itself establish legibility or detect every possible overlap.
+
+## Scientific and source verification
+
+The author confirmed the November 14 manuscript (609 pages) as the submitted qualification version and the UnB deck as the prior Chorus base. The manuscript PDF hash is recorded in [SOURCE_MAP.md](../../SOURCE_MAP.md). The dissertation was not edited.
+
+The live grammar replay was run from the LaTeX repository with:
+
+```sh
+python3 scripts/qualification/finbow_prayer_probe.py --label current-2026-12-01 --report /Users/kian/code/public-presentations/shared/december-2026/runtime-replay.json
+```
+
+It passed 42 specified output checks and five structural/annotation comparisons. The saved report contains the actual imported-file hashes and annotations. The separate command `python3 scripts/december-demo.py --output shared/december-2026/demo-output.json` reproduced the two displayed father forms. This checks computation, not independent historical correctness. The 160-pair manuscript inventory remains a separate dated object.
+
+The orchestrator read the relevant Bowern 2015 and 2016 publications; exact sections, links, and limits are in [sources-historical.md](sources-historical.md). An inaccessible related paper was not treated as read. The Chorus audit inspected the 1620 Relación f. 59r and 1619 Tragicomedia ff. 10r–10v, preserving their differing readings. Exact Beinecke Copia contents remain unverified. The qualification source audit checked the programme-specific rules but found no prescribed oral duration.
+
+## Review dispositions
+
+The original [editorial](review-historical.md) and [scientific](review-scientific.md) reports are retained. Their draft slide numbers predate the added historical-deck inventory slide.
+
+| Finding | Delivered correction |
+|---|---|
+| B-R01 / BS02 | Added the full Finbow 2022 reference and distinguished its UnB provenance from the manuscript's Finbow 2025 citation. |
+| B-R02 | Changed the comparison title to “Two printed versions of the prayer opening.” |
+| B-R03 | Added Bowern 2016 §4.2 to the source-data discussion. |
+| BS01 | Distinguished currently implemented generation from broader future controlled-generation experiments and evaluation. |
+| BS03 | Standardized Ranta's article title as “Grammatical Framework.” |
+| Suggested empirical baseline | Added the dated 160-pair inventory, with location gaps and no coverage percentage. Core timing is now about 44 minutes. |
+| Suggested extra Ave Maria segmentation | Kept the orienting phrase gloss and explicit category/participant uncertainty; deeper segmentation is available in the manuscript and optional discussion. No new adjudication was invented. |
+| AV01 | Overrode inherited translation styling with dark, full-sized text; rechecked affected PDFs. |
+| CV01 | Added a literal close crop of the 1619 chorus for C8; retained wider page context in optional material. |
+| A19 caption | Explicitly marked the lesson date as unverified. |
+| D layout and source locators | Increased lower margins on slides 5/12, shortened slide 19's heading, made `.eval()` explicit, and corrected manuscript section locators. |
+
+The final B review found no visible clipping, contrast, glyph, or source-image failure. UI overview images illustrate organization; small interface text is not assigned as collective reading. The two source openings have separate labels, and close-reading text is supplied at slide size. The core argument proceeds from a source passage through nominal/vocative and patient examples to structural alternatives, evaluation, and methodological discussion.
+
+## Failures corrected and limits
+
+Initial local browser launches were blocked by macOS sandbox port/Chromium restrictions; the authorized escalated exports and DOM check passed. An early shared-footer property typo prevented rendering and was corrected before final export. The checker was corrected to use Slidev's print query, require nonzero slides, and disregard only its expected wake-lock permission warning. Initial pale translation styling and the small Chorus spread were repaired and reinspected. A missing `await` in an exploratory parser call was corrected; the final parser check passed. The first staged diff check identified Markdown hard-break spaces, one CSS trailing space, and the copied license's CRLF endings. These were normalized without changing text or layout. After regeneration, all 29 qualification pages were pixel-identical to the reviewed export; all six builds and the full DOM check passed again.
+
+PDFs are usable offline, with public media links for optional playback. No live video playback, room-audio check, classroom food approval, full corpus refresh, new Studio acceptance test, timed human rehearsal, deployment, or repository push is claimed. Remaining decisions and research questions are in [REVIEW.md](../../REVIEW.md); the preparation guide supplies rehearsal routes and 14 committee questions with evidence-based responses.

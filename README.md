@@ -1,5 +1,9 @@
 # Public Presentations
 
+## December 2026 Yale and USP presentations
+
+The four complete December decks, PDFs, shared examples, presenter notes, classroom handouts, and qualification preparation guide are indexed in [DECEMBER_2026.md](DECEMBER_2026.md). See [SOURCE_MAP.md](SOURCE_MAP.md) for provenance and [REVIEW.md](REVIEW.md) for the remaining author decisions.
+
 Repositório de apresentações públicas em Slidev. A ideia é manter cada apresentação como um deck editável, com textos em Markdown/HTML, estilos versionados e imagens locais em `public/assets/`.
 
 O deck principal atual é [decks/oficina-unb.md](./decks/oficina-unb.md), uma recriação editável da oficina UnB a partir dos arquivos exportados do Google Slides. O texto continua em Markdown/HTML editável, e as imagens são assets locais extraídos do PPTX.

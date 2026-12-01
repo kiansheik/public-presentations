@@ -1,0 +1,46 @@
+{
+  "scope": "Two controlled outputs; not corpus-wide validation",
+  "results": [
+    {
+      "analysis": "possessed nominal",
+      "surface": "oré ruba",
+      "annotated": "oré[POSSESSIVE_PRONOUN:1ppe] r[PLURIFORM_PREFIX:R]ub[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+    },
+    {
+      "analysis": "vocative",
+      "surface": "oré rub",
+      "annotated": "oré[POSSESSIVE_PRONOUN:1ppe] r[PLURIFORM_PREFIX:R]ub[ROOT][VOCATIVE]"
+    }
+  ],
+  "imported_sha256": {
+    "pydicate/pydicate/__init__.py": "11894129d8b61ab621ea344e0ba816db2c2ed2c45c562c21c51820adeba242d7",
+    "pydicate/pydicate/dbexplorer.py": "5e9e7730b16aeda0b2f7355019bed6e1f111a017ce3669e2a1a1266a896df71f",
+    "pydicate/pydicate/lang/__init__.py": "5cd14681bf5858fb22a8c0f0ed847831ff5f11f2aeec5fbc3db01bb07fd3ce39",
+    "pydicate/pydicate/lang/tupilang/__init__.py": "ca7960b4ad419f6d28a3b088352bb2855cb52d40ed46743429aaaf4151d882b7",
+    "pydicate/pydicate/lang/tupilang/nouns.py": "2dcca3711e6ebbb73fde8e4012e5c6c32c5da68ed0822953b6363a7c62d86352",
+    "pydicate/pydicate/lang/tupilang/pos/__init__.py": "b4b38719d6e5f3a28aa123bc76c2d584b06830ec0362b11f468b855e77710aaa",
+    "pydicate/pydicate/lang/tupilang/pos/adverb.py": "6d135d785599414a36ec11c46208fad1f5cc50ce8bbe94fa8342a06094004347",
+    "pydicate/pydicate/lang/tupilang/pos/copula.py": "bbdae45020489b6afc140f9fc9fe96112c494e189448f595b60a3e4914437377",
+    "pydicate/pydicate/lang/tupilang/pos/deadverbal.py": "3c5df2c842d5b73c997d04831d369da3b06ce38fc2bcc209ff1de14bd8838c1e",
+    "pydicate/pydicate/lang/tupilang/pos/demonstrative.py": "101dc3052a5b641af78f8627b9082d693d5d38c8eef3b6b068c8fd511aecdc47",
+    "pydicate/pydicate/lang/tupilang/pos/deverbal.py": "6cf82be956b3be126c31173efbc51c23fee7cfb7a0373fed9ddc400096ce7fd3",
+    "pydicate/pydicate/lang/tupilang/pos/interjection.py": "c635c43133586f83ccfcf27025b347a6c794fbba0cbb6bf5d1db814644956c46",
+    "pydicate/pydicate/lang/tupilang/pos/noun.py": "90a88c6493b74659ac46ed967b876ed785a45436184331b6cce9aaa20a428707",
+    "pydicate/pydicate/lang/tupilang/pos/number.py": "04eb5976e01ced0057131cbe89471759eee313d29bef01b53674cc7a8af7bd12",
+    "pydicate/pydicate/lang/tupilang/pos/particle.py": "4cbddd64c98fee4a5f53a53f4ba1b15859157153f30bfc78a294e031d74abd35",
+    "pydicate/pydicate/lang/tupilang/pos/postposition.py": "7c64f28c73852bddfe5fa74e7b8228901ca45fa17753f126138d5e5dbaa43e28",
+    "pydicate/pydicate/lang/tupilang/pos/suffix.py": "d6d15f0f17230ae7329ae25a2d3d0f3344e57f1161fb39e14e1310ff7c4d2c85",
+    "pydicate/pydicate/lang/tupilang/pos/verb.py": "e9d2b34e7aeb87b7c16dbc24dcd85f74de4506af98b77e64f382fd6e75875ff5",
+    "pydicate/pydicate/lang/tupilang/pos/y_fix.py": "b8f96cbb6c7172e349a6c7ffdf54b5f47919176589c467cdcb633c7d9a711dc2",
+    "pydicate/pydicate/predicate.py": "30779a8d1ef13f230e17a1586e11b7f6dd84ec127480f4f980aef47dbb75883c",
+    "pydicate/pydicate/trackable.py": "fb0820157c5ffe04ecc5f892553b69adb50819c6ea4c0192556f3c341d3bad73",
+    "tupi/tupi/__init__.py": "be9ca184cd7b57157ce62945e5ee95a0362a2cc9059ae3d4b4b9a869100d69c2",
+    "tupi/tupi/annotated_string.py": "672694e2c28809903b102fdbf0b90bded598e2d955474b37a526b95daab100a5",
+    "tupi/tupi/emit.py": "893a2bce1d7f6e181c8e95a467178bff24949bc2e807fbd355201de651c1f774",
+    "tupi/tupi/irregverb.py": "24dd6b0ae5d1823363599922ecce726960dbc1b6efe5aa379d0263982412b4cc",
+    "tupi/tupi/noun.py": "b9926920bfacda453d3f88015452f0dcf4014a2e02c9afe0f6b4c41fcf68e774",
+    "tupi/tupi/orth.py": "c5dc683c5c4197d4fb475fa807f5f81f4adbe035040ddbbf4b4ba13f856b9222",
+    "tupi/tupi/tupi.py": "5222de5ea859ce69c489907f3da6130c70e1536ff18262551042f93c764a3033",
+    "tupi/tupi/verb.py": "504a461bca2bfc33c82b4ab2531c58a0faafda2b27f0ab32edf414e9943b22df"
+  }
+}

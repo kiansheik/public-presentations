@@ -1,0 +1,23 @@
+{
+  "my-father": {
+    "label": {"en":"Normalized forms following the manuscript", "pt":"Formas normalizadas conforme o relatório"},
+    "rows":[
+      {"form":"xe ruba", "gloss":"xe=r-ub-a · 1SG.NA=R-father-REF", "translation":{"en":"my father", "pt":"meu pai"}},
+      {"form":"xe rub", "gloss":"xe=r-ub · 1SG.NA=R-father [VOC]", "translation":{"en":"my father!", "pt":"meu pai!"}}
+    ],
+    "source":{"en":"Anchieta 1595, ch. IV, ff. 8r–8v (recto misnumbered 9); normalized contrast. R = relational form; REF = referential ending; VOC = vocative use.","pt":"Anchieta 1595, cap. IV, ff. 8r–8v (recto numerado 9); contraste normalizado. R = forma relacional; REF = terminação referencial; VOC = vocativo."}
+  },
+  "father": {
+    "label":{"en":"Normalized analytical forms", "pt":"Formas analíticas normalizadas"},
+    "rows":[
+      {"form":"oré ruba", "gloss":"oré=r-ub-a · 1PL.EXCL.NA=R-father-REF", "translation":{"en":"our father", "pt":"nosso pai"}},
+      {"form":"oré rub", "gloss":"oré=r-ub · 1PL.EXCL.NA=R-father [VOC]", "translation":{"en":"our Father!", "pt":"nosso Pai!"}}
+    ],
+    "source":{"en":"Araújo 1686, p. 1, attests the invocation; Anchieta 1595, ch. IV, ff. 8r–8v, supports the contrast. NA = non-active; R = relational; REF = referential; VOC = vocative.","pt":"Araújo 1686, p. 1, atesta a invocação; Anchieta 1595, cap. IV, ff. 8r–8v, fundamenta o contraste. NA = não ativo; R = relacional; REF = referencial; VOC = vocativo."}
+  },
+  "invocation": {
+    "label":{"en":"Normalized source-order analysis", "pt":"Análise normalizada na ordem da fonte"},
+    "rows":[{"form":"oré rub ybakype tekoar", "gloss":"our Father! · resident in heaven!", "translation":{"en":"Our Father, who art in heaven", "pt":"Pai nosso, que estais no céu"}}, {"form":"imoetepyramo nde rera toîkó", "gloss":"as honored · your name · may it be", "translation":{"en":"hallowed be thy name", "pt":"santificado seja o vosso nome"}}],
+    "source":{"en":"Araújo 1686, p. 1. Orienting phrase glosses and conventional prayer translation; morphological analysis is developed separately.","pt":"Araújo 1686, p. 1. Glosas de orientação e tradução convencional da oração; a análise morfológica é desenvolvida separadamente."}
+  }
+}

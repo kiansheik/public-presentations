@@ -1,5 +1,16 @@
 # Repo Map
 
+## December 2026 Yale and USP decks
+
+- [DECEMBER_2026.md](../../DECEMBER_2026.md) is the entry point for the four decks, final PDFs, presenter guides, classroom handouts, Beinecke notes, and qualification preparation.
+- `decks/yale-portuguese-2026.md`, `decks/yale-historical-linguistics-2026.md`, `decks/yale-chorus-2026.md`, and `decks/usp-qualification-2026.md` are the editable sources, with one trailing speaker-note comment per slide.
+- `shared/december-2026/decks.json` supplies their manifest to the existing build; `examples.json` owns shared linguistic forms, labels, translations, and citations; `references.bib` supplies common bibliographic records. The two runtime JSON files preserve actual bounded execution and provenance.
+- `styles/december-2026.css` is scoped to `.dec26` and imported last by `decks/styles/index.css`. `decks/slide-top.vue` adds page numbers only to these decks.
+- `decks/components/EvidenceExample.vue` renders canonical examples; `SharedImage.vue` loads recursive local assets from `public/assets/december-2026/`, including Charis fonts and cited source crops.
+- `scripts/december-2026.mjs` builds, exports PDFs, or extracts notes for all four or one selected slug. `scripts/december-demo.py` reproduces the small grammar demo using the sibling grammar checkout. `scripts/check-december-layout.mjs` checks DOM bounds and loaded assets without screenshots.
+- `deliverables/december-2026/` contains tracked PDFs and extracted notes; `qa/` records final layout results and artifact hashes. `notes/december-2026/` contains source audits, presenter guides, independent advisory reviews, and the verification record.
+- [SOURCE_MAP.md](../../SOURCE_MAP.md) describes the related repositories, manuscript authority, source images, prior-deck reuse, and unresolved source identities. [REVIEW.md](../../REVIEW.md) consolidates author decisions.
+
 ## Root Decks
 
 - `decks/oficina-unb.md` is the active Oficina UnB deck and is built by `scripts/build-all.mjs`.
@@ -44,7 +55,7 @@ Use deck-specific folders for presentation-only assets and `shared/` for reusabl
 - `README.md` documents the expected workflow for commands, deck structure, styling, image handling, and adding new decks.
 - `Makefile` wraps the common build and branch-deploy commands. `make deploy-gh-pages` builds `dist/`, copies it into a `.gh-pages` worktree, commits there with an automatic message, and pushes `HEAD` to the configured Pages branch. `make prepare-gh-pages` keeps the same flow without the push.
 - `package.json` exposes one dev command per deck.
-- `scripts/build-all.mjs` is the deck manifest and build loop. It currently builds `decks/oficina-unb.md` and `decks/enapol-2026-executable-grammar.md`.
+- `scripts/build-all.mjs` is the build loop. It builds UnB and ENAPOL plus the four entries imported from `shared/december-2026/decks.json`.
 - The build output is `dist/index.html` plus one folder per deck.
 - `.github/workflows/deploy.yml` installs with `npm ci` and runs `npm run build` as a CI build check. It does not deploy Pages.
 

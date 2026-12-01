@@ -1,0 +1,4493 @@
+{
+  "schema": 1,
+  "label": "current-2026-12-01",
+  "engine_root": "/Users/kian/code/nhe-enga",
+  "engine_imported_inputs": {
+    "pydicate/pydicate/__init__.py": "11894129d8b61ab621ea344e0ba816db2c2ed2c45c562c21c51820adeba242d7",
+    "pydicate/pydicate/dbexplorer.py": "5e9e7730b16aeda0b2f7355019bed6e1f111a017ce3669e2a1a1266a896df71f",
+    "pydicate/pydicate/lang/__init__.py": "5cd14681bf5858fb22a8c0f0ed847831ff5f11f2aeec5fbc3db01bb07fd3ce39",
+    "pydicate/pydicate/lang/tupilang/__init__.py": "ca7960b4ad419f6d28a3b088352bb2855cb52d40ed46743429aaaf4151d882b7",
+    "pydicate/pydicate/lang/tupilang/nouns.py": "2dcca3711e6ebbb73fde8e4012e5c6c32c5da68ed0822953b6363a7c62d86352",
+    "pydicate/pydicate/lang/tupilang/pos/__init__.py": "b4b38719d6e5f3a28aa123bc76c2d584b06830ec0362b11f468b855e77710aaa",
+    "pydicate/pydicate/lang/tupilang/pos/adverb.py": "6d135d785599414a36ec11c46208fad1f5cc50ce8bbe94fa8342a06094004347",
+    "pydicate/pydicate/lang/tupilang/pos/copula.py": "bbdae45020489b6afc140f9fc9fe96112c494e189448f595b60a3e4914437377",
+    "pydicate/pydicate/lang/tupilang/pos/deadverbal.py": "3c5df2c842d5b73c997d04831d369da3b06ce38fc2bcc209ff1de14bd8838c1e",
+    "pydicate/pydicate/lang/tupilang/pos/demonstrative.py": "101dc3052a5b641af78f8627b9082d693d5d38c8eef3b6b068c8fd511aecdc47",
+    "pydicate/pydicate/lang/tupilang/pos/deverbal.py": "6cf82be956b3be126c31173efbc51c23fee7cfb7a0373fed9ddc400096ce7fd3",
+    "pydicate/pydicate/lang/tupilang/pos/interjection.py": "c635c43133586f83ccfcf27025b347a6c794fbba0cbb6bf5d1db814644956c46",
+    "pydicate/pydicate/lang/tupilang/pos/noun.py": "90a88c6493b74659ac46ed967b876ed785a45436184331b6cce9aaa20a428707",
+    "pydicate/pydicate/lang/tupilang/pos/number.py": "04eb5976e01ced0057131cbe89471759eee313d29bef01b53674cc7a8af7bd12",
+    "pydicate/pydicate/lang/tupilang/pos/particle.py": "4cbddd64c98fee4a5f53a53f4ba1b15859157153f30bfc78a294e031d74abd35",
+    "pydicate/pydicate/lang/tupilang/pos/postposition.py": "7c64f28c73852bddfe5fa74e7b8228901ca45fa17753f126138d5e5dbaa43e28",
+    "pydicate/pydicate/lang/tupilang/pos/suffix.py": "d6d15f0f17230ae7329ae25a2d3d0f3344e57f1161fb39e14e1310ff7c4d2c85",
+    "pydicate/pydicate/lang/tupilang/pos/verb.py": "e9d2b34e7aeb87b7c16dbc24dcd85f74de4506af98b77e64f382fd6e75875ff5",
+    "pydicate/pydicate/lang/tupilang/pos/y_fix.py": "b8f96cbb6c7172e349a6c7ffdf54b5f47919176589c467cdcb633c7d9a711dc2",
+    "pydicate/pydicate/predicate.py": "30779a8d1ef13f230e17a1586e11b7f6dd84ec127480f4f980aef47dbb75883c",
+    "pydicate/pydicate/trackable.py": "fb0820157c5ffe04ecc5f892553b69adb50819c6ea4c0192556f3c341d3bad73",
+    "tupi/tupi/__init__.py": "be9ca184cd7b57157ce62945e5ee95a0362a2cc9059ae3d4b4b9a869100d69c2",
+    "tupi/tupi/annotated_string.py": "672694e2c28809903b102fdbf0b90bded598e2d955474b37a526b95daab100a5",
+    "tupi/tupi/emit.py": "893a2bce1d7f6e181c8e95a467178bff24949bc2e807fbd355201de651c1f774",
+    "tupi/tupi/irregverb.py": "24dd6b0ae5d1823363599922ecce726960dbc1b6efe5aa379d0263982412b4cc",
+    "tupi/tupi/noun.py": "b9926920bfacda453d3f88015452f0dcf4014a2e02c9afe0f6b4c41fcf68e774",
+    "tupi/tupi/orth.py": "c5dc683c5c4197d4fb475fa807f5f81f4adbe035040ddbbf4b4ba13f856b9222",
+    "tupi/tupi/tupi.py": "5222de5ea859ce69c489907f3da6130c70e1536ff18262551042f93c764a3033",
+    "tupi/tupi/verb.py": "504a461bca2bfc33c82b4ab2531c58a0faafda2b27f0ab32edf414e9943b22df"
+  },
+  "lexicon_sha256": "455812f3618e5cf03f5e901492f69a93208f91ef0931b5b6f6c851d7a6adea48",
+  "generator_sha256": "6c27c95ee3f752d5450c93db27a473c75793323897638a339e27bba3496b7524",
+  "interpreter_sha256": "2018ac964482b4f63cf1431d3fddcae894bf69e87687d89036d26e4f2c121fa4",
+  "historical_declaration_source": "mestrado/body/in_practice.tex",
+  "declarations": [
+    "we_ex = Pronoun(\"1ppe\", \"we (exclusive)\")",
+    "father = Noun(\"uba\", definition=\"(t); father\")",
+    "heaven = Noun(\"ybaka\", definition=\"heaven\")",
+    "locative = Locative()",
+    "agent_deverbal = sara",
+    "to_live = Verb(\"ikó\", definition=\"to live\")",
+    "you = Pronoun(\"2ps\", \"you (singular)\")",
+    "era = Noun(\"er\", definition=\"(t); name\")",
+    "eté = Verb(\"eté\", definition=\"(t) to be true, pure\")",
+    "causative_prefix = mo",
+    "to_honor = mo * eté",
+    "to_honor.definition = \"to honor, to respect\"",
+    "patient_deverbal = pyra",
+    "translational_suffix = Translational()"
+  ],
+  "scope": "Current source-order teaching candidate and controlled diagnostics; not a source transcription or a whole-corpus validation.",
+  "cases": [
+    {
+      "id": "father-nominal",
+      "expression": "we_ex * father",
+      "expected_surface": "oré ruba",
+      "output": {
+        "status": "executed",
+        "surface": "oré ruba",
+        "annotated": "oré[POSSESSIVE_PRONOUN:1ppe] r[PLURIFORM_PREFIX:R]ub[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "uba",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "oré ruba",
+              "annotated": "oré[POSSESSIVE_PRONOUN:1ppe] r[PLURIFORM_PREFIX:R]ub[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "oré ruba",
+              "annotated": "oré[POSSESSIVE_PRONOUN:1ppe] r[PLURIFORM_PREFIX:R]ub[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "oré",
+            "tag": "[PRONOUN:1ppe]",
+            "flags": {
+              "negated": false,
+              "pro_drop": "we (exclusive)",
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "oré",
+              "annotated": "oré[PRONOUN:1ppe]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "oré",
+              "annotated": "oré[PRONOUN:1ppe]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "father-address",
+      "expression": "(we_ex * father).voc()",
+      "expected_surface": "oré rub",
+      "output": {
+        "status": "executed",
+        "surface": "oré rub",
+        "annotated": "oré[POSSESSIVE_PRONOUN:1ppe] r[PLURIFORM_PREFIX:R]ub[ROOT][VOCATIVE]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "VocativeNoun",
+            "category": "noun",
+            "lexeme": "uba",
+            "tag": "[VOCATIVE]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "oré rub",
+              "annotated": "oré[POSSESSIVE_PRONOUN:1ppe] r[PLURIFORM_PREFIX:R]ub[ROOT][VOCATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "oré rub",
+              "annotated": "oré[POSSESSIVE_PRONOUN:1ppe] r[PLURIFORM_PREFIX:R]ub[ROOT][VOCATIVE]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "oré",
+            "tag": "[PRONOUN:1ppe]",
+            "flags": {
+              "negated": false,
+              "pro_drop": "we (exclusive)",
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "oré",
+              "annotated": "oré[PRONOUN:1ppe]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "oré",
+              "annotated": "oré[PRONOUN:1ppe]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "heaven",
+      "expression": "heaven",
+      "expected_surface": "ybaka",
+      "output": {
+        "status": "executed",
+        "surface": "ybaka",
+        "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "ybaka",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybaka",
+              "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybaka",
+              "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          }
+        ],
+        "edges": [],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "heaven-locative",
+      "expression": "locative * heaven",
+      "expected_surface": "ybakype",
+      "output": {
+        "status": "executed",
+        "surface": "ybakype",
+        "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Locative",
+            "category": "postposition",
+            "lexeme": "pe",
+            "tag": "[POSTPOSITION:LOCATIVE]",
+            "flags": {
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybakype",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybakype",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "ybaka",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybaka",
+              "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybaka",
+              "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "live",
+      "expression": "to_live",
+      "expected_surface": "ikó",
+      "output": {
+        "status": "executed",
+        "surface": "ikó",
+        "annotated": "ikó"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ikó",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ikó",
+              "annotated": "ikó"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ikó",
+              "annotated": "ikó"
+            }
+          }
+        ],
+        "edges": [],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "resident-nominal",
+      "expression": "agent_deverbal * to_live",
+      "expected_surface": "tekoara",
+      "output": {
+        "status": "executed",
+        "surface": "tekoara",
+        "annotated": "t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "sara",
+            "tag": "[DEVERBAL:AGENT]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "tekoara",
+              "annotated": "t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "tekoara",
+              "annotated": "t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ikó",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ikó",
+              "annotated": "ikó"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ikó",
+              "annotated": "ikó"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "resident-address",
+      "expression": "(agent_deverbal * to_live).voc()",
+      "expected_surface": "tekoar",
+      "output": {
+        "status": "executed",
+        "surface": "tekoar",
+        "annotated": "t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX][VOCATIVE]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "sara",
+            "tag": "[DEVERBAL:AGENT]",
+            "flags": {
+              "vocative": true,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "tekoar",
+              "annotated": "t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX][VOCATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "tekoar",
+              "annotated": "t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX][VOCATIVE]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ikó",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ikó",
+              "annotated": "ikó"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ikó",
+              "annotated": "ikó"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "resident-outer",
+      "expression": "(locative * heaven) + (agent_deverbal * to_live).voc()",
+      "expected_surface": "ybakype tekoar",
+      "output": {
+        "status": "executed",
+        "surface": "ybakype tekoar",
+        "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX][VOCATIVE]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "sara",
+            "tag": "[DEVERBAL:AGENT]",
+            "flags": {
+              "vocative": true,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybakype tekoar",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX][VOCATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybakype tekoar",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX][VOCATIVE]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ikó",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybakype ikó",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] ikó"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybakype ikó",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] ikó"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "Locative",
+            "category": "postposition",
+            "lexeme": "pe",
+            "tag": "[POSTPOSITION:LOCATIVE]",
+            "flags": {
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybakype",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybakype",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+            }
+          },
+          {
+            "id": "n4",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "ybaka",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybaka",
+              "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybaka",
+              "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n3",
+            "to": "n4",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "field": "pre_adjuncts",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "resident-inner",
+      "expression": "(agent_deverbal * ((locative * heaven) + to_live)).voc()",
+      "expected_surface": "ybakype tekoar",
+      "output": {
+        "status": "executed",
+        "surface": "ybakype tekoar",
+        "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX][VOCATIVE]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "sara",
+            "tag": "[DEVERBAL:AGENT]",
+            "flags": {
+              "vocative": true,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybakype tekoar",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX][VOCATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybakype tekoar",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX][VOCATIVE]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ikó",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybakype ikó",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] ikó"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybakype ikó",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] ikó"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "Locative",
+            "category": "postposition",
+            "lexeme": "pe",
+            "tag": "[POSTPOSITION:LOCATIVE]",
+            "flags": {
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybakype",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybakype",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+            }
+          },
+          {
+            "id": "n4",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "ybaka",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybaka",
+              "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybaka",
+              "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n3",
+            "to": "n4",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "field": "pre_adjuncts",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "true",
+      "expression": "eté",
+      "expected_surface": "eté",
+      "output": {
+        "status": "executed",
+        "surface": "eté",
+        "annotated": "eté"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "eté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "eté",
+              "annotated": "eté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "eté",
+              "annotated": "eté"
+            }
+          }
+        ],
+        "edges": [],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "honor-derived",
+      "expression": "mo * eté",
+      "expected_surface": "moeté",
+      "output": {
+        "status": "executed",
+        "surface": "moeté",
+        "annotated": "mo[CAUSATIVE_PREFIX:MO]eté"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "VerbAugmentor",
+            "category": "verb",
+            "lexeme": "mo[CAUSATIVE_PREFIX:MO]eté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]eté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]eté"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "eté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "eté",
+              "annotated": "eté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "eté",
+              "annotated": "eté"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "VerbAugmentor",
+            "category": "verb_transitivizer",
+            "lexeme": "mo",
+            "tag": "[CAUSATIVE_PREFIX:MO]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "mo",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "mo",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "_augmentee",
+            "kind": "derivation_provenance"
+          },
+          {
+            "from": "n1",
+            "to": "n3",
+            "field": "_augmentor",
+            "kind": "derivation_provenance"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "honor-alias",
+      "expression": "to_honor",
+      "expected_surface": "moeté",
+      "output": {
+        "status": "executed",
+        "surface": "moeté",
+        "annotated": "mo[CAUSATIVE_PREFIX:MO]eté"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "VerbAugmentor",
+            "category": "verb",
+            "lexeme": "mo[CAUSATIVE_PREFIX:MO]eté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]eté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]eté"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "eté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "eté",
+              "annotated": "eté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "eté",
+              "annotated": "eté"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "VerbAugmentor",
+            "category": "verb_transitivizer",
+            "lexeme": "mo",
+            "tag": "[CAUSATIVE_PREFIX:MO]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "mo",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "mo",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "_augmentee",
+            "kind": "derivation_provenance"
+          },
+          {
+            "from": "n1",
+            "to": "n3",
+            "field": "_augmentor",
+            "kind": "derivation_provenance"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "patient-nominal",
+      "expression": "patient_deverbal * to_honor",
+      "expected_surface": "imoetepyra",
+      "output": {
+        "status": "executed",
+        "surface": "imoetepyra",
+        "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "pyra",
+            "tag": "[DEVERBAL:PATIENT:NO_AGENT]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyra",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyra",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "VerbAugmentor",
+            "category": "verb",
+            "lexeme": "mo[CAUSATIVE_PREFIX:MO]eté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]eté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]eté"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "eté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "eté",
+              "annotated": "eté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "eté",
+              "annotated": "eté"
+            }
+          },
+          {
+            "id": "n4",
+            "class": "VerbAugmentor",
+            "category": "verb_transitivizer",
+            "lexeme": "mo",
+            "tag": "[CAUSATIVE_PREFIX:MO]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "mo",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "mo",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n2",
+            "to": "n3",
+            "field": "_augmentee",
+            "kind": "derivation_provenance"
+          },
+          {
+            "from": "n2",
+            "to": "n4",
+            "field": "_augmentor",
+            "kind": "derivation_provenance"
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "patient-translative",
+      "expression": "translational_suffix * (patient_deverbal * to_honor)",
+      "expected_surface": "imoetepyramo",
+      "output": {
+        "status": "executed",
+        "surface": "imoetepyramo",
+        "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]amo[SIMULATIVE_SUFFIX][POSTPOSITION:TRANSLATIONAL]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Translational",
+            "category": "postposition",
+            "lexeme": "amo",
+            "tag": "[POSTPOSITION:TRANSLATIONAL]",
+            "flags": {
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyramo",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]amo[SIMULATIVE_SUFFIX][POSTPOSITION:TRANSLATIONAL]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyramo",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]amo[SIMULATIVE_SUFFIX][POSTPOSITION:TRANSLATIONAL]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "pyra",
+            "tag": "[DEVERBAL:PATIENT:NO_AGENT]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyra",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyra",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "VerbAugmentor",
+            "category": "verb",
+            "lexeme": "mo[CAUSATIVE_PREFIX:MO]eté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]eté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]eté"
+            }
+          },
+          {
+            "id": "n4",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "eté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "eté",
+              "annotated": "eté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "eté",
+              "annotated": "eté"
+            }
+          },
+          {
+            "id": "n5",
+            "class": "VerbAugmentor",
+            "category": "verb_transitivizer",
+            "lexeme": "mo",
+            "tag": "[CAUSATIVE_PREFIX:MO]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "mo",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "mo",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n3",
+            "to": "n4",
+            "field": "_augmentee",
+            "kind": "derivation_provenance"
+          },
+          {
+            "from": "n3",
+            "to": "n5",
+            "field": "_augmentor",
+            "kind": "derivation_provenance"
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "honor-atomic",
+      "expression": "moeté",
+      "expected_surface": "moeté",
+      "output": {
+        "status": "executed",
+        "surface": "moeté",
+        "annotated": "moeté"
+      },
+      "lexical_declarations": {
+        "moeté": {
+          "line": 105,
+          "declaration": "Verb(\"moeté\")"
+        }
+      },
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "moeté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "moeté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "moeté"
+            }
+          }
+        ],
+        "edges": [],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "patient-atomic",
+      "expression": "pyra * moeté",
+      "expected_surface": "imoetepyra",
+      "output": {
+        "status": "executed",
+        "surface": "imoetepyra",
+        "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]moete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {
+        "moeté": {
+          "line": 105,
+          "declaration": "Verb(\"moeté\")"
+        }
+      },
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "pyra",
+            "tag": "[DEVERBAL:PATIENT:NO_AGENT]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyra",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]moete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyra",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]moete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "moeté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "moeté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "moeté"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "thy-name",
+      "expression": "you * era",
+      "expected_surface": "nde rera",
+      "output": {
+        "status": "executed",
+        "surface": "nde rera",
+        "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "er",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "nde rera",
+              "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "nde rera",
+              "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "endé",
+            "tag": "[PRONOUN:2ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": "you (singular)",
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "endé",
+              "annotated": "endé[PRONOUN:2ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "endé",
+              "annotated": "endé[PRONOUN:2ps]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "name-indicative",
+      "expression": "(you * era) * to_live",
+      "expected_surface": "nde rera oîkó",
+      "output": {
+        "status": "executed",
+        "surface": "nde rera oîkó",
+        "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN][SUBJECT:3p:DIRECT] o[SUBJECT_PREFIX:3p]îkó[ROOT]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ikó",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "nde rera oîkó",
+              "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN][SUBJECT:3p:DIRECT] o[SUBJECT_PREFIX:3p]îkó[ROOT]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "nde rera oîkó",
+              "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN][SUBJECT:3p:DIRECT] o[SUBJECT_PREFIX:3p]îkó[ROOT]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "er",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "anteposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "nde rera",
+              "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "nde rera",
+              "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "endé",
+            "tag": "[PRONOUN:2ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": "you (singular)",
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "endé",
+              "annotated": "endé[PRONOUN:2ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "endé",
+              "annotated": "endé[PRONOUN:2ps]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n2",
+            "to": "n3",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "name-hortative",
+      "expression": "((you * era) * to_live).perm()",
+      "expected_surface": "nde rera toîkó",
+      "output": {
+        "status": "executed",
+        "surface": "nde rera toîkó",
+        "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN][SUBJECT:3p:DIRECT] t[PERMISSIVE_PREFIX:VOWEL]o[SUBJECT_PREFIX:3p]îkó[ROOT]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ikó",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "permissivo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "nde rera toîkó",
+              "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN][SUBJECT:3p:DIRECT] t[PERMISSIVE_PREFIX:VOWEL]o[SUBJECT_PREFIX:3p]îkó[ROOT]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "nde rera toîkó",
+              "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN][SUBJECT:3p:DIRECT] t[PERMISSIVE_PREFIX:VOWEL]o[SUBJECT_PREFIX:3p]îkó[ROOT]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "er",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "anteposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "nde rera",
+              "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "nde rera",
+              "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "endé",
+            "tag": "[PRONOUN:2ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": "you (singular)",
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "endé",
+              "annotated": "endé[PRONOUN:2ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "endé",
+              "annotated": "endé[PRONOUN:2ps]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n2",
+            "to": "n3",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "predicate",
+      "expression": "(translational_suffix * (patient_deverbal * to_honor)) + ((you * era) * to_live).perm()",
+      "expected_surface": "imoetepyramo nde rera toîkó",
+      "output": {
+        "status": "executed",
+        "surface": "imoetepyramo nde rera toîkó",
+        "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]amo[SIMULATIVE_SUFFIX][POSTPOSITION:TRANSLATIONAL] nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN][SUBJECT:3p:DIRECT] t[PERMISSIVE_PREFIX:VOWEL]o[SUBJECT_PREFIX:3p]îkó[ROOT]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ikó",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "permissivo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyramo nde rera toîkó",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]amo[SIMULATIVE_SUFFIX][POSTPOSITION:TRANSLATIONAL] nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN][SUBJECT:3p:DIRECT] t[PERMISSIVE_PREFIX:VOWEL]o[SUBJECT_PREFIX:3p]îkó[ROOT]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyramo nde rera toîkó",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]amo[SIMULATIVE_SUFFIX][POSTPOSITION:TRANSLATIONAL] nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN][SUBJECT:3p:DIRECT] t[PERMISSIVE_PREFIX:VOWEL]o[SUBJECT_PREFIX:3p]îkó[ROOT]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "er",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "anteposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "nde rera",
+              "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "nde rera",
+              "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "endé",
+            "tag": "[PRONOUN:2ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": "you (singular)",
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "endé",
+              "annotated": "endé[PRONOUN:2ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "endé",
+              "annotated": "endé[PRONOUN:2ps]"
+            }
+          },
+          {
+            "id": "n4",
+            "class": "Translational",
+            "category": "postposition",
+            "lexeme": "amo",
+            "tag": "[POSTPOSITION:TRANSLATIONAL]",
+            "flags": {
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyramo",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]amo[SIMULATIVE_SUFFIX][POSTPOSITION:TRANSLATIONAL]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyramo",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]amo[SIMULATIVE_SUFFIX][POSTPOSITION:TRANSLATIONAL]"
+            }
+          },
+          {
+            "id": "n5",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "pyra",
+            "tag": "[DEVERBAL:PATIENT:NO_AGENT]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyra",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyra",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n6",
+            "class": "VerbAugmentor",
+            "category": "verb",
+            "lexeme": "mo[CAUSATIVE_PREFIX:MO]eté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]eté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]eté"
+            }
+          },
+          {
+            "id": "n7",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "eté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "eté",
+              "annotated": "eté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "eté",
+              "annotated": "eté"
+            }
+          },
+          {
+            "id": "n8",
+            "class": "VerbAugmentor",
+            "category": "verb_transitivizer",
+            "lexeme": "mo",
+            "tag": "[CAUSATIVE_PREFIX:MO]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "mo",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "mo",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n2",
+            "to": "n3",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n6",
+            "to": "n7",
+            "field": "_augmentee",
+            "kind": "derivation_provenance"
+          },
+          {
+            "from": "n6",
+            "to": "n8",
+            "field": "_augmentor",
+            "kind": "derivation_provenance"
+          },
+          {
+            "from": "n5",
+            "to": "n6",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n4",
+            "to": "n5",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n4",
+            "field": "pre_adjuncts",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "invocation-source-order",
+      "expression": "(we_ex * father).voc() + (((locative * heaven) + (agent_deverbal * to_live).voc()) + ((translational_suffix * (patient_deverbal * to_honor)) + ((you * era) * to_live).perm()))",
+      "expected_surface": "oré rub ybakype tekoar imoetepyramo nde rera toîkó",
+      "output": {
+        "status": "executed",
+        "surface": "oré rub ybakype tekoar imoetepyramo nde rera toîkó",
+        "annotated": "oré[POSSESSIVE_PRONOUN:1ppe] r[PLURIFORM_PREFIX:R]ub[ROOT][VOCATIVE] ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX][VOCATIVE] i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]amo[SIMULATIVE_SUFFIX][POSTPOSITION:TRANSLATIONAL] nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN][SUBJECT:3p:DIRECT] t[PERMISSIVE_PREFIX:VOWEL]o[SUBJECT_PREFIX:3p]îkó[ROOT]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ikó",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "permissivo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "oré rub ybakype tekoar imoetepyramo nde rera toîkó",
+              "annotated": "oré[POSSESSIVE_PRONOUN:1ppe] r[PLURIFORM_PREFIX:R]ub[ROOT][VOCATIVE] ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX][VOCATIVE] i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]amo[SIMULATIVE_SUFFIX][POSTPOSITION:TRANSLATIONAL] nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN][SUBJECT:3p:DIRECT] t[PERMISSIVE_PREFIX:VOWEL]o[SUBJECT_PREFIX:3p]îkó[ROOT]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "oré rub ybakype tekoar imoetepyramo nde rera toîkó",
+              "annotated": "oré[POSSESSIVE_PRONOUN:1ppe] r[PLURIFORM_PREFIX:R]ub[ROOT][VOCATIVE] ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX][VOCATIVE] i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]amo[SIMULATIVE_SUFFIX][POSTPOSITION:TRANSLATIONAL] nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN][SUBJECT:3p:DIRECT] t[PERMISSIVE_PREFIX:VOWEL]o[SUBJECT_PREFIX:3p]îkó[ROOT]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "er",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "anteposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "nde rera",
+              "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "nde rera",
+              "annotated": "nde[POSSESSIVE_PRONOUN:2ps] r[PLURIFORM_PREFIX:R]er[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "endé",
+            "tag": "[PRONOUN:2ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": "you (singular)",
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "endé",
+              "annotated": "endé[PRONOUN:2ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "endé",
+              "annotated": "endé[PRONOUN:2ps]"
+            }
+          },
+          {
+            "id": "n4",
+            "class": "Translational",
+            "category": "postposition",
+            "lexeme": "amo",
+            "tag": "[POSTPOSITION:TRANSLATIONAL]",
+            "flags": {
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyramo",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]amo[SIMULATIVE_SUFFIX][POSTPOSITION:TRANSLATIONAL]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyramo",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]amo[SIMULATIVE_SUFFIX][POSTPOSITION:TRANSLATIONAL]"
+            }
+          },
+          {
+            "id": "n5",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "pyra",
+            "tag": "[DEVERBAL:PATIENT:NO_AGENT]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyra",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "imoetepyra",
+              "annotated": "i[OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT]mo[CAUSATIVE_PREFIX:MO]ete[ROOT]pyr[AGENTLESS_PATIENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n6",
+            "class": "VerbAugmentor",
+            "category": "verb",
+            "lexeme": "mo[CAUSATIVE_PREFIX:MO]eté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]eté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "moeté",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]eté"
+            }
+          },
+          {
+            "id": "n7",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "eté",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "eté",
+              "annotated": "eté"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "eté",
+              "annotated": "eté"
+            }
+          },
+          {
+            "id": "n8",
+            "class": "VerbAugmentor",
+            "category": "verb_transitivizer",
+            "lexeme": "mo",
+            "tag": "[CAUSATIVE_PREFIX:MO]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "mo",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "mo",
+              "annotated": "mo[CAUSATIVE_PREFIX:MO]"
+            }
+          },
+          {
+            "id": "n9",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "sara",
+            "tag": "[DEVERBAL:AGENT]",
+            "flags": {
+              "vocative": true,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybakype tekoar",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX][VOCATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybakype tekoar",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] t[PLURIFORM_PREFIX:T]eko[ROOT]ar[ABSOLUTE_AGENT_SUFFIX][VOCATIVE]"
+            }
+          },
+          {
+            "id": "n10",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ikó",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybakype ikó",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] ikó"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybakype ikó",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] ikó"
+            }
+          },
+          {
+            "id": "n11",
+            "class": "Locative",
+            "category": "postposition",
+            "lexeme": "pe",
+            "tag": "[POSTPOSITION:LOCATIVE]",
+            "flags": {
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybakype",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybakype",
+              "annotated": "ybak[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+            }
+          },
+          {
+            "id": "n12",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "ybaka",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybaka",
+              "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybaka",
+              "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          },
+          {
+            "id": "n13",
+            "class": "VocativeNoun",
+            "category": "noun",
+            "lexeme": "uba",
+            "tag": "[VOCATIVE]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "oré rub",
+              "annotated": "oré[POSSESSIVE_PRONOUN:1ppe] r[PLURIFORM_PREFIX:R]ub[ROOT][VOCATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "oré rub",
+              "annotated": "oré[POSSESSIVE_PRONOUN:1ppe] r[PLURIFORM_PREFIX:R]ub[ROOT][VOCATIVE]"
+            }
+          },
+          {
+            "id": "n14",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "oré",
+            "tag": "[PRONOUN:1ppe]",
+            "flags": {
+              "negated": false,
+              "pro_drop": "we (exclusive)",
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "oré",
+              "annotated": "oré[PRONOUN:1ppe]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "oré",
+              "annotated": "oré[PRONOUN:1ppe]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n2",
+            "to": "n3",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n6",
+            "to": "n7",
+            "field": "_augmentee",
+            "kind": "derivation_provenance"
+          },
+          {
+            "from": "n6",
+            "to": "n8",
+            "field": "_augmentor",
+            "kind": "derivation_provenance"
+          },
+          {
+            "from": "n5",
+            "to": "n6",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n4",
+            "to": "n5",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n4",
+            "field": "pre_adjuncts",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n11",
+            "to": "n12",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n10",
+            "to": "n11",
+            "field": "pre_adjuncts",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n9",
+            "to": "n10",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n9",
+            "field": "pre_adjuncts",
+            "index": 1,
+            "kind": "composition"
+          },
+          {
+            "from": "n13",
+            "to": "n14",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n13",
+            "field": "pre_adjuncts",
+            "index": 2,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "heaven-from",
+      "expression": "heaven * suí",
+      "expected_surface": "ybaka suí",
+      "output": {
+        "status": "executed",
+        "surface": "ybaka suí",
+        "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN] suí[POSTPOSITION]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Postposition",
+            "category": "postposition",
+            "lexeme": "suí",
+            "tag": "[POSTPOSITION]",
+            "flags": {
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybaka suí",
+              "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN] suí[POSTPOSITION]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybaka suí",
+              "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN] suí[POSTPOSITION]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "ybaka",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "anteposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ybaka",
+              "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ybaka",
+              "annotated": "ybak[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "my-father-nominal",
+      "expression": "ixé * tuba",
+      "expected_surface": "xe ruba",
+      "output": {
+        "status": "executed",
+        "surface": "xe ruba",
+        "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ub[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+      },
+      "lexical_declarations": {
+        "tuba": {
+          "line": 96,
+          "declaration": "Noun(\"uba\", \"pai\")"
+        }
+      },
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "uba",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "xe ruba",
+              "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ub[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "xe ruba",
+              "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ub[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "ixé",
+            "tag": "[PRONOUN:1ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "my-father-address",
+      "expression": "(ixé * tuba).voc()",
+      "expected_surface": "xe rub",
+      "output": {
+        "status": "executed",
+        "surface": "xe rub",
+        "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ub[ROOT][VOCATIVE]"
+      },
+      "lexical_declarations": {
+        "tuba": {
+          "line": 96,
+          "declaration": "Noun(\"uba\", \"pai\")"
+        }
+      },
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "VocativeNoun",
+            "category": "noun",
+            "lexeme": "uba",
+            "tag": "[VOCATIVE]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "xe rub",
+              "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ub[ROOT][VOCATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "xe rub",
+              "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ub[ROOT][VOCATIVE]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "ixé",
+            "tag": "[PRONOUN:1ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "my-father-stative",
+      "expression": "v(tuba) * +ixé",
+      "expected_surface": "xerub",
+      "output": {
+        "status": "executed",
+        "surface": "xerub",
+        "annotated": "xe[SUBJECT_PREFIX:1ps]r[PLURIFORM_PREFIX:R]ub[ROOT]"
+      },
+      "lexical_declarations": {
+        "tuba": {
+          "line": 96,
+          "declaration": "Noun(\"uba\", \"pai\")"
+        }
+      },
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ub[ROOT]",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "xerub",
+              "annotated": "xe[SUBJECT_PREFIX:1ps]r[PLURIFORM_PREFIX:R]ub[ROOT]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "xerub",
+              "annotated": "xe[SUBJECT_PREFIX:1ps]r[PLURIFORM_PREFIX:R]ub[ROOT]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "ixé",
+            "tag": "[PRONOUN:1ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": true,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "sleep-no-free-pronoun",
+      "expression": "+ixé * ker",
+      "expected_surface": "aker",
+      "output": {
+        "status": "executed",
+        "surface": "aker",
+        "annotated": "a[SUBJECT_PREFIX:1ps]ker[ROOT]"
+      },
+      "lexical_declarations": {
+        "ker": {
+          "line": 217,
+          "declaration": "Verb(\"ker\")"
+        }
+      },
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ker",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "aker",
+              "annotated": "a[SUBJECT_PREFIX:1ps]ker[ROOT]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "aker",
+              "annotated": "a[SUBJECT_PREFIX:1ps]ker[ROOT]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "ixé",
+            "tag": "[PRONOUN:1ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": true,
+              "posto": "anteposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "agent-kill",
+      "expression": "sara * Verb(\"îuká\")",
+      "expected_surface": "îukasara",
+      "output": {
+        "status": "executed",
+        "surface": "îukasara",
+        "annotated": "îuka[ROOT]sar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "sara",
+            "tag": "[DEVERBAL:AGENT]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "îukasara",
+              "annotated": "îuka[ROOT]sar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "îukasara",
+              "annotated": "îuka[ROOT]sar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "îuká",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "îuká",
+              "annotated": "îuká"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "îuká",
+              "annotated": "îuká"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "agent-plant",
+      "expression": "sara * Verb(\"tym\")",
+      "expected_surface": "tymbara",
+      "output": {
+        "status": "executed",
+        "surface": "tymbara",
+        "annotated": "tym[ROOT]bar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "sara",
+            "tag": "[DEVERBAL:AGENT]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "tymbara",
+              "annotated": "tym[ROOT]bar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "tymbara",
+              "annotated": "tym[ROOT]bar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "tym",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "tym",
+              "annotated": "tym"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "tym",
+              "annotated": "tym"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "agent-burn",
+      "expression": "sara * Verb(\"kaî\")",
+      "expected_surface": "kaîtara",
+      "output": {
+        "status": "executed",
+        "surface": "kaîtara",
+        "annotated": "kaî[ROOT]tar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "sara",
+            "tag": "[DEVERBAL:AGENT]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "kaîtara",
+              "annotated": "kaî[ROOT]tar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "kaîtara",
+              "annotated": "kaî[ROOT]tar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "kaî",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "kaî",
+              "annotated": "kaî"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "kaî",
+              "annotated": "kaî"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "agent-call",
+      "expression": "sara * Verb(\"enõî\")",
+      "expected_surface": "enõîndara",
+      "output": {
+        "status": "executed",
+        "surface": "enõîndara",
+        "annotated": "enõî[ROOT]ndar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "sara",
+            "tag": "[DEVERBAL:AGENT]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "enõîndara",
+              "annotated": "enõî[ROOT]ndar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "enõîndara",
+              "annotated": "enõî[ROOT]ndar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "enõî",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "enõî",
+              "annotated": "enõî"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "enõî",
+              "annotated": "enõî"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "agent-know",
+      "expression": "sara * Verb(\"kuab\")",
+      "expected_surface": "kuapara",
+      "output": {
+        "status": "executed",
+        "surface": "kuapara",
+        "annotated": "kuap[ROOT]ar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "sara",
+            "tag": "[DEVERBAL:AGENT]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "kuapara",
+              "annotated": "kuap[ROOT]ar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "kuapara",
+              "annotated": "kuap[ROOT]ar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "kuab",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "kuab",
+              "annotated": "kuab"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "kuab",
+              "annotated": "kuab"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "agent-want",
+      "expression": "sara * Verb(\"potar\")",
+      "expected_surface": "potasara",
+      "output": {
+        "status": "executed",
+        "surface": "potasara",
+        "annotated": "potas[ROOT]ar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "sara",
+            "tag": "[DEVERBAL:AGENT]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "potasara",
+              "annotated": "potas[ROOT]ar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "potasara",
+              "annotated": "potas[ROOT]ar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "potar",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "potar",
+              "annotated": "potar"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "potar",
+              "annotated": "potar"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "agent-cut-default",
+      "expression": "sara * Verb(\"kytĩ\")",
+      "expected_surface": "kytĩsara",
+      "output": {
+        "status": "executed",
+        "surface": "kytĩsara",
+        "annotated": "kytĩ[ROOT]sar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "sara",
+            "tag": "[DEVERBAL:AGENT]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "kytĩsara",
+              "annotated": "kytĩ[ROOT]sar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "kytĩsara",
+              "annotated": "kytĩ[ROOT]sar[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "kytĩ",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "kytĩ",
+              "annotated": "kytĩ"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "kytĩ",
+              "annotated": "kytĩ"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "agent-cut-variant",
+      "expression": "(sara * Verb(\"kytĩ\")).var(1)",
+      "expected_surface": "kytĩana",
+      "output": {
+        "status": "executed",
+        "surface": "kytĩana",
+        "annotated": "kytĩ[ROOT]an[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "sara",
+            "tag": "[DEVERBAL:AGENT]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto",
+              "variation_id": 1
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "kytĩana",
+              "annotated": "kytĩ[ROOT]an[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "kytĩana",
+              "annotated": "kytĩ[ROOT]an[ABSOLUTE_AGENT_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "kytĩ",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "kytĩ",
+              "annotated": "kytĩ"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "kytĩ",
+              "annotated": "kytĩ"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "sleep-sit-post",
+      "expression": "(ixé * ker) << (Verb(\"in\", \"sitting\") * ixé)",
+      "expected_surface": "ixé aker gûitena",
+      "output": {
+        "status": "executed",
+        "surface": "ixé aker gûitena",
+        "annotated": "ixé[SUBJECT:1ps] a[SUBJECT_PREFIX:1ps]ker[ROOT] gûi[GERUND_SUBJECT_PREFIX:1ps]ten[ROOT]a[GERUND_SUFFIX:CLASS_1:CONSONANT]"
+      },
+      "lexical_declarations": {
+        "ker": {
+          "line": 217,
+          "declaration": "Verb(\"ker\")"
+        }
+      },
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ker",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé aker gûitena",
+              "annotated": "ixé[SUBJECT:1ps] a[SUBJECT_PREFIX:1ps]ker[ROOT] gûi[GERUND_SUBJECT_PREFIX:1ps]ten[ROOT]a[GERUND_SUFFIX:CLASS_1:CONSONANT]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé aker gûitena",
+              "annotated": "ixé[SUBJECT:1ps] a[SUBJECT_PREFIX:1ps]ker[ROOT] gûi[GERUND_SUBJECT_PREFIX:1ps]ten[ROOT]a[GERUND_SUFFIX:CLASS_1:CONSONANT]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "ixé",
+            "tag": "[PRONOUN:1ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "anteposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "in",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "gûitena",
+              "annotated": "gûi[GERUND_SUBJECT_PREFIX:1ps]ten[ROOT]a[GERUND_SUFFIX:CLASS_1:CONSONANT]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "aín ixé",
+              "annotated": "a[SUBJECT_PREFIX:1ps]ín[ROOT] ixé[SUBJECT:1ps]"
+            }
+          },
+          {
+            "id": "n4",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "ixé",
+            "tag": "[PRONOUN:1ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n3",
+            "field": "post_adjuncts",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n3",
+            "to": "n1",
+            "field": "principal",
+            "kind": "context_dependency",
+            "external": false
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "sleep-sit-pre",
+      "expression": "(ixé * ker) >> (Verb(\"in\", \"sitting\") * ixé)",
+      "expected_surface": "gûiké xe reni",
+      "output": {
+        "status": "executed",
+        "surface": "gûiké xe reni",
+        "annotated": "gûi[GERUND_SUBJECT_PREFIX:1ps]k[ROOT]é[GERUND_SUFFIX:CLASS_1:R] xe[SUBJECT:1ps] r[PLURIFORM_PREFIX:R]en[ROOT]i[CIRCUMSTANTIAL_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {
+        "ker": {
+          "line": 217,
+          "declaration": "Verb(\"ker\")"
+        }
+      },
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "in",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "gûiké xe reni",
+              "annotated": "gûi[GERUND_SUBJECT_PREFIX:1ps]k[ROOT]é[GERUND_SUFFIX:CLASS_1:R] xe[SUBJECT:1ps] r[PLURIFORM_PREFIX:R]en[ROOT]i[CIRCUMSTANTIAL_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "gûiké xe reni",
+              "annotated": "gûi[GERUND_SUBJECT_PREFIX:1ps]k[ROOT]é[GERUND_SUFFIX:CLASS_1:R] xe[SUBJECT:1ps] r[PLURIFORM_PREFIX:R]en[ROOT]i[CIRCUMSTANTIAL_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "ixé",
+            "tag": "[PRONOUN:1ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ker",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "gûiké",
+              "annotated": "gûi[GERUND_SUBJECT_PREFIX:1ps]k[ROOT]é[GERUND_SUFFIX:CLASS_1:R]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé aker",
+              "annotated": "ixé[SUBJECT:1ps] a[SUBJECT_PREFIX:1ps]ker[ROOT]"
+            }
+          },
+          {
+            "id": "n4",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "ixé",
+            "tag": "[PRONOUN:1ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "anteposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n3",
+            "field": "pre_adjuncts",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n3",
+            "to": "n1",
+            "field": "principal",
+            "kind": "context_dependency",
+            "external": false
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "sit-sleep-pre",
+      "expression": "(Verb(\"in\", \"sitting\") * ixé) >> (ixé * ker)",
+      "expected_surface": "gûitena xe keri",
+      "output": {
+        "status": "executed",
+        "surface": "gûitena xe keri",
+        "annotated": "gûi[GERUND_SUBJECT_PREFIX:1ps]ten[ROOT]a[GERUND_SUFFIX:CLASS_1:CONSONANT] xe[SUBJECT:1ps] ker[ROOT]i[CIRCUMSTANTIAL_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {
+        "ker": {
+          "line": 217,
+          "declaration": "Verb(\"ker\")"
+        }
+      },
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ker",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "gûitena xe keri",
+              "annotated": "gûi[GERUND_SUBJECT_PREFIX:1ps]ten[ROOT]a[GERUND_SUFFIX:CLASS_1:CONSONANT] xe[SUBJECT:1ps] ker[ROOT]i[CIRCUMSTANTIAL_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "gûitena xe keri",
+              "annotated": "gûi[GERUND_SUBJECT_PREFIX:1ps]ten[ROOT]a[GERUND_SUFFIX:CLASS_1:CONSONANT] xe[SUBJECT:1ps] ker[ROOT]i[CIRCUMSTANTIAL_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "ixé",
+            "tag": "[PRONOUN:1ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "anteposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "in",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "gûitena",
+              "annotated": "gûi[GERUND_SUBJECT_PREFIX:1ps]ten[ROOT]a[GERUND_SUFFIX:CLASS_1:CONSONANT]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "aín ixé",
+              "annotated": "a[SUBJECT_PREFIX:1ps]ín[ROOT] ixé[SUBJECT:1ps]"
+            }
+          },
+          {
+            "id": "n4",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "ixé",
+            "tag": "[PRONOUN:1ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n3",
+            "field": "pre_adjuncts",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n3",
+            "to": "n1",
+            "field": "principal",
+            "kind": "context_dependency",
+            "external": false
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "saba-hope",
+      "expression": "saba * (oré * erobîar * îe)",
+      "expected_surface": "oré îeerobîasaba",
+      "output": {
+        "status": "executed",
+        "surface": "oré îeerobîasaba",
+        "annotated": "oré[SUBJECT:1ppe] îe[OBJECT:REFLEXIVE]erobîasab[ROOT][FACILITY_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {
+        "erobîar": {
+          "line": 162,
+          "declaration": "Verb(\"erobîar\")"
+        }
+      },
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Deverbal",
+            "category": "deverbal_noun",
+            "lexeme": "saba",
+            "tag": "[DEVERBAL:CIRCUMSTANTIAL]",
+            "flags": {
+              "vocative": false,
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "oré îeerobîasaba",
+              "annotated": "oré[SUBJECT:1ppe] îe[OBJECT:REFLEXIVE]erobîasab[ROOT][FACILITY_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "oré îeerobîasaba",
+              "annotated": "oré[SUBJECT:1ppe] îe[OBJECT:REFLEXIVE]erobîasab[ROOT][FACILITY_SUFFIX]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "erobîar",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "oroîerobîar oré",
+              "annotated": "oro[SUBJECT_PREFIX:1ppe]îe[OBJECT:REFLEXIVE]robîar[ROOT] oré[SUBJECT:1ppe]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "oroîerobîar oré",
+              "annotated": "oro[SUBJECT_PREFIX:1ppe]îe[OBJECT:REFLEXIVE]robîar[ROOT] oré[SUBJECT:1ppe]"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "oré",
+            "tag": "[PRONOUN:1ppe]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "anteposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "oré",
+              "annotated": "oré[PRONOUN:1ppe]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "oré",
+              "annotated": "oré[PRONOUN:1ppe]"
+            }
+          },
+          {
+            "id": "n4",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "îe",
+            "tag": "[OBJECT_PREFIX:REFLEXIVE:refl]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "îe",
+              "annotated": "îe[OBJECT_PREFIX:REFLEXIVE:refl]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "îe",
+              "annotated": "îe[OBJECT_PREFIX:REFLEXIVE:refl]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n2",
+            "to": "n3",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n2",
+            "to": "n4",
+            "field": "arguments",
+            "index": 1,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "dative-default",
+      "expression": "(oré * supé).var(0)",
+      "expected_surface": "orébo",
+      "output": {
+        "status": "executed",
+        "surface": "orébo",
+        "annotated": "oré[PATIENT_PREFIX:1ppe]bo[POSTPOSITION:DATIVE]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Dative",
+            "category": "postposition",
+            "lexeme": "supé",
+            "tag": "[POSTPOSITION:DATIVE]",
+            "flags": {
+              "negated": false,
+              "variation_id": 0
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "orébo",
+              "annotated": "oré[PATIENT_PREFIX:1ppe]bo[POSTPOSITION:DATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "orébo",
+              "annotated": "oré[PATIENT_PREFIX:1ppe]bo[POSTPOSITION:DATIVE]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "oré",
+            "tag": "[PRONOUN:1ppe]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "anteposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "oré",
+              "annotated": "oré[PRONOUN:1ppe]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "oré",
+              "annotated": "oré[PRONOUN:1ppe]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "dative-selected",
+      "expression": "(oré * supé).var(1)",
+      "expected_surface": "orébe",
+      "output": {
+        "status": "executed",
+        "surface": "orébe",
+        "annotated": "oré[PATIENT_PREFIX:1ppe]be[POSTPOSITION:DATIVE]"
+      },
+      "lexical_declarations": {},
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Dative",
+            "category": "postposition",
+            "lexeme": "supé",
+            "tag": "[POSTPOSITION:DATIVE]",
+            "flags": {
+              "negated": false,
+              "variation_id": 1
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "orébe",
+              "annotated": "oré[PATIENT_PREFIX:1ppe]be[POSTPOSITION:DATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "orébe",
+              "annotated": "oré[PATIENT_PREFIX:1ppe]be[POSTPOSITION:DATIVE]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "oré",
+            "tag": "[PRONOUN:1ppe]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "anteposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "oré",
+              "annotated": "oré[PRONOUN:1ppe]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "oré",
+              "annotated": "oré[PRONOUN:1ppe]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "locative-after",
+      "expression": "(ixé * ker) + (pe * (ixé * oka))",
+      "expected_surface": "ixé aker xe rokype",
+      "output": {
+        "status": "executed",
+        "surface": "ixé aker xe rokype",
+        "annotated": "ixé[SUBJECT:1ps] a[SUBJECT_PREFIX:1ps]ker[ROOT] xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ok[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+      },
+      "lexical_declarations": {
+        "ker": {
+          "line": 217,
+          "declaration": "Verb(\"ker\")"
+        },
+        "oka": {
+          "line": 49,
+          "declaration": "Noun(\"oka\", definition=\"(t); house, home, dwelling, abode, residence\")"
+        }
+      },
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ker",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé aker xe rokype",
+              "annotated": "ixé[SUBJECT:1ps] a[SUBJECT_PREFIX:1ps]ker[ROOT] xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ok[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé aker xe rokype",
+              "annotated": "ixé[SUBJECT:1ps] a[SUBJECT_PREFIX:1ps]ker[ROOT] xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ok[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "ixé",
+            "tag": "[PRONOUN:1ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "anteposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "Locative",
+            "category": "postposition",
+            "lexeme": "pe",
+            "tag": "[POSTPOSITION:LOCATIVE]",
+            "flags": {
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "xe rokype",
+              "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ok[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "xe rokype",
+              "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ok[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+            }
+          },
+          {
+            "id": "n4",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "oka",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "xe roka",
+              "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ok[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "xe roka",
+              "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ok[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          },
+          {
+            "id": "n5",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "ixé",
+            "tag": "[PRONOUN:1ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n4",
+            "to": "n5",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n3",
+            "field": "post_adjuncts",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    },
+    {
+      "id": "locative-before",
+      "expression": "(pe * (ixé * oka)) + (ixé * ker)",
+      "expected_surface": "xe rokype xe keri",
+      "output": {
+        "status": "executed",
+        "surface": "xe rokype xe keri",
+        "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ok[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] xe[SUBJECT:1ps] ker[ROOT]i[CIRCUMSTANTIAL_SUFFIX:CONSONANT_ENDING]"
+      },
+      "lexical_declarations": {
+        "oka": {
+          "line": 49,
+          "declaration": "Noun(\"oka\", definition=\"(t); house, home, dwelling, abode, residence\")"
+        },
+        "ker": {
+          "line": 217,
+          "declaration": "Verb(\"ker\")"
+        }
+      },
+      "graph": {
+        "root": "n1",
+        "nodes": [
+          {
+            "id": "n1",
+            "class": "Verb",
+            "category": "verb",
+            "lexeme": "ker",
+            "tag": "[VERB]",
+            "flags": {
+              "mood": "indicativo",
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "xe rokype xe keri",
+              "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ok[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] xe[SUBJECT:1ps] ker[ROOT]i[CIRCUMSTANTIAL_SUFFIX:CONSONANT_ENDING]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "xe rokype xe keri",
+              "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ok[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE] xe[SUBJECT:1ps] ker[ROOT]i[CIRCUMSTANTIAL_SUFFIX:CONSONANT_ENDING]"
+            }
+          },
+          {
+            "id": "n2",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "ixé",
+            "tag": "[PRONOUN:1ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "anteposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            }
+          },
+          {
+            "id": "n3",
+            "class": "Locative",
+            "category": "postposition",
+            "lexeme": "pe",
+            "tag": "[POSTPOSITION:LOCATIVE]",
+            "flags": {
+              "negated": false
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "xe rokype",
+              "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ok[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "xe rokype",
+              "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ok[ROOT][SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][ROOT]y[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC]pe[POSTPOSITION:LOCATIVE]"
+            }
+          },
+          {
+            "id": "n4",
+            "class": "Noun",
+            "category": "noun",
+            "lexeme": "oka",
+            "tag": "[NOUN]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "xe roka",
+              "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ok[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "xe roka",
+              "annotated": "xe[POSSESSIVE_PRONOUN:1ps] r[PLURIFORM_PREFIX:R]ok[ROOT]a[SUBSTANTIVE_SUFFIX:CONSONANT_ENDING][NOUN]"
+            }
+          },
+          {
+            "id": "n5",
+            "class": "Pronoun",
+            "category": "pronoun",
+            "lexeme": "ixé",
+            "tag": "[PRONOUN:1ps]",
+            "flags": {
+              "negated": false,
+              "pro_drop": false,
+              "posto": "posposto"
+            },
+            "contextual_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            },
+            "detached_evaluation": {
+              "status": "executed",
+              "surface": "ixé",
+              "annotated": "ixé[PRONOUN:1ps]"
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "n1",
+            "to": "n2",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n4",
+            "to": "n5",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "field": "arguments",
+            "index": 0,
+            "kind": "composition"
+          },
+          {
+            "from": "n1",
+            "to": "n3",
+            "field": "pre_adjuncts",
+            "index": 0,
+            "kind": "composition"
+          }
+        ],
+        "convention": "Edges preserve named runtime fields; detached node evaluation is not its contextual substring."
+      }
+    }
+  ],
+  "comparisons": {
+    "attachment_annotations_equal": true,
+    "attachment_graphs_equal": true,
+    "honor_alias_equal": true,
+    "atomic_patient_surface_equal": true,
+    "atomic_patient_annotations_differ": true
+  },
+  "tag_export": {
+    "case_id": "invocation-source-order",
+    "unit": "one literal bracketed tag occurrence in one complete invocation evaluation",
+    "warning": "Tags are implementation annotations. Multiple tags can share a surface span; repeated ROOT is counted twice. This is not a morpheme-token count.",
+    "surface": "oré rub ybakype tekoar imoetepyramo nde rera toîkó",
+    "occurrence_count": 28,
+    "unique_tag_count": 19,
+    "counts": {
+      "ABSOLUTE_AGENT_SUFFIX": 1,
+      "AGENTLESS_PATIENT_SUFFIX": 1,
+      "CAUSATIVE_PREFIX:MO": 1,
+      "NOUN": 1,
+      "OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT": 1,
+      "PERMISSIVE_PREFIX:VOWEL": 1,
+      "PLURIFORM_PREFIX:R": 2,
+      "PLURIFORM_PREFIX:T": 1,
+      "POSSESSIVE_PRONOUN:1ppe": 1,
+      "POSSESSIVE_PRONOUN:2ps": 1,
+      "POSTPOSITION:LOCATIVE": 1,
+      "POSTPOSITION:TRANSLATIONAL": 1,
+      "ROOT": 7,
+      "SIMULATIVE_SUFFIX": 1,
+      "SUBJECT:3p:DIRECT": 1,
+      "SUBJECT_PREFIX:3p": 1,
+      "SUBSTANTIVE_SUFFIX:CONSONANT_ENDING": 2,
+      "SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC": 1,
+      "VOCATIVE": 2
+    },
+    "occurrences": [
+      {
+        "occurrence": 1,
+        "tag": "POSSESSIVE_PRONOUN:1ppe",
+        "family": "POSSESSIVE_PRONOUN",
+        "surface_offset": 3,
+        "word": "oré",
+        "word_start": 0
+      },
+      {
+        "occurrence": 2,
+        "tag": "PLURIFORM_PREFIX:R",
+        "family": "PLURIFORM_PREFIX",
+        "surface_offset": 5,
+        "word": "rub",
+        "word_start": 4
+      },
+      {
+        "occurrence": 3,
+        "tag": "ROOT",
+        "family": "ROOT",
+        "surface_offset": 7,
+        "word": "rub",
+        "word_start": 4
+      },
+      {
+        "occurrence": 4,
+        "tag": "VOCATIVE",
+        "family": "VOCATIVE",
+        "surface_offset": 7,
+        "word": "rub",
+        "word_start": 4
+      },
+      {
+        "occurrence": 5,
+        "tag": "ROOT",
+        "family": "ROOT",
+        "surface_offset": 12,
+        "word": "ybakype",
+        "word_start": 8
+      },
+      {
+        "occurrence": 6,
+        "tag": "SUBSTANTIVE_SUFFIX:CONSONANT_ENDING",
+        "family": "SUBSTANTIVE_SUFFIX",
+        "surface_offset": 12,
+        "word": "ybakype",
+        "word_start": 8
+      },
+      {
+        "occurrence": 7,
+        "tag": "ROOT",
+        "family": "ROOT",
+        "surface_offset": 12,
+        "word": "ybakype",
+        "word_start": 8
+      },
+      {
+        "occurrence": 8,
+        "tag": "SUBSTANTIVE_SUFFIX:CONSONANT_ENDING:CLITIC",
+        "family": "SUBSTANTIVE_SUFFIX",
+        "surface_offset": 13,
+        "word": "ybakype",
+        "word_start": 8
+      },
+      {
+        "occurrence": 9,
+        "tag": "POSTPOSITION:LOCATIVE",
+        "family": "POSTPOSITION",
+        "surface_offset": 15,
+        "word": "ybakype",
+        "word_start": 8
+      },
+      {
+        "occurrence": 10,
+        "tag": "PLURIFORM_PREFIX:T",
+        "family": "PLURIFORM_PREFIX",
+        "surface_offset": 17,
+        "word": "tekoar",
+        "word_start": 16
+      },
+      {
+        "occurrence": 11,
+        "tag": "ROOT",
+        "family": "ROOT",
+        "surface_offset": 20,
+        "word": "tekoar",
+        "word_start": 16
+      },
+      {
+        "occurrence": 12,
+        "tag": "ABSOLUTE_AGENT_SUFFIX",
+        "family": "ABSOLUTE_AGENT_SUFFIX",
+        "surface_offset": 22,
+        "word": "tekoar",
+        "word_start": 16
+      },
+      {
+        "occurrence": 13,
+        "tag": "VOCATIVE",
+        "family": "VOCATIVE",
+        "surface_offset": 22,
+        "word": "tekoar",
+        "word_start": 16
+      },
+      {
+        "occurrence": 14,
+        "tag": "OBJECT:3p:NON_MAIN_CLAUSE_SUBJECT",
+        "family": "OBJECT",
+        "surface_offset": 24,
+        "word": "imoetepyramo",
+        "word_start": 23
+      },
+      {
+        "occurrence": 15,
+        "tag": "CAUSATIVE_PREFIX:MO",
+        "family": "CAUSATIVE_PREFIX",
+        "surface_offset": 26,
+        "word": "imoetepyramo",
+        "word_start": 23
+      },
+      {
+        "occurrence": 16,
+        "tag": "ROOT",
+        "family": "ROOT",
+        "surface_offset": 29,
+        "word": "imoetepyramo",
+        "word_start": 23
+      },
+      {
+        "occurrence": 17,
+        "tag": "AGENTLESS_PATIENT_SUFFIX",
+        "family": "AGENTLESS_PATIENT_SUFFIX",
+        "surface_offset": 32,
+        "word": "imoetepyramo",
+        "word_start": 23
+      },
+      {
+        "occurrence": 18,
+        "tag": "SIMULATIVE_SUFFIX",
+        "family": "SIMULATIVE_SUFFIX",
+        "surface_offset": 35,
+        "word": "imoetepyramo",
+        "word_start": 23
+      },
+      {
+        "occurrence": 19,
+        "tag": "POSTPOSITION:TRANSLATIONAL",
+        "family": "POSTPOSITION",
+        "surface_offset": 35,
+        "word": "imoetepyramo",
+        "word_start": 23
+      },
+      {
+        "occurrence": 20,
+        "tag": "POSSESSIVE_PRONOUN:2ps",
+        "family": "POSSESSIVE_PRONOUN",
+        "surface_offset": 39,
+        "word": "nde",
+        "word_start": 36
+      },
+      {
+        "occurrence": 21,
+        "tag": "PLURIFORM_PREFIX:R",
+        "family": "PLURIFORM_PREFIX",
+        "surface_offset": 41,
+        "word": "rera",
+        "word_start": 40
+      },
+      {
+        "occurrence": 22,
+        "tag": "ROOT",
+        "family": "ROOT",
+        "surface_offset": 43,
+        "word": "rera",
+        "word_start": 40
+      },
+      {
+        "occurrence": 23,
+        "tag": "SUBSTANTIVE_SUFFIX:CONSONANT_ENDING",
+        "family": "SUBSTANTIVE_SUFFIX",
+        "surface_offset": 44,
+        "word": "rera",
+        "word_start": 40
+      },
+      {
+        "occurrence": 24,
+        "tag": "NOUN",
+        "family": "NOUN",
+        "surface_offset": 44,
+        "word": "rera",
+        "word_start": 40
+      },
+      {
+        "occurrence": 25,
+        "tag": "SUBJECT:3p:DIRECT",
+        "family": "SUBJECT",
+        "surface_offset": 44,
+        "word": "rera",
+        "word_start": 40
+      },
+      {
+        "occurrence": 26,
+        "tag": "PERMISSIVE_PREFIX:VOWEL",
+        "family": "PERMISSIVE_PREFIX",
+        "surface_offset": 46,
+        "word": "toîkó",
+        "word_start": 45
+      },
+      {
+        "occurrence": 27,
+        "tag": "SUBJECT_PREFIX:3p",
+        "family": "SUBJECT_PREFIX",
+        "surface_offset": 47,
+        "word": "toîkó",
+        "word_start": 45
+      },
+      {
+        "occurrence": 28,
+        "tag": "ROOT",
+        "family": "ROOT",
+        "surface_offset": 50,
+        "word": "toîkó",
+        "word_start": 45
+      }
+    ],
+    "query": {
+      "predicate": "tag family in {ABSOLUTE_AGENT_SUFFIX, AGENTLESS_PATIENT_SUFFIX}",
+      "results": [
+        {
+          "occurrence": 12,
+          "tag": "ABSOLUTE_AGENT_SUFFIX",
+          "family": "ABSOLUTE_AGENT_SUFFIX",
+          "surface_offset": 22,
+          "word": "tekoar",
+          "word_start": 16
+        },
+        {
+          "occurrence": 17,
+          "tag": "AGENTLESS_PATIENT_SUFFIX",
+          "family": "AGENTLESS_PATIENT_SUFFIX",
+          "surface_offset": 32,
+          "word": "imoetepyramo",
+          "word_start": 23
+        }
+      ],
+      "meaning": "Containing orthographic word with an agent/patient nominalizer tag; the whole word need not be a nominal constituent."
+    }
+  }
+}

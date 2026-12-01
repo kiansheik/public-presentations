@@ -194,3 +194,12 @@
 - Verified with `curl -I https://kiansheik.io/oldtupicorpus/`, `npm run build`, generated slide count/raw-marker checks, `git diff --check`, a no-screenshot Chromium DOM check for slide 9 anchors and QR/grid overlap, and both PDF export commands. The exported PDFs are compressed, so `strings` did not expose the URL directly; link-target verification came from the live Slidev DOM.
 - Made the final-slide neologisms QR image and visible `neo.academiatupi.com` label clickable to `https://neo.academiatupi.com`, preserving the restored one-resource final slide.
 - Verified with `npm run build`, generated slide count/raw-marker checks, `git diff --check`, a no-screenshot Chromium DOM check confirming both final-slide anchors and no QR/stats overlap, and both ENAPOL PDF export commands.
+
+## 2026-12-01
+
+- Prepared four complete Yale/USP presentation drafts on `codex/yale-usp-presentations-20261201`, retaining Slidev and the prior UnB/ENAPOL sources. The author confirmed the November 14 manuscript and UnB Chorus base.
+- Added a scoped shared theme, bundled Charis fonts, canonical examples, source-image components, page numbers, bibliography, actual grammar outputs, four-deck manifest, export/notes helpers, and DOM checking.
+- Delivered 21 Portuguese teaching slides, 29 historical-linguistics slides, 17 Chorus discussion slides, and 29 qualification slides, with PDFs and notes for every slide. Added classroom handouts, Beinecke speaking notes, source audits, a decision register, and qualification rehearsal/committee preparation.
+- Passed all six active web builds, four final PDF exports, 96-slide/96-note parser checks, all-page PDF rendering and visual review, final DOM checks with no geometry/image/markup flags, and `git diff --check`. Fixed review findings and retained their dispositions in the verification record.
+- The current grammar replay passed 42 output checks and five structural/annotation comparisons; the two-expression demonstration also passed. These do not establish independent historical correctness or corpus coverage.
+- Recorded exact final artifact hashes in `deliverables/december-2026/qa/manifest.json`. No dissertation changes, deployment, push, or organizer messages. See `session-handoffs/2026-12-01-yale-usp-presentations.md`.
