@@ -30,7 +30,7 @@ Initial audit: 1 December 2026. Revision reuse recorded 3 December below. This i
 - Orchestrator owns shared files and build integration. Each author owns one deck and its notes. Drafts contain complete core sequences and clearly separated optional slides. PDFs go to `deliverables/december-2026/`.
 - Source audit supplements belong in `notes/december-2026/sources-*.md`; unresolved author decisions are consolidated in `REVIEW.md`.
 
-## Open verification tasks
+## Open verification tasks at the December 1 delivery
 
 The author confirmed the November manuscript and the UnB deck as the prior Chorus presentation. The lyric/translation comparison, public media attribution, two Bowern readings, programme-specific duration check, and focused computational replay are complete. Final slide-render review is recorded in the review files. The exact Beinecke Copia, event end time, playback choices, and qualification speaking duration remain for confirmation.
 
@@ -50,10 +50,18 @@ The fresh replay passed 42 specified output checks and five structural/annotatio
 
 The invocation crops, Studio views, Araújo title, and memẽ source image are unchanged copies of `../latex/doctoral-qualification/assets/` files, with their source titles/locators on slides. Charis SIL files and their OFL license are copied from the same manuscript asset folder. Chorus source images have their separate detailed audit. Existing UnB images remain in their original location and are referenced through DeckImage. No decorative generated images are needed for these evidence-centered decks.
 
-## 3 December reuse and context boundary
+## Initial 3 December reuse and context boundary (historical pass)
 
 The new source layouts reuse `anchieta-arte-grammatica.png` in the teaching, historical, Chorus, and qualification decks; `melhor.png` brings the UnB *viva voz* passage into Chorus; the Portuguese deck uses the attributed Potiguara Toré page; the qualification deck uses the existing dictionary capture. Repeated images across different talks are intentional. Existing Araújo and Chorus scans supply the new covers. No new image was fabricated or altered.
 
 The USP slide 10 query now comes from the submitted manuscript §3.11 (`11-prayer.tex`): patient nominalization in `imoetepyramo` and `serekomemûãmbyramo`. It illustrates retrieval of assigned analyses, not automatic category discovery. The detailed qualification source map is updated.
 
 The four dated editorial reviews distinguish source-supported changes from modeled audience reactions. New conversations with Lisa, Kevin, and Claire were not retrieved; no requirements are attributed to them beyond the December 1 planning record. The public Beinecke listing was rechecked December 3 and still gives 16:00–17:15; a newer direct organizer instruction would control. See the [assessment](notes/december-2026/ASSESSMENT-20261203.md).
+
+## Organizer-brief follow-up on 3 December
+
+The user subsequently supplied two direct Claire emails and a planning synthesis for the other events. [CONFIRMED_BRIEF.md](notes/december-2026/CONFIRMED_BRIEF.md) resolves authority and timing; it supersedes the previous missing-context paragraph. Only concise requirements are stored here, not private messages. Claire’s direct 9:30 announcement overrides 9:25 in the synthesis. Corpus building, documentation, computation and evidence now drive the main research narrative.
+
+The research deck expands to 32 slides: 21 timed, one reference screen, and 10 discussion backups. It follows the actual `araujo_catecismo_1686:0004` record from page 1/scan 37 through editorial decisions and execution. Public corpus surfaces are rendered from authored expressions and are not represented as a complete diplomatic transcription. Studio screenshots show a different record (`0067`, page 5/scan 41) and are labeled as optional interface context. The fresh two-output demonstration passed; the larger 42-output result remains dated 1 December.
+
+The Chorus source bank retains 17 slides but removes the assumption of a 75-minute Kian allocation. Its default prepared selection is 12 minutes including a question and hand-back; supporting history and music remain optional. Beinecke follows the supplied 16:00–17:30 plan. No exact Copia shelfmark or content claim was added after catalogue retrieval failed.

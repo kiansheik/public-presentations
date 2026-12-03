@@ -64,6 +64,7 @@ De onde elas vieram?
 Em 2022, quando me mudei para o Brasil, comecei a prestar mais atenção ao português brasileiro. Algumas palavras despertaram minha curiosidade. Depois encontrei materiais para estudar tupi antigo.
 Versão simples: “Eu queria saber a história das palavras.”
 Dar um exemplo real da própria experiência, sem acrescentar uma história fabricada de erro ou mal-entendido. Perguntar: “Você lembra de uma palavra interessante?” Aceitar uma palavra isolada; não corrigir a pessoa durante a resposta.
+O resumo fornecido pelo autor em 3 de dezembro destaca o pedido de Kevin para ouvir a experiência de aprender português. Escolher uma lembrança real sobre uma prática, uma dificuldade ou uma conversa; contar em até um minuto dentro deste bloco, sem acrescentar tempo ao roteiro.
 Não afirmar que todas as palavras desconhecidas têm origem indígena.
 -->
 
@@ -85,7 +86,7 @@ Não afirmar que todas as palavras desconhecidas têm origem indígena.
 Minha formação é em Ciência de Dados. Eu já trabalhava com programação. Primeiro fiz um conjugador para ajudar no meu próprio aprendizado. O professor Thomas Finbow me incentivou a procurar a pós-graduação. Na USP comecei a estudar linguística de forma mais sistemática.
 Versão simples: “Eu trabalhava com computadores. Queria aprender uma língua. As duas coisas se encontraram.”
 “Pós-graduação” inclui mestrado e doutorado. Não dizer que entrei no doutorado direto em agosto de 2024; a fonte registra ingresso na pós-graduação nessa data.
-Se quiser mencionar CELPE-Bras, Kian deve acrescentar apenas sua experiência e resultado reais. Não há resultado ou data verificados para projetar.
+O resumo de preparação sugere uma breve menção ao CELPE-Bras, mas não informa experiência, resultado ou data. Kian pode acrescentar uma lembrança factual em 20–30 segundos dentro destes dois minutos. Até essa contribuição pessoal, não projetar nem narrar um resultado ou uma história de prova presumidos.
 -->
 
 ---
@@ -207,35 +208,35 @@ Esta imagem é um recorte da abertura da obra, não uma reprodução da capa mod
 
 ---
 
-# Três palavras do dia a dia
+# Que palavras vieram de línguas indígenas?
 
 <p class="kicker">Em duplas · 3 minutos</p>
 
-| Palavra | Qual descrição combina? |
-|---|---|
-| **pipoca** | A. Um animal que vive perto da água |
-| **jacaré** | B. Um alimento feito de milho |
-| **caju** | C. Usamos para fazer suco |
+1. Eu como pipoca no cinema.
+2. Eu vi um jacaré no rio.
+3. Eu gosto de suco de caju.
 
-<p class="reading-prompt">“Eu gosto de…” · “Eu já vi…” · “Eu nunca experimentei…”</p>
+Escolha uma palavra de cada frase. Depois vamos conferir.
+
+<p class="reading-prompt">“Eu acho que a palavra … tem origem indígena.”</p>
 
 <!--
 08 · 3 minutos de interação.
-Pedir para ligar palavra e descrição, sem revelar a solução no slide. Respostas: pipoca B; jacaré A; caju C. As letras estão deliberadamente fora da ordem.
-Versão simples: “Animal, milho ou suco?” Dar os modelos “Eu gosto de…” e “Eu já vi…”.
-Para o grupo mais fluente, pedir onde a pessoa viu ou ouviu a palavra. Quem não conhece nenhuma pode usar as pistas ou ajudar a ler. Não é preciso conhecer tupi para participar.
-Estas descrições são pistas didáticas em português, não traduções literais dos étimos. As três origens são apresentadas no próximo slide com referência lexicográfica.
+Dar 30 segundos para ler e circular uma hipótese por frase, 90 segundos em duplas e um minuto para ouvir escolhas. Respostas previstas: pipoca, jacaré e caju. Elas ainda não estão destacadas; revelar e conferir no slide 9.
+Versão simples: ler uma frase por vez. Se necessário, explicar “pipoca” como alimento de milho, “jacaré” como animal e “caju” como fruta usada em sucos. Essas pistas explicam sentidos atuais, não comprovam uma origem histórica.
+Se ninguém souber, aceitar uma hipótese ou “não sei”. Perguntar “Como podemos conferir?” antes da revelação. Não corrigir pelo som da palavra nem ensinar que uma palavra desconhecida necessariamente tem origem indígena. O ponto é formular uma pergunta e usar uma fonte para respondê-la.
+Para o grupo mais fluente, pedir onde a pessoa já ouviu uma das palavras. Não é preciso conhecer tupi para participar. As três origens são apresentadas no próximo slide com referência lexicográfica.
 -->
 
 ---
 
 # Palavras que o português recebeu
 
-| Palavra e resposta | Uma frase em português |
+| Frase | Palavra com origem tupi |
 |---|---|
-| **pipoca · B** | Eu como pipoca no cinema. |
-| **jacaré · A** | Eu já vi um jacaré. |
-| **caju · C** | Eu gosto de suco de caju. |
+| Eu como **pipoca** no cinema. | pipoca |
+| Eu vi um **jacaré** no rio. | jacaré |
+| Eu gosto de suco de **caju**. | caju |
 
 As três palavras têm origem tupi registrada em dicionário.
 
@@ -245,7 +246,7 @@ As três palavras têm origem tupi registrada em dicionário.
 
 <!--
 09 · 2 minutos de apresentação.
-Conferir as respostas. Explicar “origem” como história da palavra. Essas palavras fazem parte do português. A origem tupi não as torna menos portuguesas no uso atual.
+Conferir as hipóteses com os verbetes citados. Não apresentar uma escolha correta como prova de que o som permite adivinhar etimologias. Explicar “origem” como história da palavra. Essas palavras fazem parte do português. A origem tupi não as torna menos portuguesas no uso atual.
 Versão simples: “As pessoas entram em contato. As palavras também viajam.” Explicar que esse contato ocorreu dentro de relações coloniais desiguais, sem alongar a discussão neste ponto.
 Não decompor pipoca em “pele + estourar” nem oferecer decomposição de jacaré/caju sem trabalhar a análise e sua fonte. O objetivo é reconhecer empréstimos documentados, não inventar uma regra para adivinhar a história de qualquer palavra.
 Pergunta opcional de dez segundos: “Você conhece uma palavra que sua língua recebeu de outra língua?”
@@ -271,7 +272,7 @@ Se permitido, mostrar uma embalagem fechada da paçoca trazida pelo autor como o
 Versão simples: “O mesmo nome pode ter receitas diferentes.” “Amendoim” = peanut; “farinha” = flour.
 ANTES de qualquer distribuição: confirmar a política de alimentos da sala com o docente e as precauções para alergia a amendoim; verificar ingredientes e avisos de contato cruzado no rótulo. Se não estiver confirmado, não distribuir nem abrir o alimento. A atividade funciona só com a palavra e a embalagem. Ninguém precisa comer, tocar ou explicar uma restrição pessoal.
 Não oferecer a decomposição “mão + socar” ou “todo + socar” como fato. Aulete registra a origem tupi; não resolve aqui toda a análise histórica.
-A pergunta final é uma escolha de resposta, não mais uma rodada obrigatória. Ouvir uma resposta curta dentro dos dois minutos. Se ninguém conhecer paçoca, o quadro já permite comparar ingredientes; seguir sem esperar experiência prévia.
+A pergunta final é uma escolha de resposta, não mais uma rodada obrigatória. Com a embalagem visível, priorizar “Que palavra vocês reconhecem no rótulo?”. Mostrar o nome e um ingrediente; só depois conectar o objeto à origem registrada da palavra. Sem embalagem, usar a comparação projetada. Ouvir uma resposta curta dentro dos dois minutos. Se ninguém conhecer paçoca, o quadro já permite comparar ingredientes; seguir sem esperar experiência prévia.
 -->
 
 ---
@@ -428,7 +429,7 @@ Quem fala? Que lugar aparece? O que essa pessoa percebe?
 
 <!--
 16 · 4 minutos de interação.
-Não resumir uma obra não relida nem inventar uma citação. As obras fazem parte da preparação informada pelos docentes. Pedir aos estudantes que tragam um exemplo do que efetivamente leram ou viram.
+Não resumir uma obra não relida nem inventar uma citação. As obras constam no resumo de preparação fornecido pelo autor. Pedir aos estudantes que tragam um exemplo do que efetivamente leram ou viram.
 Dividir: trinta segundos para recordar, noventa segundos em duplas, dois minutos para duas respostas e uma relação com fontes históricas ou espaços urbanos/ambientais.
 Versão simples: “Quem fala? Sobre qual lugar? O que essa pessoa vê?” Aceitar português simples e vocabulário oferecido pelo docente. Pergunta adicional para intermediários: “Uma cidade pode ter mais de uma história?”
 Krenak e Patrícia Ferreira Pará Yxapy têm percursos e pertencimentos próprios. Não apresentá-los como falantes de tupi antigo ou representantes de uma única visão indígena. Não transformar sua produção em prova de uma afirmação gramatical sobre tupi.
@@ -475,23 +476,25 @@ Encerrar aqui a sequência principal. Os slides seguintes são reservas, a selec
 
 ---
 
-<p class="kicker">Opcional · Escuta · substitui parte da demonstração</p>
+<p class="kicker">Opcional · Escuta · substitui a demonstração do slide 12</p>
 
 # Uma aula em conversa
 
 [Aula com Guyraakanga Potiguara e Kian Sheik](https://www.youtube.com/watch?v=gmCtlKj4S5E)
 
-Antes de ouvir, escolha uma pergunta.
+Guyraakanga Potiguara e Kian Sheik<br>
+Uma conversa sobre tradições Potiguara.
 
-- Quem está falando?
-- Que palavra você reconhece?
-- O que você gostaria de perguntar?
+<p class="reading-prompt">Anote uma palavra que você reconhece.</p>
+
+“Eu ouvi…”
 
 <p class="source">Registro de aula indicado por Kian; Guyraakanga Potiguara e Kian Sheik. Data não verificada; título descritivo no relatório de doutorado.</p>
 
 <!--
-19 · OPCIONAL, até 3 minutos; usar somente após prévia seleção de 30–60 segundos de trecho pelo apresentador.
+19 · OPCIONAL, até 3 minutos no lugar dos três minutos do slide 12; usar somente após prévia seleção de 30–60 segundos de trecho pelo apresentador. Na rota de 45 minutos, omitir.
 O link consta na bibliografia atual, indicado pelo autor. A extração web não permitiu reproduzir o vídeo nem verificar um ponto de entrada nesta preparação. Não há timecode inventado. Confirmar acesso, conteúdo do trecho, crédito e adequação de exibição com os participantes antes da aula. Não usar arquivo comunitário não listado; não baixar nem redistribuir a gravação.
+Ao selecionar o trecho, preparar uma legenda curta em português que o situe e nomear a língua ou variedade efetivamente ouvida. Não presumir a língua de cada passagem pelo título do vídeo ou pelo pertencimento do participante. Apresentar quem está falando antes de tocar. Esses dados dependem da escuta prévia e não foram inventados nesta revisão.
 Caso o trecho não esteja selecionado e autorizado para esse uso, omitir o slide. A aula principal é completa sem vídeo.
 Após a escuta, não pedir tradução de fala ainda não apresentada. Pedir uma observação. Uma gravação contemporânea é prática contemporânea; não é registro sonoro do século XVI.
 -->

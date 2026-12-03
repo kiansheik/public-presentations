@@ -28,4 +28,4 @@ for (const plan of plans.decks) {
     console.log(`${plan.slug}: ${route.name}; ${sequence.length} slides, ${total / 60} min including ${route.bufferSeconds}s reserve`)
   }
 }
-console.log('Planning checks passed. A human rehearsal and organizer confirmation are still required.')
+console.log('Planning checks passed. Delivery speed still needs human rehearsal; consult CONFIRMED_BRIEF.md for confirmed allocations and open decisions.')

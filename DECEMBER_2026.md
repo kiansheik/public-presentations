@@ -1,6 +1,6 @@
 # Yale and USP presentations · December 2026
 
-**3 December revision:** the four editable Slidev decks and presenter guides now use a fuller, source-led sequence and the UnB slate/gold visual language. Start with the [assessment](notes/december-2026/ASSESSMENT-20261203.md) and [continuation handoff](docs/agent/session-handoffs/2026-12-03-yale-usp-revision.md). New Lisa/Kevin/Claire correspondence was unavailable; current schedules remain provisional.
+**3 December brief alignment:** Claire’s direct emails and Kian’s supplied planning synthesis are incorporated in the [current delivery brief](notes/december-2026/CONFIRMED_BRIEF.md). The research talk is **9:30, 37 Hillhouse G-08, about 45 minutes plus discussion**. Chorus is a selectable source bank for a shared class with Anna, not a 75-minute lecture. The UnB source-led style remains. Start with the [latest handoff](docs/agent/session-handoffs/2026-12-03-organizer-brief-alignment.md); the [earlier assessment](notes/december-2026/ASSESSMENT-20261203.md) records the preceding stylistic pass.
 
 **Artifact status:** PDFs, extracted speaker notes, and QA manifests under `deliverables/december-2026/` are the **1 December snapshots**, not exports of the revised sources. They were deliberately not overwritten under the repo’s generated-file instruction. Use Slidev for this revision; create rehearsal exports in `/tmp` with the commands below.
 
@@ -11,11 +11,18 @@ The package includes four editable Slidev presentations, presenter guides, two c
 | Presentation | PDF snapshot (1 Dec; stale) | Revised editable source | Timing |
 |---|---|---|---|
 | Portuguese classes, 7 December | [Teaching deck](deliverables/december-2026/yale-portuguese-2026.pdf) | [Markdown](decks/yale-portuguese-2026.md) | 18 core + 2 optional + references; 25 min presentation, 14 min interaction, questions and margin |
-| Historical linguistics, 8 December | [Research deck](deliverables/december-2026/yale-historical-linguistics-2026.pdf) | [Markdown](decks/yale-historical-linguistics-2026.md) | 25 core including references + 4 optional; about 44 min, adjustable discussion |
-| Multilingual Encounters, 8 December | [Chorus discussion](deliverables/december-2026/yale-chorus-2026.pdf) | [Markdown](decks/yale-chorus-2026.md) | 14 core + 3 optional; 75-min activity plan or 50-min cut; exposition is part of that time |
+| Historical linguistics, 8 December | [Research deck](deliverables/december-2026/yale-historical-linguistics-2026.pdf) | [Markdown](decks/yale-historical-linguistics-2026.md) | 21 timed + references + 10 discussion backups; 42 min modeled delivery + 3 min reserve |
+| Multilingual Encounters, 8 December | [Chorus discussion](deliverables/december-2026/yale-chorus-2026.pdf) | [Markdown](decks/yale-chorus-2026.md) | 17 selectable source slides; prepare 12 min, with 10/15/25-min alternatives only if useful or invited |
 | USP qualification, 16 December | [Qualification deck](deliverables/december-2026/usp-qualification-2026.pdf) | [Markdown](decks/usp-qualification-2026.md) | 23 core + 6 supplements; 28:15 modeled including transitions; 20-min cut |
 
 The qualification duration is a rehearsal choice. The consulted Linguistics programme rules do not specify oral presentation length. Confirm the expected duration locally before final rehearsal.
+
+Local previews started for this review (they require the local processes to remain running):
+
+- [Portuguese workshop](http://localhost:3040/) · [research talk](http://localhost:3041/)
+- [Chorus, starting with the printed page](http://localhost:3042/4) · [qualification](http://localhost:3043/)
+
+Use `/presenter/` on the same port for notes. To restart the four previews, run the commands below in separate terminals.
 
 ## Notes and preparation
 
@@ -24,6 +31,7 @@ The qualification duration is a rehearsal choice. The consulted Linguistics prog
 - [Chorus presenter guide and full media credits](notes/december-2026/chorus-presenter.md) and [ten-minute preparatory reading](notes/december-2026/chorus-handout.md).
 - [Beinecke speaking notes](notes/december-2026/beinecke.md), reusing selected Chorus slides.
 - [Qualification preparation, likely committee questions, evidence-based responses, and rehearsal plan](notes/december-2026/qualification-preparation.md).
+- [Current delivery brief](notes/december-2026/CONFIRMED_BRIEF.md), [Portuguese brief review](notes/december-2026/review-portuguese-brief-20261203.md), [research brief review](notes/december-2026/review-historical-brief-20261203.md), and [Chorus brief review](notes/december-2026/review-chorus-brief-20261203.md).
 - [Source map](SOURCE_MAP.md), [remaining decisions](REVIEW.md), and [validation record](notes/december-2026/VERIFICATION.md).
 
 Every slide has notes in its trailing HTML comment. Extracted copies are in `deliverables/december-2026/*-speaker-notes.md`. These copies are generated and still reflect 1 December. Edit deck comments; generate temporary copies for review before replacing the tracked release artifacts.
@@ -41,10 +49,10 @@ DECEMBER_OUTPUT_DIR=/tmp/december-2026-review npm run export:december
 DECEMBER_OUTPUT_DIR=/tmp/december-2026-review npm run notes:december
 
 # One deck, editable local presenter view
-npm run dev:yale-portuguese-2026
-npm run dev:yale-historical-linguistics-2026
-npm run dev:yale-chorus-2026
-npm run dev:usp-qualification-2026
+npm run dev:yale-portuguese-2026 -- --port 3040
+npm run dev:yale-historical-linguistics-2026 -- --port 3041
+npm run dev:yale-chorus-2026 -- --port 3042
+npm run dev:usp-qualification-2026 -- --port 3043
 
 # One PDF
 DECEMBER_OUTPUT_DIR=/tmp/december-2026-review node scripts/december-2026.mjs pdf usp-qualification-2026

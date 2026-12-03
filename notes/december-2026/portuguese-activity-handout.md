@@ -10,21 +10,25 @@ Eu comecei a estudar português porque __________________________________
 
 Eu quero usar português para ___________________________________________
 
-## 2. Palavras conhecidas
+## 2. Histórias dentro das frases
 
-Ligue cada palavra a uma descrição.
+Em cada frase, circule uma palavra que você acha que tem origem indígena. Converse com uma pessoa; depois vamos conferir as hipóteses.
 
-| Palavra | Descrição |
-|---|---|
-| pipoca | A. Um animal que vive perto da água |
-| jacaré | B. Um alimento feito de milho |
-| caju | C. Usamos para fazer suco |
+1. Eu como pipoca no cinema.
+2. Eu vi um jacaré no rio.
+3. Eu gosto de suco de caju.
 
-Escreva uma frase com uma dessas palavras.
+Eu acho que a palavra __________________________ tem origem indígena.
+
+Como podemos conferir? ________________________________________________
+
+Para continuar depois da aula, escolha uma dessas palavras e escreva sua própria frase.
 
 _______________________________________________________________________
 
-O Dicionário Caldas Aulete registra origem tupi para essas três palavras. As descrições acima são pistas em português, não traduções literais dos étimos.
+**O objeto da aula: paçoca.** Na embalagem ou no slide, eu reconheço a palavra:
+
+_______________________________________________________________________
 
 ## 3. Falar sobre alguém ou chamar alguém
 
@@ -48,5 +52,7 @@ Hoje eu aprendi ________________________________________________________
 Agora eu quero saber ___________________________________________________
 
 Para explorar: [dicionário e ferramentas de tupi antigo](https://kiansheik.io/nhe-enga/) · [corpus de tupi antigo](https://kiansheik.io/oldtupicorpus/).
+
+Para conferir as origens discutidas na aula: [Dicionário Caldas Aulete](https://www.aulete.com.br/), verbetes *pipoca*, *jacaré*, *caju* e *paçoca*. O significado atual e a história de uma palavra são perguntas diferentes.
 
 Não é necessário consumir ou tocar alimentos para participar de nenhuma atividade.

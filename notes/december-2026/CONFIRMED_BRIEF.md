@@ -1,0 +1,29 @@
+# Delivery brief · reconciled 3 December 2026
+
+This is a concise requirements record, not a transcript of private correspondence. It uses Claire's two emails pasted by Kian and the planning synthesis supplied in the same follow-up. Direct organizer wording controls when it conflicts with the synthesis; the synthesis supplies the current working instructions for Kevin, Adriana, Lisa, and the Beinecke.
+
+| Occasion | Current instruction | Consequence for the material |
+|---|---|---|
+| Portuguese classes, Monday 7 December | 9:25, 10:30, 14:35; 50 minutes each; Portuguese. User synthesis reports Kevin's request for Kian's language-learning experience alongside the Tupi project. | One reusable workshop; familiar sentences, supported word histories, paçoca, personal motivation, student responses, and one accessible tool example. Approximately 25–30 minutes of planned explanation. |
+| Claire's departmental invitation, Tuesday 8 December | **9:30**, **37 Hillhouse G-08**, about **45 minutes plus discussion**. Department invited; corpus building and documentation matter alongside computation and evidence. | A mixed linguistics audience. Follow one historical passage through access, editorial decisions, authored analysis, and evaluation. Invite criticism before qualification. |
+| Multilingual Encounters, Tuesday 8 December | 14:35–15:50, **HQ 129**, shared with **Anna More**. User synthesis reports Lisa's request for lyric/translation discussion, background slides available, and no need for a formal presentation. | A selectable source bank with a short prepared contribution. The 75-minute class is not Kian's speaking allocation. Keep history and performance modules available if invited. Spoken language remains unconfirmed. |
+| Beinecke, Tuesday 8 December | **16:00–17:30, Room 38/39**, shared with Lisa, Anna, and Erika in the supplied plan. | Prepare a five-minute account of linguistic contribution and one decision. This is a preparation target, not a confirmed exclusive allocation. No separate deck. |
+| USP qualification, Wednesday 16 December | Portuguese; expected oral duration still to confirm. Submitted November 14 manuscript remains the academic anchor. | Preserve the research argument, results and limits, and completion plan. Maintain a 30-minute preparation route and an explicit 20-minute alternative. |
+
+## Resolved conflicts and distinctions
+
+- Claire's later announcement says **9:30**; it supersedes **9:25** in the attached synthesis and older notes. Do not advertise the earlier class period as the talk's required length or assume a fixed Q&A duration.
+- “Reconstruction” in the announcement is a broad description of the visit. The talk explains historical textual/grammatical reconstruction without claiming Proto-Tupi-Guarani reconstruction, automatic recovery of lost speech, or retrieval of a lost score.
+- The five-step research sequence in the synthesis is a planning recommendation, not a quotation or detailed prescription from Claire.
+- The supplied **17:30** Beinecke end time controls the working plan. The older public listing's **17:15** is retained only as a documented discrepancy, not as an instruction overriding Kian's context.
+- No additional deck is needed for lunches, coffee, or the governance roundtable. No separate CLAY talk or extra Giseli class is confirmed in the supplied plan.
+
+## Still requiring author or organizer information
+
+1. Lisa's spoken language and how the conversation will be shared with Anna. English source slides remain usable; original Tupi and Portuguese stay intact.
+2. A real CELPE-Bras detail or anecdote if Kian wants to include one. The suggestion to mention it does not establish a result, date, or remembered experience.
+3. Exact selected media excerpts and room playback. They are optional and must not expand the fixed teaching/research allocations.
+4. USP oral duration. Yale feedback can refine explanations and evaluation questions; it does not authorize changing the submitted project's scope.
+5. Exact Beinecke Copia identity and contents. A catalogue title, related publication, or press account does not establish that a specific copy contains the lyrics.
+
+The route manifest records preparation estimates separately from these requirements. Timing simulations remain hypothetical until measured in Kian's rehearsal.

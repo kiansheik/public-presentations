@@ -2,13 +2,17 @@
 
 Last updated: 2026-12-03
 
-## December 3 revision (current source state)
+## December 3 organizer-brief alignment (current source state)
 
-The four editable Yale/USP decks on `codex/yale-usp-presentations-20261201` have been revised after comparison with UnB. Read the [assessment](../../notes/december-2026/ASSESSMENT-20261203.md) and [new handoff](session-handoffs/2026-12-03-yale-usp-revision.md) first. The slate/ivory/gold theme now uses source-led covers and text/facsimile compositions. Worked examples, teaching prompts, source comparisons, and contribution framing are fuller; counts remain **21 / 29 / 17 / 29**, all with notes.
+Start with [DECEMBER_2026.md](../../DECEMBER_2026.md), the [reconciled brief](../../notes/december-2026/CONFIRMED_BRIEF.md), and the [latest handoff](session-handoffs/2026-12-03-organizer-brief-alignment.md). The branch remains `codex/yale-usp-presentations-20261201`. Claire's direct emails establish **December 8, 9:30, 37 Hillhouse G-08, about 45 minutes plus discussion**. Kian's supplied synthesis guides the Portuguese classes and shared Lisa/Anna class; it is distinguished from original correspondence.
 
-Eight modeled routes cover Portuguese 50/45 minutes, historical linguistics 45/30, Chorus 75/50, and USP 30/20. They pass `node scripts/check-december-rehearsal.mjs`; they are not measured rehearsals or organizer-confirmed allocations. All six active decks build. A selected Portuguese DOM check passed; full four-deck geometry/image verification is pending because Chromium launch was sandbox-blocked and two automatic approval reviews timed out. No Playwright screenshots were taken.
+The UnB source-led style is retained. Portuguese now uses sentence-level discovery before revealing loanwords. The research talk follows one real Araújo record from source page through editorial decisions, public lookup, authored analysis and evaluation; technical detail moves to backups. Chorus is a 17-slide source bank with a **12-minute prepared contribution**, not ownership of the 75-minute class. Beinecke follows the supplied **16:00–17:30** plan, with 5/3-minute contribution targets. USP has a 28:15 modeled route within a provisional 30-minute allocation; its actual oral duration remains unconfirmed.
 
-**New Lisa/Kevin/Claire conversations were unavailable** and remain the next context dependency. The newer reviews and guide timing supersede the December 1 prose. **Tracked PDFs, extracted speaker notes, and QA manifests remain the December 1 snapshots and are stale** relative to the revised decks, under the generated-file instruction. Temporary notes are in `/tmp/december-2026-review/`; use `DECEMBER_OUTPUT_DIR` for temporary exports. No deployment, organizer messages, dissertation changes, or new corpus validation occurred.
+Current counts are **21 / 32 / 17 / 29**, with **99 notes**. All six builds, all 12 route checks, and all four no-screenshot DOM checks pass with zero geometry, image or markup flags. Four current temporary PDFs and extracted notes are in `/tmp/december-2026-brief-review/`; PDFKit confirms the expected page counts. A fresh two-expression grammar demonstration and a deployed `rub` → `uba` → prayer attestation lookup passed. The lookup's displayed ID differs from the stored record ID, and its UI does not link directly to the scan; the talk makes the separate return to prepared source metadata explicit.
+
+**Tracked PDFs, extracted notes, and QA manifests remain stale December 1 snapshots** under the generated-file instruction. Current exports were kept outside the repo. DOM fit and page-count checks do not replace direct visual review or an aloud rehearsal. Local previews were started at **localhost:3040 / 3041 / 3042/4 / 3043**; see the entry point for restart commands. No Playwright screenshots, deployment, merge, organizer messages, dissertation edits or whole-corpus validation were performed.
+
+The [earlier assessment](../../notes/december-2026/ASSESSMENT-20261203.md) and [preceding handoff](session-handoffs/2026-12-03-yale-usp-revision.md) preserve the initial style pass. Their missing-context, Chorus 75/50-route and pending full-DOM statuses are superseded. Remaining decisions are in [open questions](open-questions.md) and [REVIEW.md](../../REVIEW.md).
 
 ## December 1 delivery (historical snapshot)
 

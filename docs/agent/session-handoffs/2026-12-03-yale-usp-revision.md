@@ -1,5 +1,7 @@
 # Handoff · Yale/USP presentation revision · 3 December 2026
 
+**Historical pass:** this records the earlier December 3 revision. The later [brief reconciliation](../../../notes/december-2026/CONFIRMED_BRIEF.md) and [new handoff](2026-12-03-organizer-brief-alignment.md) supersede its missing-correspondence status, old Chorus 75/50 routes, and pending Chromium check.
+
 ## Goal
 
 Assess and improve `codex/yale-usp-presentations-20261201`, recovering the stronger style and source-led explanation of UnB, testing audience/timing scenarios, and leaving concrete next work for an agent with the newer Lisa/Kevin/Claire context. Work began at clean local/remote commit `7e34410b4c86db0fb098b3d475869feceb42fe96`.

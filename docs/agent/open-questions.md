@@ -2,13 +2,22 @@
 
 ## December 2026 presentations
 
-As of December 3, the newer Lisa/Kevin/Claire conversations are still unavailable. Reconcile them before fixing speaking allocations, class activities, readings, or media. The [current handoff](session-handoffs/2026-12-03-yale-usp-revision.md) orders this work. Full-set DOM verification and direct visual acceptance remain pending; the checked-in December 1 PDF/notes/QA artifacts are stale relative to revised sources. Source/count/build checks are not an oral rehearsal or visual approval.
+Claire's direct emails and the user's supplied planning synthesis are reconciled in [CONFIRMED_BRIEF.md](../../notes/december-2026/CONFIRMED_BRIEF.md). Claire's 9:30 start and 45-minute talk are established; the supplied 17:30 Beinecke end time controls this plan. Full four-deck DOM checks now pass. See the [current handoff](session-handoffs/2026-12-03-organizer-brief-alignment.md).
 
-The November 14 qualification manuscript and UnB reuse base were confirmed by the author. Current content decisions are consolidated in [REVIEW.md](../../REVIEW.md): expected qualification speaking duration, optional video excerpts, classroom food policy, the Beinecke end-time discrepancy, exact Copia identity/contents, and unresolved linguistic analyses. These do not prevent use of the completed drafts. The qualification preparation document retains evidence-based responses rather than presenting computational output as adjudication.
+Remaining author/organizer decisions:
+
+- Direct visual review and an aloud rehearsal, especially source reading and student-response time. Modeled routes are not measured delivery times.
+- Lisa's spoken language, entry cue and sharing with Anna. A 12-minute prepared selection is a target, not a confirmed slot.
+- Personal learning anecdotes or CELPE-Bras details if used; exact optional clips and room audio. The Portuguese activity works with a closed package or word prompt.
+- USP oral duration. Preserve the submitted November 14 manuscript's scope; incorporate only actual later Yale feedback.
+- Exact Beinecke Copia identity/contents and remaining linguistic/source decisions, including physical folio collation for the Anchieta passage. The digital quotation locator is checked; it is not a new physical-copy verification.
+- Replacement of tracked generated PDFs/notes/QA once requested. They remain December 1 snapshots; current temporary exports are in `/tmp/december-2026-brief-review/`.
+
+The November 14 qualification manuscript and UnB reuse base were confirmed by the author. [REVIEW.md](../../REVIEW.md) consolidates decisions; the qualification preparation guide retains evidence-based answers without treating computation as historical adjudication.
 
 ## Earlier repository questions
 
 - Confirm whether `public-presentations` is the final GitHub repository name. `scripts/build-all.mjs` uses that as the local fallback base path and `GITHUB_REPOSITORY` in Actions.
 - Confirm whether a tracked source-level `index.html` is wanted. The deployed landing page is currently generated as `dist/index.html`.
-- The active manifest now contains six decks. Confirm the publication scope before a future deployment; the December task requested local delivery and a commit.
+- The active manifest now contains six decks. Confirm the publication scope before a future deployment; the December task requests branch commits/pushes, not publication.
 - Decide whether `@slidev/theme-default` should remain installed as an optional fallback theme or be removed in a later dependency cleanup.

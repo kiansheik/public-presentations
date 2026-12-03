@@ -1,5 +1,7 @@
 # Yale and USP revision assessment · 3 December 2026
 
+**Historical pass:** this records the earlier December 3 revision. The later [brief reconciliation](CONFIRMED_BRIEF.md) and [new handoff](../../docs/agent/session-handoffs/2026-12-03-organizer-brief-alignment.md) supersede its missing-correspondence status, old Chorus 75/50 routes, and pending Chromium check.
+
 The December 1 branch was a careful, usable first draft, but its presentation quality lagged behind the UnB workshop. Many slides named a distinction without giving the audience enough material to work through it. The new cream/teal treatment also broke continuity with the author's established slate canvas, warm quotations, and large source images. Passing build, overflow, and PDF checks did not establish stylistic quality or oral intelligibility.
 
 This pass improves the editable decks rather than expanding every talk indiscriminately. Counts remain **21 Portuguese, 29 historical linguistics, 17 Chorus, and 29 qualification**. The substantive unit of expansion is a source, a worked explanation, or an activity with a clear response—not another list of topics.

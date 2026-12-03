@@ -92,3 +92,9 @@ All displayed primary-source images were visually inspected. The Mimoso excerpt 
 4. Confirm the latest event end time and the instructor's preferred amount of video.
 
 Resolved during author review: UnB is the prior Chorus presentation. Kian also confirmed that the 14 November qualification manuscript cited in the classroom language-history slide was the submitted version.
+
+## Follow-up source check, 3 December
+
+The UnB `melhor.png` crop was inspected again and compared with Emerson José Silveira da Costa's transcription in `../nhe-enga/docs/primary_sources/emerson_arte_anchieta.html`, lines 587–594, block `8`, immediately before *Dos Nomes. Cap. IIII*. A useful digital locator is [transcription block 8](https://kiansheik.io/nhe-enga/docs/primary_sources/emerson_arte_anchieta.html#8). This is a transcription locator, not a new collation of the physical leaf numbering. The slide quotation is lightly modernized and its historical/speaker distinction remains visible.
+
+Targeted searches of Yale catalogue indexing for Mimoso, the *Tragicomedia*, and *Copia de una comedia* did not retrieve a matching copy-level record. Direct access to the Yale catalogue search also failed through the web tool. The MacMillan project article confirms acquisitions but does not resolve exact shelfmarks or contents. No new claim about the Beinecke Copia follows. Use the [current brief](CONFIRMED_BRIEF.md) for event planning rather than this source audit's older scheduling notes.

@@ -7,3 +7,13 @@ Fresh execution reproduced the manuscript's 42 controlled expressions. The small
 Bowern 2015 was read through the publisher's full text, particularly §§2–3 and 6. Bowern 2016 was read through the University of Hawai‘i repository at the specific sections listed in the presenter notes. Dockum and Bowern's “Swadesh lists are not long enough” was located bibliographically, but the full-text endpoint was inaccessible; it is deliberately not cited as read and no numerical sampling claim is transferred to Old Tupi grammar.
 
 Current local source uncertainty remains visible: the Araújo first-edition goal is unfinished; the VLB edition pointer in the manuscript's open questions is unresolved; lexical-value equality is not discourse identity; the initial i analysis and temporal construction analyses remain open. The B deck is based on the verified current local manuscript bytes, confirmed by the author as the submitted version on 1 December.
+
+## Execution and provenance follow-up, 3 December
+
+`python3 scripts/december-demo.py --output /tmp/december-demo-brief-20261203.json` reproduced the two father outputs and their literal annotations on the current local engine. This narrow rerun is distinct from the 42-expression December 1 snapshot; no fresh full replay or independent linguistic adjudication is claimed.
+
+The departmental brief is now based on Claire's emails pasted by the author: 9:30, 37 Hillhouse G-08, approximately 45 minutes plus discussion. The revised talk distinguishes the historical page, the target reading, corpus records rendered from authored expressions, and a future independent collation. A searchable generated surface is not automatically a diplomatic transcription. See [the current brief](CONFIRMED_BRIEF.md) and the new editorial review.
+
+The corpus frontend’s expression-index identifier differs from the ground-truth `:0004` ID. Cross-review of `dictionary/utils.py` and `frontend/src/App.jsx` established that its displayed attestations omit the stored page/section fields and do not link directly to the shown scan. The demonstration therefore returns explicitly to the prepared record and facsimile, rather than suggesting a continuous UI path.
+
+Integration subsequently verified one deployed lookup on 3 December: search `rub`, find `uba` / `pai`, expand its attestations, and locate `oré rub ybakype tekoar imoetepyramo nde rera toîkó`. The displayed expression ID was `araujo_catecismo_1686:3`; annotations were visible and that attestation contained no source link. This is a bounded public-browser observation, distinct from the stored record `:0004` and from source adjudication. The temporary report is `/tmp/december-live-lookup-20261203.json`; no screenshot was taken.

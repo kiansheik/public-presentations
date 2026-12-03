@@ -555,6 +555,7 @@ Q21 · 0:45 · Abreviável, mas conservar resposta para a arguição.
 Os 42 créditos superam os 36 exigidos para o doutorado direto. As seis disciplinas concluídas receberam conceito A. O registro de setembro documenta esse estado; não são totais atualizados automaticamente.
 A formação em sintaxe deslocou um projeto centrado em conjugações para relações entre expressões e orações. A formação histórica e de ensino também informa o tratamento das fontes e dos materiais atuais.
 Yale está previsto para 7–8 de dezembro no momento em que este material foi preparado. Atualizar a fala oral após os eventos, sem antecipar resultados ou incorporar apresentações ainda futuras como já realizadas.
+O convite de Claire confirma uma exposição de cerca de 45 minutos para uma audiência departamental interessada em corpus, documentação, computação e evidência. Registrar as perguntas recebidas depois do encontro e separar ajustes de explicação de mudanças de escopo a discutir com o orientador.
 -->
 
 ---

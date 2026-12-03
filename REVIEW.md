@@ -1,6 +1,6 @@
 # Decisions before delivery and rehearsal
 
-**3 December priority:** reconcile the newer Lisa, Kevin, and Claire conversations before choosing final routes. They were not accessible during this revision. See the [assessment](notes/december-2026/ASSESSMENT-20261203.md) and [handoff](docs/agent/session-handoffs/2026-12-03-yale-usp-revision.md). The December 1 PDFs/QA are historical artifacts, not validation of the revised sources. Modeled timing is not a measured rehearsal.
+**Current brief:** Claire’s direct emails and the author’s planning synthesis have now been reconciled in [CONFIRMED_BRIEF.md](notes/december-2026/CONFIRMED_BRIEF.md). Claire’s start is **9:30** and her requested talk is **about 45 minutes plus discussion**. Lisa’s session is a shared conversation with Anna; the deck is a source bank. The [latest handoff](docs/agent/session-handoffs/2026-12-03-organizer-brief-alignment.md) supersedes the earlier missing-correspondence status. Tracked December 1 PDFs/QA remain snapshots; timing models still need human rehearsal.
 
 The four complete drafts use the November 14 manuscript, confirmed by the author as the submitted qualification version. The author also confirmed the UnB presentation as the appropriate Chorus base. These two questions are resolved.
 
@@ -12,8 +12,10 @@ The four complete drafts use the November 14 manuscript, confirmed by the author
 | Paçoca | Vocabulary activity works with a closed package or no food | Confirm classroom food rules, ingredients, and peanut-allergy precautions before sharing |
 | Portuguese video | Optional public link with credit; no fabricated timestamp | Select and review a short appropriate excerpt, or omit |
 | Chorus video | Attributed public concert/documentary links and published listening prompts | Confirm instructor's preferred excerpt and room audio |
-| Beinecke timing | Speaking notes fit either 75 or 90 minutes | User schedule ends 17:30; current public listing ends 17:15; follow organizers' latest instruction |
-| Qualification length | Complete 25–30-minute core and 20-minute route | Confirm expected oral duration; consulted programme rules do not prescribe it |
+| Beinecke contribution | Current supplied plan: 16:00–17:30, Room 38/39; five-minute contribution prepared | Follow the shared event’s cues; five minutes is a preparation target, not a confirmed exclusive allocation |
+| Qualification length | Full route modeled at 28:15 within 30 minutes; explicit 20-minute alternative | Confirm expected oral duration; consulted programme rules do not prescribe it |
+
+| Lisa’s spoken language | Original Tupi/Portuguese remain intact; English explanatory source bank | Confirm spoken language and entry point with Lisa/Anna |
 
 ## Scholarly questions retained
 

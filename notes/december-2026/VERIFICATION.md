@@ -1,5 +1,23 @@
 # Delivery verification
 
+## 3 December follow-up: organizer brief and source workflow
+
+This section supersedes the earlier missing-correspondence and pending-layout statuses. Claire’s supplied direct emails and Kian’s planning synthesis are reconciled in [CONFIRMED_BRIEF.md](CONFIRMED_BRIEF.md). It does not convert modeled timing into a human rehearsal or optional contribution targets into confirmed allocations.
+
+- Git fetch, safe checkout, and `pull --ff-only` completed from clean `8eb7a48`; no local work was discarded.
+- Six active web builds pass. Four revised deck counts are **21 / 32 / 17 / 29**, totaling **99 slides with 99 notes**.
+- All **12 route plans** pass budget, order, protected-slide, image-path, count, and note checks. They include 12/10/15/25-minute class contribution options and 5/3-minute Beinecke options, not ownership of either shared event.
+- Full four-deck DOM checks pass: zero geometry flags, broken images or raw-markup failures. The checker includes captions and source/rendered count agreement. Report: `/tmp/december-layout-brief-final.json`. No Playwright screenshots were taken.
+- Four temporary PDFs exported successfully to `/tmp/december-2026-brief-review/`; native PDFKit verified **21, 32, 17, 29 pages**. Notes were extracted to the same directory. This verifies export and page count, not a rendered visual review or author acceptance.
+- The two-expression grammar demo passed on the current sibling engine, including nominal/vocative annotations. Report: `/tmp/december-demo-brief-20261203.json`. The larger 42-expression replay remains the dated December 1 evidence.
+- A deployed `rub` lookup reached `uba` / `pai` and the exact prayer attestation with annotations. Its displayed ID `araujo_catecismo_1686:3` differs from stored record `:0004`, and it has no direct facsimile link. The talk now makes the return to separately prepared metadata/scan explicit. Report: `/tmp/december-live-lookup-20261203.json`.
+- Local preview URLs on ports **3040–3043** returned HTTP 200; restart commands are in [DECEMBER_2026.md](../../DECEMBER_2026.md).
+- `git diff --check` and documentation-link checks pass. Tracked generated PDFs/notes/QA remain the clearly labeled December 1 snapshots, per repository instructions.
+
+Remaining: direct visual review and an aloud rehearsal by Kian; Lisa’s spoken language and entry cue; personal anecdotes/CELPE-Bras detail if used; media selections and room audio; USP oral duration; exact Copia identity/contents. No deployment, merge, organizer message, dissertation change, or whole-corpus validation was performed.
+
+## Earlier verification record
+
 1 December 2026. This record describes the delivered files, not advisor, institutional, community, or classroom approval. Exact source/PDF hashes and page counts are in [the artifact manifest](../../deliverables/december-2026/qa/manifest.json).
 
 ## Final artifacts and checks

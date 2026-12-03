@@ -4,13 +4,13 @@
 
 A apresentação acompanha o relatório local de 14 de novembro de 2026, **609 páginas**, SHA-256 `407ca82693ef0172da0adb45405e2c8697656afab45c4c5bfb76336a16013598`. O autor confirmou na sessão de 1º de dezembro que este é o manuscrito enviado à banca. A identificação do depósito se apoia nessa confirmação, sem atribuir a ela uma verificação administrativa independente.
 
-A [Resolução CoPGr 8404, de 20 de abril de 2023](https://leginf.usp.br/resolucoes/resolucao-copgr-no-8404-de-20-de-abril-de-2023/), especialmente VII.4–5 e VII.11–12, e a [página do Programa para alunos regulares](https://linguistica.fflch.usp.br/pos/aluno-regular) foram consultadas em 1º de dezembro de 2026. Esses trechos exigem que o relatório cubra atividades acadêmicas, projeto e resultados e tratam da capacidade de desenvolver a tese independentemente. **Não estabelecem nesses textos uma duração para a exposição oral.** Não se importou uma regra de outro programa da USP. A duração de 25–30 minutos abaixo é uma escolha de preparação, a confirmar com o orientador ou a secretaria.
+A [Resolução CoPGr 8404, de 20 de abril de 2023](https://leginf.usp.br/resolucoes/resolucao-copgr-no-8404-de-20-de-abril-de-2023/), especialmente VII.4–5 e VII.11–12, e a [página do Programa para alunos regulares](https://linguistica.fflch.usp.br/pos/aluno-regular) foram consultadas em 1º de dezembro de 2026. Esses trechos exigem que o relatório cubra atividades acadêmicas, projeto e resultados e tratam da capacidade de desenvolver a tese independentemente. **Não estabelecem nesses textos uma duração para a exposição oral.** Não se importou uma regra de outro programa da USP. O percurso de 30 minutos abaixo é uma escolha de preparação, a confirmar com o orientador ou a secretaria. O núcleo completo não cabe confortavelmente em 25 minutos.
 
 O arquivo contém **23 slides de exposição e seis suplementos**, inclusive as referências. As alocações nas notas do núcleo somam **24min55s**. São um modelo de distribuição, não tempos observados em ensaio. Com cinco segundos por transição e 90 segundos para explicações adicionais, a exposição completa ocupa **28min15s**. As notas contêm material para arguição; lê-las integralmente não cabe nesse modelo.
 
 | Percurso | Slides | Uso |
 |---|---|---|
-| Completo, 25–30 minutos | 1–23 | Narrativa integral; demonstrar a interface pelas capturas |
+| Completo, até 30 minutos | 1–23 | Modelo de 28min15s; demonstrar a interface pelas capturas |
 | Curto, 20 minutos modelados | 1, 2, 4–6, 8, 10, 12–16, 19–20, 22–23 | Conservar os casos; aplicar os três cortes descritos abaixo |
 | Arguição | 24–29 | Ave Maria completa, categoria, metadados, esforço e bibliografia |
 
@@ -38,7 +38,11 @@ Os valores acumulados excluem as margens e as transições. No ensaio, registrar
 - A captura do dicionário no slide 18 documenta a existência de um recurso. Apontar o verbete e a opção de conjugações; não tentar ler todo o texto pequeno.
 - O encerramento associa cada contribuição a um caso mostrado. Separar o que já foi exemplificado, o que vem do trabalho anterior e o compromisso empírico que o doutorado ainda deve cumprir.
 
-O [parecer de revisão e simulação](review-qualification-20261203.md) registra os cenários de tempo, perguntas de arguição e limites deste exercício. As conversas mais recentes de Yale não estavam disponíveis para esta revisão; o agente seguinte deve incorporar seu conteúdo confirmado como orientação de audiência, sem atribuir resultados ou concordância aos interlocutores.
+O [parecer de revisão e simulação](review-qualification-20261203.md) registra os cenários de tempo, perguntas de arguição e limites deste exercício. O [brief reconciliado](CONFIRMED_BRIEF.md) incorpora agora os emails de Claire e a síntese fornecida por Kian. Isso confirma a ênfase da visita em corpus, documentação, computação e evidência; não constitui feedback sobre resultados nem altera o compromisso da qualificação.
+
+### Como registrar o retorno de Yale
+
+Após os encontros, registrar cada pergunta junto da passagem ou demonstração que a motivou, da evidência necessária para respondê-la e da ação proposta. Distinguir uma correção da exposição, um teste possível e uma mudança de escopo que depende de discussão com o orientador. Não registrar aprovação dos interlocutores sem manifestação efetiva, nem preencher antecipadamente o que será dito em 7–8 de dezembro. Uma experiência com outra língua continua sendo um teste futuro possível, não novo requisito de conclusão.
 
 ## Abertura em aproximadamente um minuto
 
