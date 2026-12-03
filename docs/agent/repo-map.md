@@ -2,13 +2,14 @@
 
 ## December 2026 Yale and USP decks
 
-- [DECEMBER_2026.md](../../DECEMBER_2026.md) is the entry point for the four decks, final PDFs, presenter guides, classroom handouts, Beinecke notes, and qualification preparation.
+- [DECEMBER_2026.md](../../DECEMBER_2026.md) is the entry point for the four decks, December 1 PDF snapshots (currently stale), revised presenter guides, classroom handouts, Beinecke notes, and qualification preparation.
 - `decks/yale-portuguese-2026.md`, `decks/yale-historical-linguistics-2026.md`, `decks/yale-chorus-2026.md`, and `decks/usp-qualification-2026.md` are the editable sources, with one trailing speaker-note comment per slide.
 - `shared/december-2026/decks.json` supplies their manifest to the existing build; `examples.json` owns shared linguistic forms, labels, translations, and citations; `references.bib` supplies common bibliographic records. The two runtime JSON files preserve actual bounded execution and provenance.
-- `styles/december-2026.css` is scoped to `.dec26` and imported last by `decks/styles/index.css`. `decks/slide-top.vue` adds page numbers only to these decks.
+- `styles/december-2026.css` is scoped to `.dec26` and imported last by `decks/styles/index.css`. It adapts UnB slate/gold colors and supplies `editorial-cover`, `archive-layout`, `archive-figure`, and source-reading styles. `decks/slide-top.vue` adds page numbers only to these decks.
 - `decks/components/EvidenceExample.vue` renders canonical examples; `SharedImage.vue` loads recursive local assets from `public/assets/december-2026/`, including Charis fonts and cited source crops.
-- `scripts/december-2026.mjs` builds, exports PDFs, or extracts notes for all four or one selected slug. `scripts/december-demo.py` reproduces the small grammar demo using the sibling grammar checkout. `scripts/check-december-layout.mjs` checks DOM bounds and loaded assets without screenshots.
+- `scripts/december-2026.mjs` builds, exports PDFs, or extracts notes for all four or one selected slug. `scripts/december-demo.py` reproduces the small grammar demo using the sibling grammar checkout. `scripts/check-december-layout.mjs [report-path]` checks DOM bounds, captions, loaded assets, rendered counts and notes without screenshots. Pass a `/tmp` path while reviewing. `DECEMBER_OUTPUT_DIR` redirects PDF/notes exports away from tracked release artifacts.
 - `deliverables/december-2026/` contains tracked PDFs and extracted notes; `qa/` records final layout results and artifact hashes. `notes/december-2026/` contains source audits, presenter guides, independent advisory reviews, and the verification record.
+- `shared/december-2026/rehearsal-routes.json` records eight modeled routes; `scripts/check-december-rehearsal.mjs` checks arithmetic, order, protected evidence, image paths and notes. The four `notes/december-2026/review-*-20261203.md` files record audience simulations and source reuse; `ASSESSMENT-20261203.md` explains the editorial conclusions and remaining context gaps.
 - [SOURCE_MAP.md](../../SOURCE_MAP.md) describes the related repositories, manuscript authority, source images, prior-deck reuse, and unresolved source identities. [REVIEW.md](../../REVIEW.md) consolidates author decisions.
 
 ## Root Decks

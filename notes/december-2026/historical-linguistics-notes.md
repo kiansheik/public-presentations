@@ -1,20 +1,42 @@
 # Historical linguistics presentation
 
-8 December 2026, 9:25–11:20 AM. Claire Bowern's class. English. The 25-slide core includes one reference slide and approximately 44 minutes of speaking, with brief prompts. Slides 26–29 are optional. Allow substantial discussion within the class period; this is not a 115-minute lecture.
+8 December 2026, 9:25–11:20 AM in the 1 December planning record. Claire Bowern's class. English. The newer conversation mentioned on 3 December was not available during this revision; its audience and timing instructions must supersede this provisional plan when supplied. The 25-slide core includes one reference slide and 44 modeled minutes, including brief observation prompts. Slides 26–29 are optional. These are planning estimates, not an observed rehearsal or a request to lecture for the entire 115-minute class.
 
 ## Rehearsal routes
 
-- Full core: slides 1–25, about 44 minutes. Source and corpus framing 1–7; three grammatical problems 8–16; method, infrastructure, evaluation, and discussion 17–24.
-- Short core: 1–3, 5–8, 10–11, 13–16, 19–24. About 32–35 minutes. Retain the three examples and the distinction between execution and interpretation.
-- Longer discussion: use slide 14 for competing nominalizations, slide 16 for participant identity, and slide 22 for evaluation. Optional slide 26 compares printed prayer editions; 27 supplies wider Ave Maria context; 28 compares formalisms; 29 displays literal annotations.
+| Elapsed minutes | Slides | Purpose and stop point |
+|---|---|---|
+| 0–5 | 1–3 | Show the book, introduce **Oré rúb**, and distinguish historical labels |
+| 5–13 | 4–7 | Define the source comparison and separate attestation from analysis |
+| 13–19 | 8–10 | Explain the vocative contrast, its restricted domain, and the executable operation |
+| 19–27 | 11–14 | Read the whole opening and compare two nominalization analyses |
+| 27–31 | 15–16 | Explain the participant problem in its prayer context |
+| 31–37.5 | 17–20 | Show revision, the working interface, and the limits of current evaluation |
+| 37.5–44 | 21–24 | Connect database practice to executable analyses and open the discussion |
+
+Slide 25 is a reference screen, with no additional lecture allocation. For a **45-minute speaking slot**, reserve the final minute for transition; a **20-minute Q&A** then makes a 65-minute activity. The unused portion of a 115-minute class is for the instructor to allocate. An extended close reading or discussion may use it if requested.
+
+The **30-minute route** uses slides **1–3, 5–6, 8–10, 13–16, 19–20, 23–24**. Budget 1 + 2 + 2 + 1.5 + 2 + 2 + 2 + 2 + 2 + 2 + 2 + 2 + 2 + 1 + 1 + 1 = **27.5 minutes**, leaving **2.5 minutes** for navigation, clarification, and transition. At slide 13, introduce the complete prayer opening orally in one sentence before addressing *imoetepyramo*. Preserve the printed/normalized distinction, the *abá* counterexample, and the two interpretations with matching output. Omit the interface tour and broad framework discussion before cutting the source evidence. Do not describe this as the full talk at a faster reading speed.
+
+For a longer discussion, use slide 14 for competing nominalizations, slide 16 for participant identity, and slide 22 for evaluation. Optional slide 26 compares printed prayer editions; 27 supplies wider Ave Maria context; 28 compares formalisms; 29 displays literal annotations. Choose one optional example in response to an actual question rather than appending all four.
 
 Every slide has editable Slidev notes. The build extracts them to `deliverables/december-2026/yale-historical-linguistics-2026-speaker-notes.md`.
+
+## Explanatory sequence
+
+The UnB workshop succeeds when the audience sees a document before receiving a historical generalization. This revision follows that practice: the Araújo title page anchors the cover; slide 2 starts with a specific printed form; slide 3 brings back the UnB Anchieta title-page asset and reads its language label. The broad corpus inventory is then a way to assess evidence rather than a detached bibliography.
+
+Keep one question alive across the talk: **what does matching a string fail to establish?** The father example requires a domain for the vocative rule; the nominalization example preserves different structures under the same surface; the Ave Maria example requires a choice of category and contextual relation. Each case supplies a different reason to preserve an explicit, revisable analysis.
+
+On slide 9, let the audience use *abá* to reject a simple final-*a* deletion rule before describing implementation limits. On slide 14, ask for a distinguishing observation before naming another formalism. On slide 22, return to the actual three cases; avoid ending with a generic list of software ambitions.
 
 ## Demonstration
 
 From the repository root, run `python3 scripts/december-demo.py`. It imports the sibling `nhe-enga` grammar and prints the nominal and vocative outputs plus literal annotations. Use `--engine /path/to/nhe-enga` elsewhere. No internet is needed. The saved `shared/december-2026/demo-output.json` is an offline fallback.
 
 The wider manuscript replay was executed on 1 December using `python3 ../latex/scripts/qualification/finbow_prayer_probe.py --label current-2026-12-01 --report shared/december-2026/runtime-replay.json`. It passed 42 exact outputs and five structural/annotation comparisons. The report preserves imported dependency hashes and the source lexicon hash. This is a focused reproduction, not whole-corpus coverage or independent linguistic validation.
+
+If the runtime fails, spend no more than **20 seconds** switching to the saved output or the exact calls on slide 10. Identify the result as the recorded 1 December execution. Continue by asking whether the stated vocative operation has the right domain. The scientific question does not depend on watching a terminal run. The scheduled two minutes already include this fallback; a live run is a substitution, not an additional segment.
 
 For a live Studio demonstration, first open the already available local service and confirm the intended prayer record, its source image, and the exact analysis. Do not require live login or a network service during the talk. The two existing manuscript captures on slide 18 suffice if the service is unavailable. They are historical captures, not a new UI acceptance test. Public corpus and dictionary links are available in the shared source map.
 
@@ -43,3 +65,17 @@ For a live Studio demonstration, first open the already available local service 
 6. Which descriptive claim would justify the framework's additional representational machinery.
 
 Do not turn a class discussion or an advisory agent review into an endorsement by Bowern, Finbow, or any Indigenous community.
+
+## Discussion scenarios
+
+These are scripted preparation exercises, not reports of Claire's views or actual audience responses.
+
+| Challenge | Evidence-based response | Follow-through |
+|---|---|---|
+| “Does the program just print the answer you typed?” | The analyst supplies lexical entries and relations; realization calculates a surface and annotations. A matching surface checks that consequence, not the truth of the analysis. | Show the two *imoetepyra* analyses on slide 14 and request a diagnostic beyond equality. |
+| “Is the vocative analysis overfitted to one prayer?” | The prayer supplies the invocation; Anchieta supplies a broader descriptive contrast. Current reproduction of the father form does not establish all lexical/prosodic classes. | Keep slide 9 and propose a separately reviewed class with an expected result. |
+| “Can two third-person forms refer to different people?” | Yes. Matching person values cannot establish discourse identity; this is a concrete limitation of the current comparison. | Return to slide 16 and ask what representation of referents the proposed rule needs. |
+| “Why count repeated prayers as new evidence?” | Related editions are a collation problem and must retain their relationship. The 160 expression/reference pairs are an inventory, not independent confirmations or a coverage denominator. | Explain slide 20 and discuss how to reserve related material without leakage. |
+| “Why use this framework instead of GF or finite-state morphology?” | The present claim concerns the representation of this analysis, not formal superiority. An informative comparison implements the same target and states the features and constraints. | Use optional slide 28 only if this is the discussion the class wants. |
+
+If two questions consume five extra minutes before slide 14, omit slides 18, 21, and 23 from the full route (1.5 + 2 + 1.5 = **5 minutes**). Keep the corresponding material in the notes and preserve slides 19–20, since the evaluation distinction and dated inventory prevent the most consequential overclaim. If the instructor instead wants a deeper discussion immediately, switch explicitly to the 30-minute route rather than compressing every slide.

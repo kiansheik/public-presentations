@@ -1,8 +1,8 @@
 # The Chorus Brasilicus on the Page and Stage
 
-Speaking notes for the Beinecke, Tuesday, 8 December 2026. Use these with the books, the recording, and informal discussion. A separate lecture deck is unnecessary.
+Speaking notes for the Beinecke, Tuesday, 8 December 2026. Use these with the books, the recording, and informal discussion. The current plan uses selected classroom slides rather than a separate lecture deck; reconcile that format with Lisa’s newer correspondence before delivery.
 
-**Schedule note for preparation.** Kian's invitation gives **4:00–5:30 p.m.** The [Yale Early Modern Studies event listing](https://earlymodern.yale.edu/events/2026-12-08-talk-on-the-chorus-brasilicus-project), consulted 1 December, gives **4:00–5:15 p.m.**, with details TBA. Follow the organizer's latest direct instructions; keep these remarks short enough for either schedule. The page names Lisa Voigt, Erika Valdivieso, and curator Julia Hernández as hosts. No message has been sent to them.
+**Schedule note for preparation.** Kian's invitation gives **4:00–5:30 p.m.** The [Yale Early Modern Studies event listing](https://earlymodern.yale.edu/events/2026-12-08-talk-on-the-chorus-brasilicus-project), rechecked 3 December, gives **4:00–5:15 p.m.**, with details TBA. Follow the organizer's latest direct instructions; keep these remarks short enough for either schedule. The page names Lisa Voigt, Erika Valdivieso, and curator Julia Hernández as hosts. No message has been sent to them.
 
 ## A five-minute opening
 
@@ -57,3 +57,7 @@ The [Yale MacMillan report](https://macmillan.yale.edu/stories/how-scholars-and-
 - A modern interpretation can disclose a tension without proving a historical performer's intention.
 - Indigenous educational use and future collaboration require the decisions of the relevant communities. Expressions of interest are not blanket endorsement.
 - The published listening guide is More, Puzzo, Sanches, Sheik, and Voigt (2026), [“Lessons in Listening”](https://forum.lasaweb.org/articles/57-4/lessons-in-listening-the-colonial-resonances-project/). It supplements the primary objects rather than replacing them.
+
+## 3 December continuation
+
+The newer organizer conversations mentioned by Kian were not accessible in this revision. The public listing still ends at 5:15 p.m.; that is not a substitute for their direct instructions. Keep the opening to five minutes unless the organizers allocate a longer contribution. In a three-minute contribution, show the page, explain `îandé îara / o nosso Rey`, credit the ensemble, and return to the books; omit the spelling comparison and recording. Neither route claims the whole event as Kian’s speaking time.

@@ -18,55 +18,78 @@ drawings:
 transition: none
 ---
 
-<div class="cover">
+<div class="editorial-cover">
+<div class="cover-copy">
 <p class="kicker">Yale · Historical Linguistics · 8 December 2026</p>
 
 # Executable analyses of Old Tupi
 
-<p class="subtitle">Historical evidence, grammatical representation,<br>and the limits of reproduction</p>
+<p class="subtitle">Reading a historical passage,<br>representing its grammar,<br>testing an analysis</p>
 <p class="byline">Kian Arad Sheik · Universidade de São Paulo<br>Advisor · Thomas Daniel Finbow</p>
+</div>
+<figure class="cover-art">
+<SharedImage image="facsimile-1686-title.png" alt="Title page of Araújo's Catecismo brasilico, second impression, 1686" />
+<figcaption>Araújo · <em>Catecismo brasilico</em> · 1686</figcaption>
+</figure>
 </div>
 
 <!--
-CORE 01. 1 minute. Thank Claire Bowern and the class. The central question is how an explicit analysis can remain accountable to a historical record that is both limited and mediated. This is a research presentation with a 44-minute core; pause for questions whenever useful. We need not fill the 115-minute class with lecture.
+CORE 01. 1 minute. Thank Claire Bowern and the class. Begin with the object: this printed catechism is one source for the grammar we will examine. A prayer is familiar enough in translation that it can tempt us to read the expected meaning into the Tupi. The task is to make those interpretive decisions inspectable. The central question is how an explicit analysis can remain accountable to a historical record that is both limited and mediated. The core is modeled at 44 minutes; the full 115-minute class period is not a lecture-length requirement. Confirm the latest invitation before rehearsing the final route.
 -->
 
 ---
 
-# The research problem
-
-<p class="large">How can a grammatical analysis remain testable<br>when the documentary record is incomplete?</p>
-
-- Preserve the passage and the decisions made in reading it.
-- Make the proposed grammatical relations explicit.
-- Calculate their consequences and compare them with other passages.
-
-<p class="source">Sheik, qualification report, 14 November 2026, chapters 1, 4, 5, and 10</p>
-
-<!--
-CORE 02. 2 minutes. An executable analysis is a proposal, not a discovery algorithm. Historical linguists already make explicit comparative arguments. The contribution being tested is whether a shared representation makes those arguments easier to compare, revise, and carry forward through a corpus. A successful output is evidence about the implementation; the linguistic interpretation still requires an argument.
--->
-
----
-
-# Old Tupi and the limits of the label
+# A missing vowel, a grammatical question
 
 <div class="cols"><div>
 
-Historical Tupi-Guarani varieties documented along Brazil's coast enter the record through grammars, religious texts, vocabularies, letters, and other writing.
+### In the printed prayer
+
+<p class="large">Oré rúb</p>
+
+“Our Father!” — an address to God.
 
 </div><div>
 
-“Old Tupi” identifies the historical object studied here. It does not erase variation within that record or name every Indigenous language in Brazil.
+### In a controlled comparison
+
+<p class="large">oré ruba</p>
+
+“our father” — the normalized nominal form.
 
 </div></div>
 
-Modern Nheengatu has its own history and present-day speakers. Contemporary language education is a distinct social context.
+<p class="reading-prompt">What must an analysis explain beyond reproducing these two strings?</p>
 
-<p class="source">Anchieta 1595, title and opening observations; Sheik, ch. 2; Finbow 2022, pp. 75–102</p>
+<p class="source">Araújo 1686, p. 1; Anchieta 1595, cap. IV, ff. 8r–8v; Sheik, ch. 5. The right-hand form is an analytical comparison, not a second quotation from the prayer.</p>
 
 <!--
-CORE 03. 2 minutes. Explain the family name only briefly. The presentation concerns historical Tupi texts, not reconstruction of Proto-Tupi-Guarani. Historical labels such as língua brasílica and língua geral must be interpreted in their own contexts. Do not equate Nheengatu with a timeless unchanged Old Tupi or imply that contemporary communities lack agency over their own linguistic practices. Finbow 2022 is reused from the UnB workshop; the current manuscript's historical chapter cites Finbow 2025.
+CORE 02. 2 minutes. Give the audience ten seconds to inspect the difference before naming the vocative. Ask for one observation: a final vowel is present in the controlled nominal comparison and absent in the printed address. The attested string alone cannot tell us whether we have a productive rule, a restricted pattern, or a lexical exception. We will return to this question after locating the source and Anchieta's description. Do not suggest that the accent difference is the grammatical alternation; spelling normalization and final-vowel realization are separate decisions. An executable analysis is a proposal, not a discovery algorithm. The research question is whether a shared representation makes proposals easier to compare, revise, and carry forward through a corpus.
+-->
+
+---
+
+# Old Tupi and its historical names
+
+<div class="archive-layout"><div>
+
+Anchieta's title describes the language as the one **most used on the coast of Brazil**.
+
+*Língua brasílica* is another historical label. Each name belongs to a particular document and setting.
+
+**Old Tupi** is our working designation for the historical linguistic record, with variation still to explain.
+
+</div>
+<figure class="archive-figure">
+<DeckImage image="anchieta-arte-grammatica.png" alt="Opening title of Anchieta's 1595 Arte de grammatica da lingoa mais usada na costa do Brasil" />
+<figcaption>Anchieta, 1595 · title page<br><em>Arte de grammatica</em></figcaption>
+</figure>
+</div>
+
+<p class="source">Anchieta 1595, title; Araújo 1618, title; Sheik, ch. 2.</p>
+
+<!--
+CORE 03. 2 minutes. Reuse the UnB move of reading an actual title before giving an analytical label. Point to costa do Brasil and ask what kind of claim the title makes about language use. It is a missionary description of reach, not a modern census or proof of uniformity. Explain the Tupi-Guarani family name briefly; this talk concerns historical texts, not reconstruction of Proto-Tupi-Guarani. Grammars, catechisms, vocabularies, European accounts, and rare Indigenous-authored letters preserve different kinds of evidence. Modern Nheengatu has its own historical development and present-day speakers; contemporary education has participants and purposes distinct from this corpus analysis. Historical labels such as língua brasílica and língua geral need their own contexts. Finbow 2022 supplies the UnB historical framing; the current manuscript's historical chapter cites Finbow 2025.
 -->
 
 ---
@@ -92,22 +115,24 @@ CORE 04. 2 minutes. Reuse the source map from the UnB talk, with a smaller selec
 
 <div class="cols"><div>
 
-The doctorate commits to transcription and executable analysis of the Tupi textual units in **both 1686 and 1618**.
+### 1686: the initial working text
 
-The 1686 scan was the initial working choice because it was easier to read.
+The scan was easier to read. The later edition reports changes in words, spelling, sentences, and included material.
 
 </div><div>
 
-The later edition reports changes in words, spelling, sentences, and included material.
+### 1618: an independent collation
 
-Each 1618 passage needs independent collation. Transferring a later analysis begins a comparison.
+Locate the corresponding passage; record its reading; then compare the proposed analysis. A repeated prayer is related evidence.
 
 </div></div>
+
+<p class="takeaway">The research commitment covers both editions. Their correspondence has to be established passage by passage.</p>
 
 <p class="source">Araújo 1686, “Aos Religiosos”; Sheik, ch. 4, “The Araújo editions”</p>
 
 <!--
-CORE 05. 2 minutes. Both editions are research commitments, not two completed corpora. The broader Old Tupi record is the longer-term horizon. Repeated prayers in successive editions are related textual evidence; counting them as independent confirmations would inflate support. Ask what kinds of change a collation must preserve before a grammatical comparison becomes possible.
+CORE 05. 2 minutes. Both editions are research commitments, not two completed corpora. Make the comparison concrete: if the 1686 analysis generates a prayer opening, finding similar words in 1618 is a reason to collate the two, not to copy the later reading into the earlier edition. Preserve orthography, segmentation, additions, and omissions before interpreting differences grammatically. Repeated prayers are related evidence; counting them as independent confirmations would inflate support. Ask what change would require a new analysis and what would remain an editorial normalization. The broader Old Tupi record is the longer-term horizon.
 -->
 
 ---
@@ -166,28 +191,19 @@ CORE 08. 2 minutes. Read each form aloud without claiming a surviving historical
 
 # The scope of the rule
 
-<div class="cols"><div>
+| Anchieta's spelling | Vocative | What the model must explain |
+|---|---|---|
+| *xérúba* | *xérúb* / *xérúp* | Final-vowel loss and the reported consonant alternatives |
+| *abá* | *abá* | Retention of the final stressed vowel |
 
-**A documented contrast**
+<p class="reading-prompt">Would a rule that simply deletes final <em>-a</em> predict both patterns?</p>
 
-Anchieta's *xérúba* contrasts with vocative *xérúb* or *xérúp*.
-
-Final-stressed *abá* remains unchanged.
-
-</div><div>
-
-**A question for the model**
-
-Which lexical and prosodic conditions license the selected form?
-
-A command called `.voc()` is not a complete theory of vocatives.
-
-</div></div>
+The rule needs a lexical and prosodic domain. `.voc()` names an operation; its behavior still needs testing.
 
 <p class="source">Anchieta 1595, cap. IV, ff. 8r–8v; Sheik, ch. 5, worked specification</p>
 
 <!--
-CORE 09. 2 minutes. Preserve Anchieta's spelling here, unlike the normalized forms on the previous slide. The current realizer reproduces the chosen father contrast but does not yet constitute a stress-sensitive account for every class. Other final vowels and b/p variants require tests. This is a useful place to ask how an executable descriptive rule should state its domain and exceptions.
+CORE 09. 2 minutes. Preserve Anchieta's spelling here, unlike the normalized forms on the previous slide. Give students a few seconds to reject the overbroad final-a-deletion rule. The unchanged abá is the diagnostic already on the slide; no programming knowledge is required to see why the rule needs a narrower domain. The current realizer reproduces the chosen father contrast but does not yet constitute a stress-sensitive account for every class. Other final vowels and b/p variants require tests. A useful next test names a class, its expected behavior, and a counterexample that would force revision.
 -->
 
 ---
@@ -275,11 +291,11 @@ Treats **moeté** as an atomic lexical entry.
 
 </div></div>
 
-<p class="discussion">What evidence would distinguish these representations?</p>
+<p class="reading-prompt">Look beyond the matching string: productivity of <em>mo-</em>, lexical meaning, related forms, and distribution.</p>
 <p class="source">Current execution, 1 December 2026; Sheik, chs. 3 and 7</p>
 
 <!--
-CORE 14. 2 minutes including a brief invitation. The saved replay confirms equal surfaces and unequal annotations. Ask about productive causatives, lexical meaning, related forms, and distribution. A decomposition that merely matches substrings is insufficient. Conversely, storing a conventional meaning does not require suppressing supported internal structure. Longer discussion can happen after the core; accept one or two observations now.
+CORE 14. 2 minutes including a brief invitation. The saved replay confirms equal surfaces and unequal annotations. First ask students to say what information the left representation retains and the right does not. Then ask for evidence that would make that distinction useful: productive causatives, lexical meaning, related forms, and distribution. Matching substrings does not establish decomposition. A conventional meaning also does not require us to suppress supported internal structure. Record a proposed diagnostic without claiming that this slide has supplied the data to settle it. If the discussion expands, use this as the main post-talk exercise and omit the interface demonstration.
 -->
 
 ---
@@ -330,18 +346,18 @@ CORE 16. 2 minutes. The framework makes the chosen principal explicit but does n
 
 ---
 
-# What a disagreement can reveal
+# Revising a rule without losing earlier evidence
 
 <div class="process"><span>Located<br>passage</span><span class="arrow">→</span><span>Proposed<br>analysis</span><span class="arrow">→</span><span>Calculated<br>form</span><span class="arrow">→</span><span>Comparison<br>and revision</span></div>
 
-When an output differs, inspect the reading, normalization, lexical choice, composition, and realization rule.
+For the father example, matching **oré rub** is only the first obligation. A revised vocative rule must also preserve **abá** and state its treatment of the **b/p** alternatives.
 
-A revised rule must also be checked against previously analyzed passages.
+Inspect the reading, lexical entry, proposed structure, and realization rule before choosing what to change.
 
 <p class="source">Sheik, chs. 6 and 10. Cumulative comparison is part of the method.</p>
 
 <!--
-CORE 17. 2 minutes. Adapted from the ENAPOL demonstration but with the current manuscript's evidential distinctions. An error in an output does not identify its own cause. A local lexical exception and a global realization change have different consequences. Rechecking prior cases turns the corpus into a continuing set of descriptive obligations. An engineering repair becomes a linguistic result only when the distribution and interpretation justify that conclusion.
+CORE 17. 2 minutes. Adapt the ENAPOL source–analysis–output–revision sequence, anchored here to the father example. These are obligations for a fuller account, not a claim that every Anchieta class has passed a test suite. An error in an output does not identify its own cause. A local lexical exception and a global realization change have different consequences. If changing the rule fixes one passage but damages a previously supported contrast, the change has revealed a missing condition. Rechecking prior cases turns the corpus into a continuing set of descriptive obligations. An engineering repair becomes a linguistic result only when the distribution and interpretation justify that conclusion.
 -->
 
 ---
@@ -416,10 +432,13 @@ CORE 21. 2 minutes. These publications were read for this presentation. Avoid im
 
 # Representation choices that need criticism
 
-- Which relations belong in composition, and which belong in context?
-- What independently motivates a lexical category or morpheme boundary?
-- What evidence distinguishes analyses that generate the same string?
-- How should related editions and repeated prayers count in evaluation?
+| Case | Claim to challenge | Evidence needed |
+|---|---|---|
+| **oré rub** | The domain of the vocative operation | Further lexical and prosodic classes |
+| **imoetepyra** | Decomposed or atomic **moeté** | Productivity, meaning, and distribution |
+| **oré îekyî …** | Category and participant relation | Wider clause context and alternative analyses |
+
+Related editions must remain identifiable when reserving material for evaluation.
 
 <p class="source">Sheik, chs. 5, 7, 8, and 10; questions for discussion</p>
 
@@ -445,15 +464,15 @@ CORE 23. 1.5 minutes. The remaining doctorate is primarily linguistic analysis, 
 
 ---
 
-# Discussion
+# Which evidence would change the analysis?
 
-<p class="discussion">What would make you reject one of these analyses?</p>
+<p class="discussion">Choose one case. State an alternative and a passage that could distinguish it.</p>
 
-What evidence should be reserved for a meaningful test?
+**Vocative:** what additional class would test the rule's domain?
 
-Which historical comparison would most improve the framework?
+**Nominalization:** when would decomposition explain more than an atomic entry?
 
-What should remain unresolved in the published resource?
+**Participants:** what would distinguish person agreement from shared reference?
 
 <!--
 CORE 24. 1 minute to open discussion; the core through here totals about 44 minutes. Do not force the remaining class into a single Q&A format. Suggested discussion blocks: 10 minutes on evidence/normalization, 10 on the same-surface alternatives, 10 on evaluation and generalization. If discussion begins earlier, omit the optional examples. Record objections faithfully after the class; do not claim consensus from silence.

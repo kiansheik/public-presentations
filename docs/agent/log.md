@@ -203,3 +203,12 @@
 - Passed all six active web builds, four final PDF exports, 96-slide/96-note parser checks, all-page PDF rendering and visual review, final DOM checks with no geometry/image/markup flags, and `git diff --check`. Fixed review findings and retained their dispositions in the verification record.
 - The current grammar replay passed 42 output checks and five structural/annotation comparisons; the two-expression demonstration also passed. These do not establish independent historical correctness or corpus coverage.
 - Recorded exact final artifact hashes in `deliverables/december-2026/qa/manifest.json`. No dissertation changes, deployment, push, or organizer messages. See `session-handoffs/2026-12-01-yale-usp-presentations.md`.
+
+## 2026-12-03
+
+- Assessed the December branch against UnB/ENAPOL with three focused editing subtasks and cross-reviews. Identified source-poor exposition and a visual break from the author's existing work; retained the careful source/analysis/validation distinctions.
+- Revised all four editable decks (21/29/17/29 slides), shared scoped slate/ivory/gold theme, covers, source layouts, fuller worked examples, concrete student prompts, source/rehearsal comparison, and contribution framing. Reused original assets without altering them.
+- Added four dated reviews, an overall assessment, explicit short/full routes and interruption/failure scenarios. All eight route plans pass arithmetic, order, protected-evidence, asset-path, and note checks. These are modeled estimates, not human rehearsal.
+- Updated guide/source/wiki docs and added the context-rich-agent prompt in [the handoff](session-handoffs/2026-12-03-yale-usp-revision.md). New Lisa/Kevin/Claire correspondence was unavailable; no new requirements were attributed to them. The public Beinecke end time was rechecked but remains subordinate to direct organizer instructions.
+- All six web builds and 96-note extraction to `/tmp` pass, as does `git diff --check`. The Portuguese subtask passed a no-screenshot DOM check. Full-set Chromium launch was sandbox-blocked; both automatic escalation reviews timed out, and explicit permission was requested. No full revised-set visual or geometry approval is claimed.
+- Preserved tracked generated PDFs/notes/QA as December 1 snapshots and marked them stale. Export helpers now allow temporary output paths. No screenshot, new grammar replay, manuscript edit, organizer message, merge, or site deployment.

@@ -7,7 +7,7 @@ const mode = process.argv[2] || 'build'
 const selected = process.argv[3]
 const targets = selected ? decks.filter(d => d.slug === selected) : decks
 if (!targets.length || !['build','pdf','notes'].includes(mode)) throw new Error('Usage: node scripts/december-2026.mjs build|pdf|notes [slug]')
-const out = resolve('deliverables/december-2026')
+const out = resolve(process.env.DECEMBER_OUTPUT_DIR || 'deliverables/december-2026')
 mkdirSync(out, { recursive: true })
 for (const deck of targets) {
   if (mode === 'notes') {

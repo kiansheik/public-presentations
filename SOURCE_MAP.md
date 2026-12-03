@@ -1,6 +1,6 @@
 # Source map for Yale and USP, December 2026
 
-Inspected on 1 December 2026. This is a working provenance register, not a claim of advisor approval. Presentation entry points retain Slidev and the existing `decks/`, `styles/`, and `public/assets/` organization.
+Initial audit: 1 December 2026. Revision reuse recorded 3 December below. This is a working provenance register, not a claim of advisor approval. Presentation entry points retain Slidev and the existing `decks/`, `styles/`, and `public/assets/` organization.
 
 ## Authority and reuse
 
@@ -49,3 +49,11 @@ The fresh replay passed 42 specified output checks and five structural/annotatio
 ## Shared asset provenance
 
 The invocation crops, Studio views, Araújo title, and memẽ source image are unchanged copies of `../latex/doctoral-qualification/assets/` files, with their source titles/locators on slides. Charis SIL files and their OFL license are copied from the same manuscript asset folder. Chorus source images have their separate detailed audit. Existing UnB images remain in their original location and are referenced through DeckImage. No decorative generated images are needed for these evidence-centered decks.
+
+## 3 December reuse and context boundary
+
+The new source layouts reuse `anchieta-arte-grammatica.png` in the teaching, historical, Chorus, and qualification decks; `melhor.png` brings the UnB *viva voz* passage into Chorus; the Portuguese deck uses the attributed Potiguara Toré page; the qualification deck uses the existing dictionary capture. Repeated images across different talks are intentional. Existing Araújo and Chorus scans supply the new covers. No new image was fabricated or altered.
+
+The USP slide 10 query now comes from the submitted manuscript §3.11 (`11-prayer.tex`): patient nominalization in `imoetepyramo` and `serekomemûãmbyramo`. It illustrates retrieval of assigned analyses, not automatic category discovery. The detailed qualification source map is updated.
+
+The four dated editorial reviews distinguish source-supported changes from modeled audience reactions. New conversations with Lisa, Kevin, and Claire were not retrieved; no requirements are attributed to them beyond the December 1 planning record. The public Beinecke listing was rechecked December 3 and still gives 16:00–17:15; a newer direct organizer instruction would control. See the [assessment](notes/december-2026/ASSESSMENT-20261203.md).

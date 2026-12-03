@@ -6,19 +6,45 @@ A apresentação acompanha o relatório local de 14 de novembro de 2026, **609 p
 
 A [Resolução CoPGr 8404, de 20 de abril de 2023](https://leginf.usp.br/resolucoes/resolucao-copgr-no-8404-de-20-de-abril-de-2023/), especialmente VII.4–5 e VII.11–12, e a [página do Programa para alunos regulares](https://linguistica.fflch.usp.br/pos/aluno-regular) foram consultadas em 1º de dezembro de 2026. Esses trechos exigem que o relatório cubra atividades acadêmicas, projeto e resultados e tratam da capacidade de desenvolver a tese independentemente. **Não estabelecem nesses textos uma duração para a exposição oral.** Não se importou uma regra de outro programa da USP. A duração de 25–30 minutos abaixo é uma escolha de preparação, a confirmar com o orientador ou a secretaria.
 
-O arquivo contém **23 slides de exposição e seis suplementos**, inclusive as referências. Os tempos nas notas somam aproximadamente 25 minutos, deixando pausas, transições e explicações até 30 minutos. Ensaiar com cronômetro, sem acelerar a leitura dos exemplos.
+O arquivo contém **23 slides de exposição e seis suplementos**, inclusive as referências. As alocações nas notas do núcleo somam **24min55s**. São um modelo de distribuição, não tempos observados em ensaio. Com cinco segundos por transição e 90 segundos para explicações adicionais, a exposição completa ocupa **28min15s**. As notas contêm material para arguição; lê-las integralmente não cabe nesse modelo.
 
 | Percurso | Slides | Uso |
 |---|---|---|
 | Completo, 25–30 minutos | 1–23 | Narrativa integral; demonstrar a interface pelas capturas |
-| Curto, cerca de 20 minutos | 1, 2, 4–6, 8, 10, 12–16, 19–20, 22–23 | Conservar problema, corpus, fonte, casos, fundamento, avaliação e plano |
+| Curto, 20 minutos modelados | 1, 2, 4–6, 8, 10, 12–16, 19–20, 22–23 | Conservar os casos; aplicar os três cortes descritos abaixo |
 | Arguição | 24–29 | Ave Maria completa, categoria, metadados, esforço e bibliografia |
 
 Se o tempo oficial for inferior, ajustar o número de casos, não apenas falar mais depressa. O vocativo apresenta o mecanismo; a Ave Maria apresenta a questão descritiva; *memẽ* apresenta a revisão cumulativa. Esses três papéis devem continuar inteligíveis.
 
+### Percurso curto e pontos de controle
+
+O percurso de 16 slides soma **18min15s** nas notas. Reduzir 15 segundos em cada um dos slides 14, 15 e 19: mencionar apenas a comparação com GF, informar o denominador sem ler as três contagens, e resumir o cronograma em análise/cotejo e escrita/revisão. Isso produz **17min30s de exposição + 1min15s de transições + 1min15s de margem = 20 minutos**. Se a banca interromper, usar a margem e retomar pelo próximo ponto; uma discussão de vários minutos exige renegociar o percurso.
+
+| Ao concluir | Núcleo completo, fala acumulada | Percurso de 20 min, fala acumulada |
+|---|---:|---:|
+| Corpus, slide 4 | 3min35s | 2min40s |
+| Consulta gramatical, slide 10 | 11min05s | 7min55s |
+| Casos e fundamento, slide 14 | 16min10s | 11min50s |
+| Resultados e avaliação, slide 16 | 18min25s | 13min50s |
+| Plano e encerramento, slide 23 | 24min55s | 17min30s |
+
+Os valores acumulados excluem as margens e as transições. No ensaio, registrar os tempos reais ao lado deles e ajustar cortes, sem transformar um orçamento de fala em resultado medido.
+
+### Ênfase expositiva após a revisão de 3 de dezembro
+
+- A primeira comparação linguística aparece no slide 2, antes da terminologia formal. Ler e traduzir **oré ruba / oré rub**, depois formular o problema.
+- A folha de rosto de Anchieta no slide 3 retoma o método visual da UnB: mostrar o documento e explicar o que seu nome permite afirmar. Não abrir uma segunda palestra de história.
+- No slide 10, explicar uma utilidade concreta da representação: a consulta por nominalização recupera **imoetepyramo** e **serekomemûãmbyramo**, embora a segunda não contenha a sequência literal **pyr**. A consulta pertence ao recorte do relatório; suas categorias continuam dependentes da análise.
+- A captura do dicionário no slide 18 documenta a existência de um recurso. Apontar o verbete e a opção de conjugações; não tentar ler todo o texto pequeno.
+- O encerramento associa cada contribuição a um caso mostrado. Separar o que já foi exemplificado, o que vem do trabalho anterior e o compromisso empírico que o doutorado ainda deve cumprir.
+
+O [parecer de revisão e simulação](review-qualification-20261203.md) registra os cenários de tempo, perguntas de arguição e limites deste exercício. As conversas mais recentes de Yale não estavam disponíveis para esta revisão; o agente seguinte deve incorporar seu conteúdo confirmado como orientação de audiência, sem atribuir resultados ou concordância aos interlocutores.
+
 ## Abertura em aproximadamente um minuto
 
-“Minha pesquisa desenvolve uma gramática executável do tupi antigo por meio da análise de textos históricos. O problema é ligar decisões gramaticais às passagens que as motivam e examinar suas consequências quando o corpus cresce. Uma auto-gloss registra essas decisões de modo que possamos calcular uma forma, suas anotações e sua estrutura. O cálculo permite comparar e revisar propostas; a evidência histórica continua sendo necessária para justificá-las. Apresento os casos que já tornam essa relação examinável e o plano de completar a análise das duas edições de Araújo.”
+“Minha pesquisa desenvolve uma gramática executável do tupi antigo por meio da análise de textos históricos. Começo com uma diferença pequena. **Oré ruba** significa ‘nosso pai’; na invocação do Pai-Nosso, lemos **oré rub**. A relação de posse permanece, mas o uso e a realização precisam ser explicados. Uma auto-gloss registra essas escolhas e calcula a forma e suas anotações. Vou mostrar como esse procedimento permite examinar e rever análises e como ele orienta o trabalho nas duas edições de Araújo.”
+
+Distribuir essa abertura entre a capa e o slide 2. As limitações e alternativas entram junto aos casos a que se referem, sem recitar uma lista preventiva antes de apresentar o objeto.
 
 ## Perguntas prováveis e respostas fundamentadas
 
@@ -26,7 +52,7 @@ Se o tempo oficial for inferior, ajustar o número de casos, não apenas falar m
 
 **Resposta possível.** O trabalho investiga o que a análise das construções exige de uma representação executável e como conservar essa análise em um corpus cumulativo. O contraste nominal/vocativo separa a identidade lexical e a relação de posse do uso da expressão. A Ave Maria exige distinguir os domínios de comparação de participantes. O estudo de *memẽ* mostra como uma regra compartilhada produz consequências em outras expressões. A contribuição final deve reunir descrição do tupi, especificação do modelo e procedimento de revisão, sustentados por estudos mais amplos do corpus.
 
-**Evidência.** Relatório, caps. 3, 5–8, §§10.1 e 11.6; slides 6, 8–10, 12–14 e 22.
+**Evidência.** Relatório, caps. 3, 5–8, §§10.1 e 11.6; slides 6, 8–10, 12–14 e 22. O slide 10 acrescenta a consulta de nominalizações da §3.11 como resultado concreto da representação.
 
 **Limite a preservar.** Implementar uma análise não a transforma em descoberta linguística nova. Parte das distinções vem das gramáticas anteriores e dos primeiros trabalhos do projeto.
 

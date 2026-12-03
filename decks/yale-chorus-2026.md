@@ -18,77 +18,87 @@ drawings:
 transition: none
 ---
 
-<p class="kicker">Multilingual Encounters · Yale · 8 December 2026</p>
+<div class="editorial-cover">
+<div class="cover-copy">
+<p class="kicker">Multilingual Encounters · Yale<br>8 December 2026</p>
 
 # Chorus Brasilicus
 
-## Reading a Tupi song across languages
-
-Kian Arad Sheik · University of São Paulo
-
-<SharedImage image="chorus/mimoso-1620-f59r-detail.png" alt="Tupi lyrics and Portuguese translation in Mimoso's 1620 printed account" style="height:260px; margin-top:24px; object-fit:contain; object-position:left" />
-
-<p class="source">João Sardinha Mimoso, <em>Relación</em> (1620), f. 59r. John Carter Brown Library.</p>
+<p class="subtitle">A Tupi song on the page<br>and in performance</p>
+<p class="byline">Kian Arad Sheik<br>University of São Paulo</p>
+</div>
+<figure class="cover-art">
+<SharedImage image="chorus/mimoso-1620-f59r.png" alt="Complete folio 59 recto, with Tupi lyrics and Portuguese translation within Mimoso's printed dramatic account" />
+<figcaption>Mimoso · <em>Relación</em> · 1620, f. 59r<br>John Carter Brown Library</figcaption>
+</figure>
+</div>
 
 <!--
-1 minute. Thank Lisa Voigt and Brais Lamela. Introduce the question as a discussion of an object the class can inspect. My contribution concerns the Tupi text and the linguistic choices involved in preparing it for performance. Do not claim to speak for its seventeenth-century performers or contemporary Indigenous communities.
+C01 · 2 minutes total in the 75-minute route, including observation and discussion. Use chorus-presenter.md for route checkpoints and cuts.
+Thank Lisa Voigt and Brais Lamela. Introduce the question as a discussion of an object the class can inspect. My contribution concerns the Tupi text and the linguistic choices involved in preparing it for performance. Do not claim to speak for its seventeenth-century performers or contemporary Indigenous communities.
 Suggested opening: What changes when we read a song as a printed text, as a translation, or as a performance?
-Core sequence is slides 1–14. Allow approximately 20 minutes of explanation, 30–35 minutes of discussion and close reading, 8–10 minutes for selected video and transitions, and 10 minutes of flexibility within the 75-minute class. If Lisa screens the full performance, shorten discussion on slides 3 and 9. Detailed route in notes/december-2026/chorus-presenter.md.
+Core sequence is slides 1–14: 68 minutes of planned activity plus seven minutes of flexible time. Exposition is roughly twenty minutes within these blocks, not an additional allocation. The newer Lisa conversation was unavailable during revision; reconcile the amount of video and the format with her instructions before delivery. See notes/december-2026/chorus-presenter.md for the 50-minute route and fallback choices.
 -->
 
 ---
 
 <p class="kicker">Lisbon, 1619</p>
 
-# A performance inside a royal celebration
+# A royal visit, a staged conquest
 
-| In the audience | On the stage |
-|---|---|
-| Philip III of Spain, Philip II of Portugal | Manuel I and the expansion of Portuguese rule |
-| A royal visit to Lisbon | Students representing Brazil and its inhabitants |
+<div class="archive-layout">
+<div>
 
-The Jesuit College of Santo Antão staged a multilingual work associated with a Latin play.
+### In the audience
+Philip III of Spain, Philip II of Portugal, visiting Lisbon in 1619.
 
-**Who could understand the words? Who could interpret the spectacle?**
+### In the drama
+Manuel I and Portuguese expansion. Students at Santo Antão represent Brazil and its inhabitants.
 
-<p class="source">[António de Sousa], <em>Tragicomedia</em> (1619), title and Brazil scene, ff. 9v–10v; Mimoso (1620), ff. 57r–59r.</p>
+<p class="reading-prompt">Who is speaking Tupi, and for whom?</p>
+
+</div>
+<figure class="archive-figure">
+<SharedImage image="chorus/sousa-1619-title.png" alt="The 1619 Tragicomedia title names Manuel as the dramatic subject and Philip as the audience for the performance" />
+<figcaption><em>Tragicomedia</em>, Lisbon, 1619 · title page<br>Biblioteca Nacional de España, T/12329</figcaption>
+</figure>
+</div>
+
+<p class="source">[António de Sousa] (1619), title and ff. 9v–10v; Mimoso (1620), ff. 57r–59r.</p>
 
 <!--
-2 minutes, then invite one response. Keep the real monarch and dramatic monarch distinct. The 1619 title gives 18 and 19 August; other accounts have conflicting day-level dates, so the slide deliberately uses only the verified year. The play's represented history is earlier than its performance.
+C02 · 3 minutes total in the 75-minute route, including observation and discussion. Use chorus-presenter.md for route checkpoints and cuts.
+Keep the real monarch and dramatic monarch distinct. The 1619 title gives 18 and 19 August; other accounts have conflicting day-level dates, so the slide deliberately uses only the verified year. The play's represented history is earlier than its performance.
 The source describes performers and theatrical figures. Do not convert those descriptions into a statement that the Tupi song was performed by Indigenous visitors. Similarly, racial descriptions in the account are colonial classifications, not transparent biographies. The question of audience comprehension is an invitation to distinguish plausible interpretations from documented reactions.
 -->
 
 ---
 
-# Tupi and the names of languages
+# What did “língua brasílica” name?
 
-<div class="cols">
+<div class="archive-layout">
 <div>
 
-### Historical vocabulary
+<blockquote>“lingva mais vsada na costa do Brasil”</blockquote>
 
-*Língua brasílica* and *língua geral* belong to particular documents, places, and periods.
+Anchieta's title describes a language by its use and reach. *Língua brasílica* and *língua geral* also belong to specific historical settings.
 
-*Old Tupi* names the historical language studied here through surviving records.
+**Old Tupi** is our working name for the language studied through these records. It does not name every Indigenous language of Brazil.
 
-</div>
-<div>
-
-### A multilingual page
-
-Spanish narration, Latin drama, Tupi lyrics, and a Portuguese translation occupy the same book.
-
-Nheengatu and other living Indigenous languages have their own histories and speakers.
+Nheengatu has its own later history and living speakers.
 
 </div>
+<figure class="archive-figure">
+<DeckImage image="anchieta-arte-grammatica.png" alt="Anchieta's 1595 grammar title, naming the language by its use on the coast of Brazil" />
+<figcaption>Anchieta · <em>Arte de grammatica</em> · 1595<br>Title page</figcaption>
+</figure>
 </div>
 
-**What does a language label tell us about the person using it?**
-
-<p class="source">Adapted from the UnB language-history sequence; Anchieta (1595), title; Araújo (1618), title; Mimoso (1620), f. 59r; Sheik, qualification report (14 Nov. 2026), ch. 2.</p>
+<p class="source">Anchieta (1595), title; Araújo (1618), title; Sheik, qualification report (14 Nov. 2026), ch. 2.</p>
 
 <!--
-2 minutes, optional 2-minute discussion. Reuse the UnB distinction between names in sources and modern analytical labels. Do not present Old Tupi and present-day Nheengatu as interchangeable, or project a single stable língua geral onto every colonial context. The display gives only the distinctions needed to read this object.
+C03 · 2 minutes total in the 75-minute route, including observation and discussion. Use chorus-presenter.md for route checkpoints and cuts.
+Reuse the UnB distinction between names in sources and modern analytical labels. Do not present Old Tupi and present-day Nheengatu as interchangeable, or project a single stable língua geral onto every colonial context. The display gives only the distinctions needed to read this object.
 Ask which language makes the song legible to a reader who knows no Tupi. Then ask whether Portuguese is functioning as a translation, a claim to authority, or both. The history of the labels can be expanded if students raise it; do not turn this into a language-family lecture.
 -->
 
@@ -103,7 +113,8 @@ Ask which language makes the song legible to a reader who knows no Tupi. Then as
 <p class="source">Mimoso (1620), f. 59r, upper portion. Public-domain printed source; JCB Library scan.</p>
 
 <!--
-4 minutes, mostly student observation. Give silent reading time before explaining. Ask students to count lines and locate the headings, repeated Eguè, names, and punctuation. The Portuguese heading explicitly presents the right column as what the left says in Portuguese. That does not guarantee interlinear correspondence.
+C04 · 6 minutes total in the 75-minute route, including observation and discussion. Use chorus-presenter.md for route checkpoints and cuts.
+Give silent reading time before explaining. Ask students to count lines and locate the headings, repeated Eguè, names, and punctuation. The Portuguese heading explicitly presents the right column as what the left says in Portuguese. That does not guarantee interlinear correspondence.
 The source has nine Tupi lines and eight Portuguese translation units, with the last Portuguese unit wrapped typographically. The opening reverses the order in which going/seeing and collective participation are expressed. Do not align unrelated words simply because they sit at the same height on the page.
 This is a printed book, not a musical score or a manuscript. Show the image rather than treating OCR as authoritative.
 -->
@@ -138,13 +149,14 @@ Two lines combine going together and seeing a shared lord.
 <p class="source">Mimoso (1620), f. 59r. Selected transcription with word spacing for legibility; English rendering of the Portuguese supplied here. Compare Sheik's UnB working analysis.</p>
 
 <!--
-4 minutes including discussion. Point back to the image. This is a selected readable transcription, not a new diplomatic edition. Accents and the unusual printed spacing remain visible in the facsimile. In the second line the printed Iãdiarà does not reproduce a transparent modern segmentation; the normalized reading on the next slide is analytical.
+C05 · 5 minutes total in the 75-minute route, including observation and discussion. Use chorus-presenter.md for route checkpoints and cuts.
+Point back to the image. This is a selected readable transcription, not a new diplomatic edition. Accents and the unusual printed spacing remain visible in the facsimile. In the second line the printed Iãdiarà does not reproduce a transparent modern segmentation; the normalized reading on the next slide is analytical.
 The accessible English sentence translates the historical Portuguese, not every morpheme of the Tupi. Ask students to propose who belongs to “our.” Does a possessive construction settle political allegiance? Keep that as a contextual interpretation, not a conclusion built into the gloss.
 -->
 
 ---
 
-# A small grammatical distinction
+# Who belongs to “our”?
 
 <p class="kicker">Normalized analytical reading</p>
 
@@ -162,7 +174,8 @@ The historical translation selects **“o nosso Rey.”**
 <p class="source">Mimoso (1620), f. 59r; Sheik, UnB working analysis, <code>chorus.png</code>; Navarro (2013), s.v. <em>îandé</em>, <em>îara</em>.</p>
 
 <!--
-4 minutes including discussion. Explain 1PL.INCL.POSS in ordinary language: first-person plural possessive, including the addressee. The gloss labels are supplied for this teaching presentation. They do not appear in the 1620 text. The normalized two-word reading is adapted from Kian's earlier working image and supported by dictionary entries, not inferred from the Portuguese alone.
+C06 · 5 minutes total in the 75-minute route, including observation and discussion. Use chorus-presenter.md for route checkpoints and cuts.
+Explain 1PL.INCL.POSS in ordinary language: first-person plural possessive, including the addressee. The gloss labels are supplied for this teaching presentation. They do not appear in the 1620 text. The normalized two-word reading is adapted from Kian's earlier working image and supported by dictionary entries, not inferred from the Portuguese alone.
 Navarro's îandé entry distinguishes subject/object/possessive uses and explicitly includes the addressee. The îara entry includes lord and owner; it cites Araújo Cat. 4, Nde irũnamo Îandé Îara rekóû. This broader range explains why “king” is a contextual interpretation. It does not imply that the historical translator was necessarily wrong.
 Audience design complicates deixis. The role's addressee, the actor's audience, and readers centuries later need not share a single referent. Let students develop that distinction.
 -->
@@ -197,7 +210,8 @@ The earlier working analysis renders the line as a parrot that **sings well**.
 <p class="source">Mimoso (1620), f. 59r; Sheik, UnB working analysis, <code>chorus.png</code>; Navarro (2013), s.v. <em>aîuru</em>. English translation of Portuguese supplied here.</p>
 
 <!--
-4 minutes including discussion. This juxtaposes two translations, not two grammatical facts established beyond dispute. The earlier UnB asset says “A parrot that sings well.” The 1620 Portuguese says “que fale bem.” The source's Tupi nhẽgarate merits lexical and compositional analysis; do not silently impose an exhaustive morphological segmentation that has not been independently established.
+C07 · 5 minutes total in the 75-minute route, including observation and discussion. Use chorus-presenter.md for route checkpoints and cuts.
+This juxtaposes two translations, not two grammatical facts established beyond dispute. The earlier UnB asset says “A parrot that sings well.” The 1620 Portuguese says “que fale bem.” The source's Tupi nhẽgarate merits lexical and compositional analysis; do not silently impose an exhaustive morphological segmentation that has not been independently established.
 The aîuru dictionary entry identifies a class of parrots that imitate human voice, with references to Marcgrave and VLB. Use only the lexical identification here; the source-specific semantics of the second expression remain a question. The larger scene contains parrots as theatrical figures. Ask who is permitted to speak, and what audiences understand when speech becomes imitation.
 Return to this line during the canon at 7:48. The analogy between parrots and musical imitation is a documented 2026 choice, not proof of the lost 1619 setting.
 -->
@@ -230,7 +244,8 @@ The second form is shown here without its printed accent. It supports the lingui
 <p class="source">Mimoso (1620), f. 59r; [Sousa] (1619), f. 10r, BNE T/12329; Navarro (2013), s.v. <em>marangatu</em>; More et al. (2026).</p>
 
 <!--
-4 minutes. A grammatical or lexical expectation first motivates a proposal; another printed text then supplies independent documentary support for that spelling. Do not describe the conjecture as already primary-source attestation before the comparison. The two surviving printed forms do not by themselves establish the direction of copying or an authorial original.
+C08 · 6 minutes total in the 75-minute route, including observation and discussion. Use chorus-presenter.md for route checkpoints and cuts.
+A grammatical or lexical expectation first motivates a proposal; another printed text then supplies independent documentary support for that spelling. Do not describe the conjecture as already primary-source attestation before the comparison. The two surviving printed forms do not by themselves establish the direction of copying or an authorial original.
 The 1619 leaf is directly visible in the local BNE scan, PDF image 13, right-hand page, signature *10. The remaining two Tupi lines continue on the next verso (PDF image 14, left-hand page). The 1620 image is f. 59r, not the 58r cited for the earlier performance description in the modern article.
 The displayed image is a literal crop, with no retouching or reconstructed glyphs. For an optional view of the complete spread and its dramatic context, open public/assets/december-2026/chorus/sousa-1619-f9v-10r.png. The continuing lyric is shown on optional slide 16.
 Kian's earlier screenshot already has nhe'engaraî(b)-marangatu; the correction is reused, not newly invented here. Ask: Which further comparisons would distinguish a compositor's error from another kind of variation?
@@ -238,22 +253,23 @@ Kian's earlier screenshot already has nhe'engaraî(b)-marangatu; the correction 
 
 ---
 
-# Editing for reading and for singing
+# One word, three editorial decisions
 
-| Layer | What it preserves or adds |
+| Task | The decision in this passage |
 |---|---|
-| Source transcription | The printed letters, spacing, and punctuation |
-| Normalized analysis | A proposed lexical division and grammatical interpretation |
-| Performance text | Pronunciation, phrasing, repetition, and musical accommodation |
+| Transcribe the 1620 page | Preserve <em>mãgaratù</em> as printed |
+| Propose a linguistic reading | Record <em>marangatu</em>, with the 1619 comparison as evidence |
+| Prepare the text for singing | Decide pronunciation, placement, and repetition in a musical phrase |
 
-**Which changes should remain visible to a reader?**
+<p class="takeaway">An edition can show the printed form and explain the correction. A performance must also decide how the words sound in time.</p>
 
-**Which decisions can only be explored through rehearsal?**
+**What would you put in an editorial note?**
 
-<p class="source">Mimoso (1620), f. 59r; Sheik, earlier UnB analysis; 2026 project documentation and More et al. (2026).</p>
+<p class="source">Mimoso (1620), f. 59r; [Sousa] (1619), f. 10r; Sheik, earlier UnB analysis; More et al. (2026).</p>
 
 <!--
-3 minutes, extend to 5 if discussion is active. Reuse the dissertation's separation of source, normalization, and analysis, here for a different audience and purpose. There is no claim that a single computational representation resolves this text.
+C09 · 4 minutes total in the 75-minute route, including observation and discussion. Use chorus-presenter.md for route checkpoints and cuts.
+Reuse the dissertation's separation of source, normalization, and analysis, here for a different audience and purpose. There is no claim that a single computational representation resolves this text.
 Give one concrete example for each layer: preserve mãgaratù in a transcript; record a proposal involving marangatu in an analysis; decide a musical realization in rehearsal. A published edition can display all three without pretending they are identical. “Faithful” needs an object: faithful to printed typography, a linguistic analysis, a historical musical model, or a modern artistic goal?
 -->
 
@@ -272,7 +288,8 @@ These are historically informed compositions. The surviving printed sources do n
 <p class="source">Musical settings by Irene Brigitte Puzzo and Hugo Sanches. Local project/publication documentation; More et al. (2026), “Listening to the Chorus Brasilicus.”</p>
 
 <!--
-2 minutes. Keep musicological authorship distinct from my contribution to the Tupi edition and pronunciation. The procedure is documented in the project materials and in the jointly authored article. In the contrafactum the model is the final section of Plimo plimo que gritá, Coimbra MM 232, ff. 39r–41r. Models from the 1640s and 1650s are later than the 1619 performance. Explain contrafactum as setting a new text to existing music.
+C10 · 3 minutes total in the 75-minute route, including observation and discussion. Use chorus-presenter.md for route checkpoints and cuts.
+Keep musicological authorship distinct from my contribution to the Tupi edition and pronunciation. The procedure is documented in the project materials and in the jointly authored article. In the contrafactum the model is the final section of Plimo plimo que gritá, Coimbra MM 232, ff. 39r–41r. Models from the 1640s and 1650s are later than the 1619 performance. Explain contrafactum as setting a new text to existing music.
 Do not say that one version is “the original.” The third musical version uses the printed text within a metrical model; that does not mean the scan records its rhythms or exact pronunciation. If a student asks which is authentic, ask what evidence would support each kind of historical claim.
 -->
 
@@ -293,42 +310,41 @@ Do not say that one version is “the original.” The third musical version use
 <p class="source">MAC USP, 16 May 2026; Cátedra Jaime Cortesão performance video. Passage locators in the collaborators' published listening guide, More et al. (2026).</p>
 
 <!--
-8–10 minutes including discussion and transitions. Lisa may already have screened the video. In that case, replay just one selected passage and ask groups to compare observations. Source-linked timestamps are from the collaborators' listening guide and refer to the full performance URL on this slide, not the separate documentary. Check room audio beforehand. Do not embed or redistribute an unlicensed downloaded copy.
+C11 · 10 minutes total in the 75-minute route, including observation and discussion. Use chorus-presenter.md for route checkpoints and cuts.
+Lisa may already have screened the video. In that case, replay just one selected passage and ask groups to compare observations. Source-linked timestamps are from the collaborators' listening guide and refer to the full performance URL on this slide, not the separate documentary. Check room audio beforehand. Do not embed or redistribute an unlicensed downloaded copy.
 The 7:48 parrot section is a particularly compact connection to slide 7. A successful listening answer names something concrete, such as one voice entering after another, a repeated syllable, or a change in texture. Ask whether that observation belongs to the 2026 recording or to the 1619 evidence.
 No streaming fallback is required for the argument: return to the two text columns and compare what performance must decide but print does not specify. The optional documentary is https://www.youtube.com/watch?v=cDp7-O6Dy9U.
 -->
 
 ---
 
-# Linguistic work in rehearsal
+# What print leaves for the voice
 
-<div class="cols">
+<div class="archive-layout">
 <div>
 
-### My contribution
+<blockquote>“o mesmo uso, &amp; viva voz ensinará melhor as muitas variedades que tem”</blockquote>
 
-Reading and interpreting the Tupi text.
+Anchieta could consult living speakers. Our performance interprets historical print.
 
-Discussing pronunciation, possible elisions, and phrasing with the musicians.
+The 2026 ensemble negotiated **pronunciation, elision, and musical phrasing**.
 
-</div>
-<div>
-
-### A collaborative result
-
-Musicians compose and adjust a setting.
-
-Linguistic feedback constrains choices; rehearsal reveals further questions.
+What choices did you hear in the recording?
 
 </div>
+<figure class="archive-figure">
+<DeckImage image="melhor.png" alt="Passage in Anchieta's grammar on learning varieties of the language through use and the living voice" />
+<figcaption>Anchieta · <em>Arte de grammatica</em> · 1595<br>Passage on <em>viva voz</em></figcaption>
+</figure>
 </div>
 
-**What can collaboration teach us that a silent transcription cannot?**
-
-<p class="source">Sheik, qualification report (14 Nov. 2026), research-program chapter; 2026 project documents. Musical creation: Puzzo and Sanches; full credits in notes.</p>
+<p class="source">Anchieta (1595), quotation with lightly modernized spelling; More et al. (2026). Musical settings: Puzzo and Sanches; Tupi edition and pronunciation: Sheik.</p>
 
 <!--
-3 minutes. Give a personal recollection only if you remember it, not one generated from an automatic transcript. The directly documented role is linguistic feedback during the USP rehearsals of 14–16 May 2026. The source materials also identify translation and the linguistic edition. My work on a documentary is separate from the concert's filming and should not absorb other contributors' credits.
+C12 · 4 minutes total in the 75-minute route, including observation and discussion. Use chorus-presenter.md for route checkpoints and cuts.
+Give a personal recollection only if you remember it, not one generated from an automatic transcript. The directly documented role is linguistic feedback during the USP rehearsals of 14–16 May 2026. The source materials also identify translation and the linguistic edition. My work on a documentary is separate from the concert's filming and should not absorb other contributors' credits.
+The Anchieta passage is an argument about the limits of written description, reused from the UnB slide “No contínuo uso do falar.” It is not a description of the Chorus, nor evidence that present-day rehearsal recovers seventeenth-century speech. Translate the short quotation aloud: use and the living voice will better teach its many varieties. Distinguish Anchieta's access to speakers from our access to historical print and comparative analysis. Ask which decisions in the 2026 recording need both linguistic and musical judgment; invite one observation before elaborating.
+The displayed quotation lightly modernizes spelling rather than offering a diplomatic transcription. Its wording was checked against the reused melhor.png crop; the exact folio locator was not established in this revision and remains a source-reference task.
 For the published recording: realization/editing Benvindo Pereira; cinematography Benvindo Pereira and Sergey Komarov; sound Theo Doré. The detailed note retains all nine musicians. The audience need not hear the full list here, but names should remain available.
 -->
 
@@ -347,24 +363,31 @@ The surviving text lets us examine that representation. It does not preserve eve
 <p class="source">Mimoso (1620), ff. 57v–59r; [Sousa] (1619), ff. 9v–10v. Discussion informed by the 2026 Chorus project.</p>
 
 <!--
-6–8 minutes. Allow students to disagree. Ask each interpretation to identify a word, translation choice, stage description, or musical decision. A performance can raise questions about colonial authority without proving that its seventeenth-century participants intended resistance. Conversely, its courtly framing does not give us direct access to how every performer or listener understood it.
+C13 · 8 minutes total in the 75-minute route, including observation and discussion. Use chorus-presenter.md for route checkpoints and cuts.
+Allow students to disagree. Ask each interpretation to identify a word, translation choice, stage description, or musical decision. A performance can raise questions about colonial authority without proving that its seventeenth-century participants intended resistance. Conversely, its courtly framing does not give us direct access to how every performer or listener understood it.
 Contemporary educational or Indigenous-led uses belong to another historical situation. Distinguish expressions of interest and future plans from established community partnership or approval. Do not generalize from one workshop interaction to all communities.
 -->
 
 ---
 
-# Questions to carry back to the archive
+# Three questions to take to the books
 
-**What does each source actually preserve?**
+### Look at the arrangement
+Where does the Tupi lyric sit, and what surrounds it?
 
-**When does a translation narrow the possibilities of a text?**
+### Compare a reading
+Does another printed text support the proposed correction?
 
-**How can we make an interpretation audible while keeping its uncertainty visible?**
+### Explain an interpretation
+Which choices come from the page, the linguistic analysis, or the present performance?
 
-<p style="margin-top:42px">Primary reading: Mimoso (1620), f. 59r<br>Companion reading: More, Puzzo, Sanches, Sheik, and Voigt (2026), <a href="https://forum.lasaweb.org/articles/57-4/lessons-in-listening-the-colonial-resonances-project/">“Lessons in Listening”</a></p>
+<p class="takeaway">Choose one passage and say what you would need to inspect next.</p>
+
+<p class="source">Mimoso (1620), f. 59r · [Sousa] (1619), ff. 10r–10v · More et al. (2026), <a href="https://forum.lasaweb.org/articles/57-4/lessons-in-listening-the-colonial-resonances-project/">“Lessons in Listening”</a></p>
 
 <!--
-2 minutes. End the core sequence here; do not continue automatically into the appendix. Ask each group to name one question it could investigate with the physical books at the Beinecke. Invite questions about the difference between the record of a performance and the printed song.
+C14 · 5 minutes total in the 75-minute route, including observation and discussion. Use chorus-presenter.md for route checkpoints and cuts.
+End the core sequence here; do not continue automatically into the appendix. Ask each group to name one question it could investigate with the physical books at the Beinecke. Invite questions about the difference between the record of a performance and the printed song.
 The reading handout in notes/december-2026/chorus-handout.md can be sent by the instructor or printed; no message has been sent on the user's behalf. The handout centers a brief public-domain primary excerpt and prompts, with links rather than an unnecessary reproduction of the modern article.
 -->
 

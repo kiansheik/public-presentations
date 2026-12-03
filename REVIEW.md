@@ -1,5 +1,7 @@
 # Decisions before delivery and rehearsal
 
+**3 December priority:** reconcile the newer Lisa, Kevin, and Claire conversations before choosing final routes. They were not accessible during this revision. See the [assessment](notes/december-2026/ASSESSMENT-20261203.md) and [handoff](docs/agent/session-handoffs/2026-12-03-yale-usp-revision.md). The December 1 PDFs/QA are historical artifacts, not validation of the revised sources. Modeled timing is not a measured rehearsal.
+
 The four complete drafts use the November 14 manuscript, confirmed by the author as the submitted qualification version. The author also confirmed the UnB presentation as the appropriate Chorus base. These two questions are resolved.
 
 ## Presentation choices

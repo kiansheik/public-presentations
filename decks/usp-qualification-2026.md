@@ -18,17 +18,23 @@ drawings:
 transition: none
 ---
 
-<div class="cover">
-<p class="kicker">USP · Programa de Pós-Graduação em Linguística · 16 dezembro 2026</p>
+<div class="editorial-cover">
+<div class="cover-copy">
+<p class="kicker">USP · Qualificação de doutorado · 16 dezembro 2026</p>
 
 # Auto-gloss
 
-## Representações linguísticas executáveis
+<p class="subtitle">Representações linguísticas executáveis</p>
 
-Um quadro de pesquisa e uma implementação do tupi antigo
+Uma implementação do tupi antigo e um programa de análise do corpus histórico
 
 **Kian Arad Sheik**\
 Orientador · Prof. Dr. Thomas Daniel Finbow
+</div>
+<figure class="cover-art">
+<SharedImage image="facsimile-1686-title.png" alt="Folha de rosto do Catecismo brasilico de Araújo, segunda impressão, Lisboa, 1686" />
+<figcaption>Araújo, 1686 · Biblioteca Nacional de Portugal</figcaption>
+</figure>
 </div>
 
 <!--
@@ -41,18 +47,36 @@ Esta apresentação acompanha o relatório de 14 de novembro de 2026, confirmado
 
 <p class="kicker">Problema e objetivo</p>
 
-# Uma forma escrita pode admitir análises diferentes
+# O que uma análise precisa explicar?
 
-Como relacionar decisões gramaticais às passagens que as motivam e examinar suas consequências em um corpus crescente?
+<div class="cols">
+<div>
 
-- Descrever as construções encontradas nos textos.
-- Explicitar as unidades, as relações e as condições de realização.
-- Conservar fontes e alternativas quando a análise muda.
+### Uma relação de posse
 
-<p class="source">Sheik, relatório de qualificação, 14 nov. 2026, cap. 1.</p>
+<p class="large">oré ruba</p>
+
+“nosso pai”
+
+</div>
+<div>
+
+### A invocação na oração
+
+<p class="large">oré rub</p>
+
+“Pai nosso!”
+
+</div>
+</div>
+
+<p class="takeaway">Relacionar a leitura da fonte, a construção gramatical e a forma que ela produz.</p>
+
+<p class="source">Comparação nominal construída e invocação normalizada. Araújo (1686), p. 1; relatório, caps. 1 e 3.</p>
 
 <!--
 Q02 · 1:00 · Essencial.
+Começar pronunciando e traduzindo as duas expressões. Ambas mantêm a relação de posse; a diferença final precisa ser explicada pelo padrão morfológico e pelo uso. A comparação nominal à esquerda é construída. A invocação à direita remete à oração que veremos na página. Não pedir à banca que aprenda as glosas antes de reconhecer o problema.
 Uma transcrição ou tradução não registra, por si só, como a expressão foi analisada. Quero ligar a leitura da fonte a uma proposta gramatical suficientemente explícita para calcular uma forma, anotações e estrutura. Quando duas propostas dão a mesma forma, o problema passa a ser encontrar evidência que as diferencie.
 O objetivo principal é desenvolver uma gramática executável por meio da análise de um corpus histórico com fontes localizáveis. A descrição linguística, o modelo de representação e o procedimento de revisão são contribuições relacionadas, mas precisam de evidências próprias.
 -->
@@ -61,20 +85,33 @@ O objetivo principal é desenvolver uma gramática executável por meio da anál
 
 <p class="kicker">Delimitação histórica</p>
 
-# O tupi antigo e a documentação disponível
+# O tupi antigo como objeto documental
 
-Variedades próximas da família tupi-guarani, documentadas principalmente nos séculos XVI e XVII na costa do Brasil.
+<div class="archive-layout">
+<div>
 
-**Gramáticas, catecismos, vocabulários, cartas e textos de outros gêneros** preservam perspectivas e práticas de escrita diferentes.
+Variedades próximas da família tupi-guarani, documentadas principalmente nos séculos XVI e XVII.
 
-O nheengatu tem uma história posterior própria. Os projetos atuais Potĩguara, Tupinambá e Tupinakyîa têm nomes, finalidades e decisões comunitárias específicas.
+**Gramáticas e vocabulários** descrevem e organizam a língua.
 
-<p class="source">Relatório, cap. 2; Anchieta (1595); Finbow (2025), pp. 7–8. Fontes completas nas notas.</p>
+**Catecismos, cartas e outros textos** permitem examinar construções em contexto.
+
+O nome de trabalho reúne documentos; sua análise deve conservar variação, gênero e autoria.
+
+</div>
+<figure class="archive-figure">
+<DeckImage image="anchieta-arte-grammatica.png" alt="Folha de rosto da Arte de grammatica da lingva mais usada na costa do Brasil, Anchieta, 1595" />
+<figcaption>“lingva mais vsada na costa do Brasil”<br>Anchieta, 1595 · <em>Arte de grammatica</em></figcaption>
+</figure>
+</div>
+
+<p class="source">Relatório, cap. 2; Anchieta (1595), abertura.</p>
 
 <!--
 Q03 · 0:55 · Abreviável.
 Tupi antigo é a designação histórica de trabalho para variedades relacionadas. Não estou tratando todos os povos indígenas nem todas as línguas tupi-guarani como uma só língua. Também não identifico diretamente o tupi antigo com o nheengatu atual.
 A documentação foi produzida em relações coloniais desiguais. Isso afeta gênero, seleção lexical, tradução e os contextos que podemos recuperar. A existência de fontes missionárias não elimina a agência indígena nem autoriza apresentar esses documentos como transcrições neutras da fala.
+Apontar o nome que aparece na folha de rosto de Anchieta, retomando a abertura documental da oficina UnB. A expressão é uma designação histórica situada, não uma afirmação moderna de uniformidade de toda a costa. O nheengatu tem uma história posterior própria; os projetos atuais Potĩguara, Tupinambá e Tupinakyîa têm decisões comunitárias específicas.
 Fonte de base: capítulo 2 do relatório; referências ali reunidas. Não apresentar esta frase de localização como mapa de territórios contemporâneos.
 -->
 
@@ -82,7 +119,7 @@ Fonte de base: capítulo 2 do relatório; referências ali reunidas. Não aprese
 
 <p class="kicker">Corpus do doutorado</p>
 
-# Duas edições, o mesmo compromisso de análise
+# O corpus das duas edições de Araújo
 
 | Araújo 1618 | Araújo 1686 |
 |---|---|
@@ -227,24 +264,27 @@ Não apresentar toda nominalização de paciente como passiva nem o rótulo nomi
 
 <p class="kicker">Modelo de representação</p>
 
-# Unidades, relações e realização em contexto
+# Procurar uma construção além da grafia
 
-| Informação | Na expressão **oré rub** |
+**Nominalização de paciente** na análise armazenada
+
+| Forma recuperada | Interpretação na passagem |
 |---|---|
-| Identidade lexical | O item “pai” e suas propriedades |
-| Relação entre unidades | **oré** é o possuidor |
-| Escolha de construção | Uso vocativo |
-| Realização | **oré rub**, com anotações |
+| **imoetepyramo** | como honrado |
+| **serekomemûãmbyramo** | como maltratado |
 
-Um diagrama precisa distinguir **composição**, **papéis dos participantes** e **dependências que condicionam a forma**.
+Buscar apenas as letras **pyr** deixaria de recuperar a segunda forma.
 
-<p class="source">Relatório, cap. 5; comparação com Mel’čuk (2009), pp. 10–15 e 58–59.</p>
+<p class="takeaway">A consulta recupera a relação gramatical proposta e devolve a passagem para conferência.</p>
+
+<p class="source">Relatório, §3.11, consulta sobre os 160 registros preservados no apêndice. Araújo, unidade 0031 para <em>serekomemûãmbyramo</em>.</p>
 
 <!--
 Q10 · 1:05 · Essencial.
-Essas são as decisões que o formalismo deve registrar, independentemente da sintaxe Python. Uma posição em uma lista de argumentos não tem, em todas as construções, o mesmo papel de sujeito ou possuidor. As regras da construção interpretam essa posição.
-Uma árvore explicativa mostra uma projeção das relações escolhidas. Ela não é uma prova sintática, nem cada nó precisa corresponder a um morfema visível. O modelo atual ainda precisa de uma especificação e de uma fronteira de adaptação a línguas mais independentes das classes Python.
-Explicar apenas o necessário; não introduzir a tupla formal completa na exposição principal. O capítulo 5 oferece a descrição detalhada para a arguição.
+Retomar imoetepyramo da invocação antes de ler a segunda forma. A consulta do relatório procura o rótulo implementado da nominalização de paciente; por isso recupera realizações com pyr e mbyr, inclusive dentro de expressões maiores. As paráfrases traduzem a interpretação discutida no relatório e não são citações de uma tradução histórica.
+A operação é útil para a descrição porque permite voltar às passagens que foram reunidas por uma hipótese gramatical. A consulta reúne as análises armazenadas; não descobre nem confirma sozinha a categoria dos itens. Uma revisão da análise pode mudar tanto os resultados quanto as contagens.
+O relatório registra 22 ocorrências do rótulo em 16 passagens, dentro do recorte de 160 registros. Não confundir ocorrências, passagens e formas distintas. Esses números pertencem ao recorte publicado no relatório; não houve uma nova consulta integral nesta preparação.
+Se perguntarem pelo modelo, explicar que ele conserva identidade lexical, composição, construção e realização contextual. Uma árvore é uma projeção dessas relações, não prova sintática. O capítulo 5 trata da especificação; a comparação com Mel’čuk (2009), pp. 10–15 e 58–59, distingue dependências que não devem ser fundidas em uma árvore única.
 -->
 
 ---
@@ -260,7 +300,7 @@ Explicar apenas o necessário; não introduzir a tupla formal completa na exposi
 
 Localizar a passagem · inspecionar a proposta · comparar o resultado · registrar uma revisão
 
-<p class="source">Capturas reais do Pydicate Studio utilizadas no relatório de 14 nov. 2026, cap. 9. Não representam uma nova avaliação de uso.</p>
+<p class="source">Pydicate Studio · capturas do relatório de 14 nov. 2026, cap. 9.</p>
 
 <!--
 Q11 · 0:55 · Abreviável.
@@ -419,19 +459,29 @@ Depois entram a contribuição do verbo posicional, o estatuto da primeira expre
 
 <p class="kicker">Documentação e uso</p>
 
-# Os mesmos dados apoiam recursos diferentes
+# Recursos de consulta e materiais de ensino
 
-- **Dicionário e paradigmas** para consultar itens e formas.
-- **Corpus e Studio** para localizar passagens e inspecionar análises.
-- **Materiais de ensino** para trabalhar exemplos e convenções de escrita.
+<div class="archive-layout">
+<div>
 
-As escolhas das comunidades orientam seus próprios materiais.\
-Uso documentado e colaboração não equivalem a aprovação de toda a análise histórica.
+**Dicionário e paradigmas** permitem consultar itens e formas.
 
-<p class="source">Relatório, §§2.2–2.3, 10.4 e 11.4; documentação de materiais e encontros citada nesses capítulos.</p>
+**Corpus e Studio** ligam as consultas a passagens e análises.
+
+**Materiais de ensino** exigem escolhas de exemplos, grafia e público feitas com seus participantes.
+
+</div>
+<figure class="archive-figure">
+<DeckImage image="qualification-dic.png" alt="Captura do dicionário digital de tupi antigo mostrando o verbete nhe'enga e a consulta de conjugações" />
+<figcaption>Dicionário de Eduardo de Almeida Navarro (2013)<br>Interface digital de Kian Sheik · registro de versão anterior</figcaption>
+</figure>
+</div>
+
+<p class="source">Relatório, §§2.2–2.3, 10.4 e 11.4. A captura documenta o recurso; não mede aprendizagem ou adoção.</p>
 
 <!--
 Q18 · 0:55 · Abreviável.
+Apontar na captura o verbete e a opção de conjugações. Esse é um exemplo de acesso ao léxico e às formas, distinto da consulta estrutural apresentada no slide 10. A imagem é histórica, reutilizada da oficina UnB, não uma captura da versão atual do site. Não ler o pequeno texto do verbete projetado.
 O relatório mostra materiais realmente usados e relata encontros com professores e estudantes. Isso sustenta uma relação concreta com o ensino, sem atribuir ao sistema resultados de aprendizagem não medidos.
 Transformações ortográficas dependem de tabelas e escolhas explícitas; equivalência entre grafias não é automática. Também não se deve confundir diferentes expressões de agradecimento com variantes ortográficas de uma única expressão. Propostas destinadas a comunidades exigem participação acordada, crédito e possibilidade de revisão.
 As ferramentas tornam a evidência acessível e podem apoiar a retomada linguística. Elas não autorizam representar comunidades ou definir suas políticas.
@@ -465,17 +515,15 @@ O prazo de setembro de 2029 vem do registro acadêmico citado no relatório. Nã
 
 <p class="kicker">Viabilidade e decisões</p>
 
-# O tempo necessário ainda precisa de calibração
+# A viabilidade depende de trabalho ainda não medido
 
-O cenário central estima **2.630 horas**, antes de parcelas adicionais para análise de 1618 e estudos linguísticos.
+<p class="large">2.630 horas + trabalho adicional</p>
 
-Nas primeiras oito semanas de pesquisa após a qualificação:
+O subtotal do cenário central ainda exclui parcelas de análise de **1618** e dos **estudos linguísticos**.
 
-- Medir transcrição, alinhamento, análise, conferência e revisão de regras.
-- Incluir diálogo, seção ritual ou multilíngue e catálogo ou lista.
-- Definir com o orientador a alocação semanal e a revisão independente.
+Nas primeiras oito semanas, medir unidades de três tipos de material, suas correspondências entre edições e o tempo de revisão.
 
-O compromisso empírico permanece; a disponibilidade de tempo precisa ser resolvida.
+<p class="takeaway">A medição deve orientar uma decisão concreta sobre disponibilidade semanal e revisão independente.</p>
 
 <p class="source">Relatório, §11.3.2. Valores são hipóteses de planejamento, não produtividade observada.</p>
 
@@ -513,21 +561,23 @@ Yale está previsto para 7–8 de dezembro no momento em que este material foi p
 
 <p class="kicker">Contribuições</p>
 
-# O argumento linguístico organiza o trabalho computacional
+# O que os casos permitem demonstrar
 
-**Descrição** · Tornar explícitas as relações e alternativas necessárias para interpretar passagens de tupi antigo.
+| Caso | Contribuição examinável |
+|---|---|
+| **oré ruba / oré rub** | Separar relação de posse, uso e realização |
+| **Nominalizações** | Recuperar uma construção em formas distintas |
+| **memẽ** | Localizar o efeito de rever uma regra compartilhada |
+| **Ave Maria** | Distinguir os domínios de comparação de participantes |
 
-**Representação** · Conservar identidade lexical, composição, contexto e realização em uma análise executável.
+<p class="takeaway">O doutorado amplia esses estudos, completa as duas edições e explicita as condições de revisão.</p>
 
-**Método** · Fazer cada passagem analisada participar da revisão das propostas seguintes.
-
-O corpus completo deverá sustentar generalizações mais amplas do que os casos atualmente apresentados.
-
-<p class="source">Relatório, §§6.5, 8.7 e 11.6.</p>
+<p class="source">Relatório, §§3.11, 6.5, 7.4–7.10, 8.7 e 11.6.</p>
 
 <!--
 Q22 · 0:55 · Essencial.
 No vocativo, a representação separa uma relação lexical de seu uso e realização. Na Ave Maria, distingue os domínios de comparação de participantes. No exemplo de memẽ, explicita as consequências de uma alteração sob uma análise estipulada, deixando a questão semântica aberta.
+Na consulta de nominalizações, as anotações tornam recuperáveis diferenças que uma busca literal não cobre. Essa capacidade depende das análises retidas e deve ser reexaminada quando elas mudarem. O quadro resume o que foi efetivamente mostrado; não atribui novidade histórica a todas as distinções ou à infraestrutura anterior.
 O produto científico envolve o que essas análises explicam e o que ainda não explicam. A existência de um programa funcional sustenta a possibilidade de calcular consequências; não substitui a tese sobre as construções ou o argumento pela representação.
 -->
 

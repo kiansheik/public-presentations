@@ -1,8 +1,16 @@
 # Current State
 
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
-## December 2026 delivery
+## December 3 revision (current source state)
+
+The four editable Yale/USP decks on `codex/yale-usp-presentations-20261201` have been revised after comparison with UnB. Read the [assessment](../../notes/december-2026/ASSESSMENT-20261203.md) and [new handoff](session-handoffs/2026-12-03-yale-usp-revision.md) first. The slate/ivory/gold theme now uses source-led covers and text/facsimile compositions. Worked examples, teaching prompts, source comparisons, and contribution framing are fuller; counts remain **21 / 29 / 17 / 29**, all with notes.
+
+Eight modeled routes cover Portuguese 50/45 minutes, historical linguistics 45/30, Chorus 75/50, and USP 30/20. They pass `node scripts/check-december-rehearsal.mjs`; they are not measured rehearsals or organizer-confirmed allocations. All six active decks build. A selected Portuguese DOM check passed; full four-deck geometry/image verification is pending because Chromium launch was sandbox-blocked and two automatic approval reviews timed out. No Playwright screenshots were taken.
+
+**New Lisa/Kevin/Claire conversations were unavailable** and remain the next context dependency. The newer reviews and guide timing supersede the December 1 prose. **Tracked PDFs, extracted speaker notes, and QA manifests remain the December 1 snapshots and are stale** relative to the revised decks, under the generated-file instruction. Temporary notes are in `/tmp/december-2026-review/`; use `DECEMBER_OUTPUT_DIR` for temporary exports. No deployment, organizer messages, dissertation changes, or new corpus validation occurred.
+
+## December 1 delivery (historical snapshot)
 
 Four complete Yale/USP decks, PDFs, and presenter notes are on branch `codex/yale-usp-presentations-20261201`. Start with [DECEMBER_2026.md](../../DECEMBER_2026.md), [SOURCE_MAP.md](../../SOURCE_MAP.md), and [REVIEW.md](../../REVIEW.md). The author confirmed the November 14 manuscript as submitted and the UnB deck as the prior Chorus base. No dissertation edits were made.
 

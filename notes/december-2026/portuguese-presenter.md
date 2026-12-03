@@ -1,6 +1,6 @@
 # Português 1300 · roteiro do apresentador
 
-7 de dezembro de 2026. Uma apresentação para as três turmas informadas pelo autor.
+7 de dezembro de 2026. Uma apresentação para as três turmas informadas pelo autor. Revisão de 3 de dezembro: horários e nível abaixo seguem o contexto registrado em 1 de dezembro; as novas conversas com Kevin ainda precisam ser reconciliadas por quem tiver acesso a elas.
 
 | Horário | Docente |
 |---|---|
@@ -21,7 +21,40 @@ O arquivo `decks/yale-portuguese-2026.md` contém notas específicas, paráfrase
 | Perguntas | 18 | 5 min reservados | |
 | Transições e ajustes | | 6 min de margem | |
 
-O roteiro contém aproximadamente 25 minutos de exposição e demonstração, 14 de participação, cinco de perguntas e seis de margem. A exposição pode crescer a 28 minutos se o grupo pedir mais explicação, usando a margem. Não transformar essa margem em slides adicionais obrigatórios.
+O roteiro contém aproximadamente 25 minutos de exposição e demonstração, 14 de participação, cinco de perguntas e seis de margem. A margem acomoda instruções, vocabulário, mudança de tela e silêncio para pensar. Não é uma reserva de exposição a preencher automaticamente.
+
+### Pontos de controle no relógio
+
+| Minuto desde o início | Onde estar | Próxima ação |
+|---|---|---|
+| 8 | Terminando o slide 4 | Encerrar a devolutiva pessoal e apresentar o contexto histórico |
+| 24 | Terminando o slide 10 | Passar da palavra conhecida ao trabalho de pesquisa |
+| 38 | Terminando o slide 15 | Abrir a conversa sobre uma obra da turma |
+| 44 | Slide 18 | Começar as perguntas, mesmo que uma atividade tenha ficado curta |
+| 49 | Slide 18 | Responder a última pergunta e indicar os links |
+| 50 | Encerramento | Devolver a palavra ao docente |
+
+Os blocos recebem, respectivamente, 1, 1,5, 1,5 e 1 minuto de margem; o minuto final completa os seis. Ao chegar atrasado a um ponto de controle, cortar uma devolutiva conforme a rota abaixo, sem acelerar a leitura dos exemplos.
+
+### Fio da conversa
+
+A história pessoal dá uma razão para olhar as palavras. A página de Anchieta transforma “fonte antiga” em um objeto que a turma consegue ler. Os empréstimos permitem falar português antes de explicar o trabalho de pesquisa. O contraste `xe ruba / xe rub` pede que os estudantes observem uma mudança, e o material Potiguara mostra outra autoria e outra finalidade para aprender e usar a língua.
+
+A força emprestada da UnB está nessa alternância entre **objeto, observação e interpretação**, além da imagem de arquivo. Não tentar reproduzir na aula de português a extensão histórica da oficina.
+
+### Rota de 45 minutos
+
+Se o início atrasar cinco minutos, a aula continua terminando no horário combinado.
+
+| Corte | Tempo recuperado |
+|---|---|
+| Slide 3: um único vínculo entre programação, aprendizado e USP | 1 min |
+| Slide 10: comparar os ingredientes sem abrir uma rodada de experiências | 1 min |
+| Slide 12: mostrar a captura e uma definição, sem navegação ao vivo | 1 min |
+| Slide 14: uma resposta coletiva após a conversa da dupla | 1 min |
+| Slide 16: uma resposta da turma, com referência à cena escolhida | 1 min |
+
+Ficam 22 minutos de exposição, 12 de participação, cinco de perguntas e seis de margem. Os pontos de controle passam a **7, 22, 34, 39 e 44 minutos**; encerrar no minuto 45. Não usar o vídeo opcional nessa rota.
 
 ## Antes de cada turma
 
@@ -40,11 +73,13 @@ Acrescentar oralmente uma lembrança real de aprender português é bem-vindo. N
 
 ## Ajustes por grupo
 
-**Novice-high.** Usar perguntas com escolhas concretas; oferecer “Eu gosto de…” e “Eu quero…”; permitir uma palavra como resposta; explicar “fonte” como “documento” e “retomada” como “voltar a aprender e usar”. Ler um exemplo por vez. Não exigir a pronúncia de formas em tupi.
+**Novice-high.** Usar perguntas com escolhas concretas; oferecer “Eu gosto de…” e “Eu quero…”; permitir uma palavra como resposta; explicar “fonte” como “documento” e “retomada” como “voltar a aprender e usar”. Ler um exemplo por vez. Não exigir a pronúncia de formas em tupi. Reservar da margem cerca de quatro minutos para vocabulário e instruções, deixando dois para transições. No slide 16, escolher “Quem fala?” ou “Que lugar aparece?” antes de pedir uma interpretação.
 
 **Intermediate-low.** Pedir uma razão simples com “porque”; convidar a comparar com outra língua; perguntar como uma comunidade saberia se um jogo ou dicionário ajuda a aprender. Aumentar o tempo de fala dos estudantes, preservando o final para perguntas.
 
-**Atraso de cinco minutos.** Reduzir a biografia em um minuto, a demonstração em um minuto, a discussão da paçoca em um minuto e a devolutiva das duplas em dois minutos. Manter as distinções entre línguas e a participação dos estudantes. Não correr por todas as referências.
+**Pouca participação.** Dar 20–30 segundos de pensamento silencioso antes das duplas. Se ninguém responder à plenária após alguns segundos, oferecer duas opções (“animal ou alimento?”; “falo sobre ele ou falo com ele?”), pedir um gesto e modelar uma frase. O tempo da atividade serve para observar e ensaiar uma resposta; não precisa virar uma sequência de voluntários. A pergunta da paçoca é dispensável.
+
+**Atraso de cinco minutos.** Aplicar a rota de 45 minutos acima. Ela preserva todas as distinções históricas, as duas atividades centrais e os cinco minutos de perguntas. Não recuperar atraso lendo os slides mais depressa.
 
 **Sem internet.** Usar a imagem do dicionário no slide 12 e a definição curta já transcrita. Os exercícios não precisam de internet. Não projetar vídeo.
 
@@ -54,6 +89,7 @@ Acrescentar oralmente uma lembrança real de aprender português é bem-vindo. N
 
 - Slide 8: pipoca B; jacaré A; caju C. As descrições são pistas em português, não traduções literais de partes históricas das palavras.
 - Slide 14: A, `xe ruba`; B, `xe rub`. Trata-se de formas normalizadas que ilustram o contraste descrito por Anchieta. Não é uma regra geral de apagar `a` nem um exercício de tradução livre.
+- Slide 15: a imagem é de material Potiguara sobre o Toré; o exemplo textual de Aracruz é Tupinakyîa. Não trocar as atribuições nem apresentar qualquer um como adotante das ferramentas de Kian.
 - Slide 16: não há gabarito único. Pedir uma imagem, palavra ou cena efetivamente estudada. Distinguir a reflexão do aluno de uma citação do autor.
 
 ## Perguntas prováveis
@@ -68,8 +104,16 @@ Acrescentar oralmente uma lembrança real de aprender português é bem-vindo. N
 
 **“Quem pode escolher como escrever a língua hoje?”** Cada comunidade tem autoridade sobre suas escolhas e objetivos. Uma convenção útil para um corpus de pesquisa não obriga um material comunitário a usá-la.
 
+## Material da UnB recuperado nesta revisão
+
+- Abertura de Anchieta: slide 1 antecipa o objeto e slide 7 volta a ele para uma leitura. A repetição é deliberada, com funções diferentes.
+- Atividade lexical: preserva a passagem de palavras conhecidas a perguntas históricas, sem importar decomposições etimológicas não verificadas.
+- Interface do dicionário: o registro anterior é mostrado inteiro e a tarefa diz o que procurar, com a definição legível no texto do slide.
+- `tore-rorypaba.jpg`: página de José Romildo Araújo da Silva (Guyraakanga Potiguara), *A Língua Tupinambá nas músicas do Ritual do Toré*, “Toré Rorypaba”. A UnB já atribui e usa esse arquivo. O ativo foi inspecionado em 3 de dezembro; a grafia e a imagem não foram editadas. A imagem mostra uma produção contemporânea, sem prometer que o público consiga ler toda a letra projetada.
+
 ## Preparação final do autor
 
+- Reconciliar as novas conversas com Kevin: nível das turmas, obras efetivamente trabalhadas, duração do encontro e preferência por conversa ou demonstração. Nenhum detalhe novo foi presumido nesta revisão.
 - Escolher uma experiência real de aprender português para contar em até um minuto.
 - Confirmar qualquer menção desejada ao CELPE-Bras.
 - Confirmar regras para a paçoca e alergias com os docentes.
@@ -77,3 +121,5 @@ Acrescentar oralmente uma lembrança real de aprender português é bem-vindo. N
 - Conferir a entrada do dicionário no navegador que será usado e preparar o retorno ao PDF.
 
 Os detalhes de proveniência e verificações estão em `sources-portuguese.md`.
+
+A avaliação e as simulações de planejamento desta revisão estão em [review-portuguese-20261203.md](review-portuguese-20261203.md). São ensaios de mesa com tempos estimados, não observações de turmas reais.

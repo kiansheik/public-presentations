@@ -20,7 +20,7 @@ Preparação em 1º de dezembro de 2026. Este arquivo distingue o relatório aca
 | 4 | `02-sources.tex`, §§4.1–4.3; `08-programme.tex`, §11.1 | Mesmo compromisso de análise para 1618 e 1686; censo independente ainda por fazer |
 | 5–8 | `11-prayer.tex`, §§3.1–3.6; `04-framework.tex` | Fonte, normalização, contraste vocativo, código e invocação completa |
 | 9 | `11-prayer.tex`, §§3.4 e 3.11; `01-problem.tex` | Composição interna e significado lexical de *moeté*; categoria e restrições não generalizadas |
-| 10 | `04-framework.tex`; `03-related.tex` | Unidades, relações e contexto em exposição curta, sem impor teoria sintática |
+| 10 | `11-prayer.tex`, §3.11; `04-framework.tex` | Consulta da nominalização de paciente em `imoetepyramo` e `serekomemûãmbyramo`; recuperação de análises atribuídas, não descoberta ou validação automática |
 | 11 | `06-workflow.tex`; imagens `studio-source.png`, `studio-tree-detail.png` | Capturas reais já presentes no relatório; não nova avaliação da interface |
 | 12 | `10-development.tex`, §6.4; `assets/publication/araujo-meme-virtues.png` | Comparação controlada de uma regra; sem resolver categoria ou semântica de *memẽ* |
 | 13, 17, 24 | `05-cases.tex`, §§7.4–7.10 | Dois domínios de participantes; proposta verbal executada e alternativa nominal mantida |
