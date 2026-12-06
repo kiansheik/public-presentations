@@ -8,9 +8,9 @@ The four complete drafts use the November 14 manuscript, confirmed by the author
 
 | Item | Current usable treatment | Decision needed |
 |---|---|---|
-| Personal introduction | Verified Brazil 2022 / USP August 2024 narrative; no invented exam result | Add a real brief anecdote and CELPE-Bras experience only if desired |
-| Paçoca | Vocabulary activity works with a closed package or no food | Confirm classroom food rules, ingredients, and peanut-allergy precautions before sharing |
-| Portuguese video | Optional public link with credit; no fabricated timestamp | Select and review a short appropriate excerpt, or omit |
+| Portuguese introduction | Full personal story supplied December 6 and spread across quick slides; no invented exam result | Author reviews narrative emphasis and delivery pace |
+| Paçoca | Dictionary example and prominent peanut warning before opening the package | Confirm classroom food rules, ingredients, and peanut-allergy precautions before sharing |
+| Portuguese format | Scripted exercises and video removed; Anchieta reading and spontaneous conversation retained | Author reviews the 31-slide revision locally |
 | Chorus video | Attributed public concert/documentary links and published listening prompts | Confirm instructor's preferred excerpt and room audio |
 | Beinecke contribution | Current supplied plan: 16:00–17:30, Room 38/39; five-minute contribution prepared | Follow the shared event’s cues; five minutes is a preparation target, not a confirmed exclusive allocation |
 | Qualification length | Full route modeled at 28:15 within 30 minutes; explicit 20-minute alternative | Confirm expected oral duration; consulted programme rules do not prescribe it |

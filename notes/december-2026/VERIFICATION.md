@@ -1,5 +1,13 @@
 # Delivery verification
 
+## 6 December: Portuguese-only revision
+
+The Portuguese deck now contains **31 slides / 31 notes**; the other deck sources are unchanged (32/17/29). Its build, all route checks and a final Portuguese-only DOM check pass with **zero geometry flags, broken images or raw-markup failures**. Report: `/tmp/portuguese-layout-20261206.json`. An initial check found two filename errors; both were corrected before the successful final check.
+
+A current 31-page temporary PDF and extracted notes are in `/tmp/portuguese-review-20261206/`. PDFKit rendered every page; the full set was inspected in contact sheets and detailed source-reading pages checked separately. The paçoca source was enlarged after review and the final page reinspected. No Playwright screenshots of slides were taken; literal source-page screenshots were explicitly requested by the author. This is an agent visual check, not author acceptance or a human rehearsal.
+
+Definitions and etymologies were checked in the author’s dictionary and traced to local cited page images; English loanwords were checked in reputable dictionaries. Exact paths, editions and limits are in the three `portuguese-*-20261206.md` source notes. No new corpus/grammar accuracy claim was tested. Relative documentation links, audience-text assertions (no editorial/task phrases; peanut warning present), and `git diff --check` also pass. Current preview: http://localhost:3040/. Tracked generated deliverables remain stale December 1 snapshots. See the [handoff](../../docs/agent/session-handoffs/2026-12-06-portuguese-personal-story.md).
+
 ## 3 December follow-up: organizer brief and source workflow
 
 This section supersedes the earlier missing-correspondence and pending-layout statuses. Claire’s supplied direct emails and Kian’s planning synthesis are reconciled in [CONFIRMED_BRIEF.md](CONFIRMED_BRIEF.md). It does not convert modeled timing into a human rehearsal or optional contribution targets into confirmed allocations.

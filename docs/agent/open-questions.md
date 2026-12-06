@@ -8,10 +8,10 @@ Remaining author/organizer decisions:
 
 - Direct visual review and an aloud rehearsal, especially source reading and student-response time. Modeled routes are not measured delivery times.
 - Lisa's spoken language, entry cue and sharing with Anna. A 12-minute prepared selection is a target, not a confirmed slot.
-- Personal learning anecdotes or CELPE-Bras details if used; exact optional clips and room audio. The Portuguese activity works with a closed package or word prompt.
+- Portuguese: author review of the December 6 narrative and actual aloud pacing. The personal story has been supplied; no CELPE-Bras anecdote or video is needed for this version. Confirm ingredients and peanut-allergy precautions before opening the paçoca.
 - USP oral duration. Preserve the submitted November 14 manuscript's scope; incorporate only actual later Yale feedback.
 - Exact Beinecke Copia identity/contents and remaining linguistic/source decisions, including physical folio collation for the Anchieta passage. The digital quotation locator is checked; it is not a new physical-copy verification.
-- Replacement of tracked generated PDFs/notes/QA once requested. They remain December 1 snapshots; current temporary exports are in `/tmp/december-2026-brief-review/`.
+- Replacement of tracked generated PDFs/notes/QA once requested. They remain December 1 snapshots; current Portuguese temporary exports are in `/tmp/portuguese-review-20261206/`; other December 3 review exports are in `/tmp/december-2026-brief-review/`.
 
 The November 14 qualification manuscript and UnB reuse base were confirmed by the author. [REVIEW.md](../../REVIEW.md) consolidates decisions; the qualification preparation guide retains evidence-based answers without treating computation as historical adjudication.
 

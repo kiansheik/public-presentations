@@ -1,58 +1,34 @@
-# Tupi e português
+# Tupi, português e inglês · palavras e fontes
 
-Yale · Português 1300 · 7 de dezembro de 2026 · Kian Arad Sheik
+Kian Arad Sheik · Yale · 7 de dezembro de 2026
 
-## 1. Seu português
+Folha de consulta opcional. A revisão de 6 de dezembro substituiu os exercícios anteriores por uma apresentação conduzida pelo autor, com conversa espontânea e leitura de Anchieta.
 
-Converse com uma pessoa.
-
-Eu comecei a estudar português porque __________________________________
-
-Eu quero usar português para ___________________________________________
-
-## 2. Histórias dentro das frases
-
-Em cada frase, circule uma palavra que você acha que tem origem indígena. Converse com uma pessoa; depois vamos conferir as hipóteses.
-
-1. Eu como pipoca no cinema.
-2. Eu vi um jacaré no rio.
-3. Eu gosto de suco de caju.
-
-Eu acho que a palavra __________________________ tem origem indígena.
-
-Como podemos conferir? ________________________________________________
-
-Para continuar depois da aula, escolha uma dessas palavras e escreva sua própria frase.
-
-_______________________________________________________________________
-
-**O objeto da aula: paçoca.** Na embalagem ou no slide, eu reconheço a palavra:
-
-_______________________________________________________________________
-
-## 3. Falar sobre alguém ou chamar alguém
-
-Em uma escrita normalizada do tupi antigo:
-
-| Expressão | Situação |
+| Inglês | Correspondência em português |
 |---|---|
-| xe ruba | meu pai, quando falo sobre ele |
-| xe rub | meu pai!, quando chamo por ele |
+| cashew | castanha de caju |
+| maraca | maracá |
+| tapir | anta |
+| jaguar | onça-pintada |
+| piranha | piranha |
+| toucan | tucano |
 
-Você chama seu pai. Qual expressão escolhe? _____________________________
+Essas palavras têm raízes no tupi e chegaram ao inglês por outras línguas. As histórias individuais e as referências estão na [nota lexical inglesa](portuguese-english-loans-20261206.md).
 
-Você fala sobre seu pai. Qual expressão escolhe? ________________________
+| Palavra em português | Forma e explicação no dicionário de Navarro |
+|---|---|
+| socar | **sok**: socar, pilar |
+| pocar | **pok**: estalar, arrebentar |
+| pipoca | **pir + pok + -a**: a pele estourada (de milho) |
+| paçoca | **apasok**: pilar, socar, compactando numa massa |
+| pamonha | **apá- + mimõîa**: o totalmente cozido; **(e)mimõîa**: coisa cozida |
 
-Fonte: Anchieta (1595), cap. IV, ff. 8r–8v; análise no relatório de doutorado de Kian (2026), cap. 2. Esse contraste não é uma regra para todas as palavras.
+São análises do dicionário; a grafia dos documentos antigos pode ser diferente. [Definições e fontes reproduzidas nos slides](portuguese-lexical-audit-20261206.md).
 
-## 4. Uma palavra e uma pergunta
+**Paçoca: contém amendoim (peanuts).** Verificar alergias e ingredientes antes de abrir ou distribuir. Experimentar é opcional.
 
-Hoje eu aprendi ________________________________________________________
+No português de Anchieta: **lingoa → língua; ha → há; ſ → s; zeura → cedilha; algũa → alguma; & → e; vſo → uso.** O texto descreve o tupi em português. A reprodução usada na aula é o fac-símile de 1876 da obra de 1595.
 
-Agora eu quero saber ___________________________________________________
-
-Para explorar: [dicionário e ferramentas de tupi antigo](https://kiansheik.io/nhe-enga/) · [corpus de tupi antigo](https://kiansheik.io/oldtupicorpus/).
-
-Para conferir as origens discutidas na aula: [Dicionário Caldas Aulete](https://www.aulete.com.br/), verbetes *pipoca*, *jacaré*, *caju* e *paçoca*. O significado atual e a história de uma palavra são perguntas diferentes.
-
-Não é necessário consumir ou tocar alimentos para participar de nenhuma atividade.
+- [Dicionário e conjugador](https://kiansheik.io/nhe-enga/)
+- [Corpus de tupi antigo](https://kiansheik.io/oldtupicorpus/)
+- [Texto da gramática de Anchieta](https://kiansheik.io/nhe-enga/docs/primary_sources/emerson_arte_anchieta.html#1)

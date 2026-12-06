@@ -223,3 +223,12 @@
 - Recorded the failed Copia catalogue retrieval without inventing a shelfmark or contents. Checked the Anchieta quotation against its local digital text/crop without claiming physical folio collation.
 - Updated guides, source audits, reviews, manifest/routes, verification and wiki; added [the new handoff](session-handoffs/2026-12-03-organizer-brief-alignment.md). Current exports are in `/tmp/december-2026-brief-review/`; tracked generated artifacts remain labeled December 1 snapshots. Local previews run on ports 3040–3043.
 - No merge, deployment, organizer communication, sibling-repository edit or whole-corpus validation. Commit and push target the existing requested branch.
+
+## 2026-12-06 · Portuguese personal story and historical reading
+
+- Revised only the Portuguese deck from the author’s detailed autobiographical account and feedback: 31 slides, quick trajectory sequence, English loanword opening, UnB history, Anchieta reading, dictionary-based Portuguese examples, and visible peanut warning.
+- Removed audience-visible editorial provenance and all scripted group exercises; moved detail to comments. The former activity handout is now an optional reference sheet.
+- Three focused source subtasks verified English etymologies, dictionary/source-page evidence and readable Anchieta facsimiles; a final copy review corrected phrasing and the old-spelling key. Added scoped `.pt26` styles and literal source images with provenance.
+- Portuguese build, all route checks, 31-slide DOM/image/markup checks, temporary PDF/notes export and rendered visual inspection passed. Fixed two image-path errors caught by the first DOM pass and enlarged the paçoca source after visual review. No Playwright screenshots of slides; requested source-detail screenshots only.
+- Current guide models 34:30 speech/reading plus transitions and free time within 50 min; timing is not a human rehearsal. Preview remains http://localhost:3040/. Temporary exports: `/tmp/portuguese-review-20261206/`.
+- Updated source/brief/decision/verification/wiki docs and [new handoff](session-handoffs/2026-12-06-portuguese-personal-story.md). Other deck sources, sibling repos and tracked generated deliverables unchanged. No merge, deployment or organizer communication.

@@ -1,5 +1,23 @@
 # Proveniência da aula de português
 
+## Revisão de 6 de dezembro de 2026
+
+A apresentação atual tem **31 slides**, com a história pessoal fornecida diretamente por Kian nesta sessão. Esse relato substitui o resumo de trajetória anterior; não foi acrescentado resultado de CELPE-Bras. As observações editoriais e a proveniência autobiográfica ficam nos comentários, não nos slides. As atividades em duplas e perguntas programadas foram retiradas por solicitação do autor.
+
+As definições de **socar, pocar, pipoca, paçoca e pamonha** agora vêm do dicionário de Navarro disponibilizado na interface Nhe'ẽnga. As notas incluem segmentações que a primeira preparação não havia verificado. Fontes atuais:
+
+- [Registros lexicais e imagens das fontes](portuguese-lexical-audit-20261206.md): Figueira 1687 em fac-símile de 1878, VLB na edição de 1952–1953, Castilho na edição de 1937. Formas normalizadas e grafias fotografadas permanecem distintas.
+- [Empréstimos no inglês](portuguese-english-loans-20261206.md): cashew, maraca, tapir, jaguar, piranha e toucan, com rotas intermediárias nas notas.
+- [História e Anchieta](portuguese-history-reading-20261206.md): mapa e testemunho reutilizados da UnB; abertura e continuação de Anchieta no fac-símile de 1876, com apoio de leitura separado.
+
+A capa do *Método moderno de tupi antigo*, de Eduardo de Almeida Navarro, veio do [catálogo da Global](https://grupoeditorialglobal.com.br/catalogos/livro/?id=2605), arquivo `https://grupoeditorialglobal.com.br/capas/400/2605.jpg`, consultado e copiado sem alteração em 6 de dezembro. Ela identifica o livro; não representa o exemplar pessoal autografado. O mapa conserva crédito Epalitot/Walrasiad e licença CC BY-SA 3.0. As demais imagens reutilizadas mantêm as atribuições anteriores.
+
+As formas `ixé anhe'eng` e `endé erenhe'eng` foram conferidas na captura `qualification-dic.png` da própria ferramenta. A afirmação de confiança no conjugador é o relato do autor; não foi medido um índice de acerto nesta revisão. Não há vídeo obrigatório, exercício com gabarito ou afirmação de que a comunidade Mbya visitada falava tupi antigo.
+
+## Registro de 1 de dezembro (histórico)
+
+As numerações e escolhas abaixo pertencem à versão de 21 slides. Não são o roteiro atual.
+
 Inspeção em 1 de dezembro de 2026. O roteiro usa o conteúdo existente, com simplificação para estudantes de português. Não há exemplos de tupi inventados para a atividade.
 
 ## Reutilização e autoridade

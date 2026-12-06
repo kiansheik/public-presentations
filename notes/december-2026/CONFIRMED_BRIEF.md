@@ -10,6 +10,10 @@ This is a concise requirements record, not a transcript of private correspondenc
 | Beinecke, Tuesday 8 December | **16:00–17:30, Room 38/39**, shared with Lisa, Anna, and Erika in the supplied plan. | Prepare a five-minute account of linguistic contribution and one decision. This is a preparation target, not a confirmed exclusive allocation. No separate deck. |
 | USP qualification, Wednesday 16 December | Portuguese; expected oral duration still to confirm. Submitted November 14 manuscript remains the academic anchor. | Preserve the research argument, results and limits, and completion plan. Maintain a 30-minute preparation route and an explicit 20-minute alternative. |
 
+## Portuguese update supplied by Kian on 6 December
+
+The class times and 50-minute duration stand. The author supplied his full personal trajectory and requested a new format: quick narrative slides, English loanwords first, fuller UnB history/source reuse, dictionary-derived Portuguese examples, shared reading of Anchieta, and a visible peanut warning before opening the paçoca. Remove assigned group activities and audience-visible editorial footnotes. This supersedes the earlier sentence-discovery workshop and fixed 25–30-minute exposition model. The revised 31-slide route models 34:30 of speech/source reading plus transitions and free time; it is not a human rehearsal.
+
 ## Resolved conflicts and distinctions
 
 - Claire's later announcement says **9:30**; it supersedes **9:25** in the attached synthesis and older notes. Do not advertise the earlier class period as the talk's required length or assume a fixed Q&A duration.

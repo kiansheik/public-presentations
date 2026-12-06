@@ -5,7 +5,9 @@ import { resolve, dirname } from 'node:path'
 import { chromium } from 'playwright-chromium'
 import { parse } from '@slidev/parser'
 
-const decks = JSON.parse(readFileSync('shared/december-2026/decks.json', 'utf8'))
+const selected = process.argv[3]
+const decks = JSON.parse(readFileSync('shared/december-2026/decks.json', 'utf8')).filter(deck => !selected || deck.slug === selected)
+if (!decks.length) throw new Error(`Unknown deck: ${selected}`)
 const results = []
 const browser = await chromium.launch({ headless: true })
 try {

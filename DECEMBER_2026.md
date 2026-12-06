@@ -1,5 +1,7 @@
 # Yale and USP presentations · December 2026
 
+**6 December Portuguese revision:** [31 revised slides](decks/yale-portuguese-2026.md), with Kian’s full trajectory, English loanwords, UnB history, readable historical source excerpts, and a peanut warning. Scripted audience activities and editorial footnotes are removed. [Open the local preview](http://localhost:3040/) or read the [new handoff](docs/agent/session-handoffs/2026-12-06-portuguese-personal-story.md). The other three deck sources remain at the December 3 revision.
+
 **3 December brief alignment:** Claire’s direct emails and Kian’s supplied planning synthesis are incorporated in the [current delivery brief](notes/december-2026/CONFIRMED_BRIEF.md). The research talk is **9:30, 37 Hillhouse G-08, about 45 minutes plus discussion**. Chorus is a selectable source bank for a shared class with Anna, not a 75-minute lecture. The UnB source-led style remains. Start with the [latest handoff](docs/agent/session-handoffs/2026-12-03-organizer-brief-alignment.md); the [earlier assessment](notes/december-2026/ASSESSMENT-20261203.md) records the preceding stylistic pass.
 
 **Artifact status:** PDFs, extracted speaker notes, and QA manifests under `deliverables/december-2026/` are the **1 December snapshots**, not exports of the revised sources. They were deliberately not overwritten under the repo’s generated-file instruction. Use Slidev for this revision; create rehearsal exports in `/tmp` with the commands below.
@@ -10,7 +12,7 @@ The package includes four editable Slidev presentations, presenter guides, two c
 
 | Presentation | PDF snapshot (1 Dec; stale) | Revised editable source | Timing |
 |---|---|---|---|
-| Portuguese classes, 7 December | [Teaching deck](deliverables/december-2026/yale-portuguese-2026.pdf) | [Markdown](decks/yale-portuguese-2026.md) | 18 core + 2 optional + references; 25 min presentation, 14 min interaction, questions and margin |
+| Portuguese classes, 7 December | [Teaching deck](deliverables/december-2026/yale-portuguese-2026.pdf) | [Markdown](decks/yale-portuguese-2026.md) | 31 quick narrative/source slides; 34:30 modeled speech and reading, 2:30 transitions, 13 min free within 50 min |
 | Historical linguistics, 8 December | [Research deck](deliverables/december-2026/yale-historical-linguistics-2026.pdf) | [Markdown](decks/yale-historical-linguistics-2026.md) | 21 timed + references + 10 discussion backups; 42 min modeled delivery + 3 min reserve |
 | Multilingual Encounters, 8 December | [Chorus discussion](deliverables/december-2026/yale-chorus-2026.pdf) | [Markdown](decks/yale-chorus-2026.md) | 17 selectable source slides; prepare 12 min, with 10/15/25-min alternatives only if useful or invited |
 | USP qualification, 16 December | [Qualification deck](deliverables/december-2026/usp-qualification-2026.pdf) | [Markdown](decks/usp-qualification-2026.md) | 23 core + 6 supplements; 28:15 modeled including transitions; 20-min cut |
@@ -26,7 +28,7 @@ Use `/presenter/` on the same port for notes. To restart the four previews, run 
 
 ## Notes and preparation
 
-- [Portuguese presenter guide](notes/december-2026/portuguese-presenter.md) and [activity handout](notes/december-2026/portuguese-activity-handout.md).
+- [Portuguese presenter guide](notes/december-2026/portuguese-presenter.md) and [word and source sheet](notes/december-2026/portuguese-activity-handout.md).
 - [Historical linguistics guide, full references, and demo instructions](notes/december-2026/historical-linguistics-notes.md).
 - [Chorus presenter guide and full media credits](notes/december-2026/chorus-presenter.md) and [ten-minute preparatory reading](notes/december-2026/chorus-handout.md).
 - [Beinecke speaking notes](notes/december-2026/beinecke.md), reusing selected Chorus slides.
@@ -68,6 +70,8 @@ python3 scripts/december-demo.py
 
 # Geometry, image loading, and rendered-markup checks
 node scripts/check-december-layout.mjs /tmp/december-layout.json
+# Portuguese only
+node scripts/check-december-layout.mjs /tmp/portuguese-layout.json yale-portuguese-2026
 
 # Route arithmetic, slide order, required evidence, assets, and notes
 node scripts/check-december-rehearsal.mjs
@@ -89,6 +93,6 @@ The web build goes to ignored `dist/`. Final PDFs and extracted notes are tracke
 
 To correct a common example, edit the JSON, inspect all affected slides, and rerun PDF and notes exports. To change only one audience's explanation, edit its deck. Add or move slides with ordinary Slidev `---` separators, then update the route and timing notes. Do not convert a source spelling into a normalization without changing its label.
 
-The decks use linked public video players; video is not bundled. All essential material works in the PDFs. The Portuguese food activity works with a closed package or the word alone until classroom policy and peanut-allergy precautions are confirmed.
+Some decks use linked public video players; video is not bundled. The revised Portuguese talk has no scheduled video. All essential material works in the PDFs. The Portuguese food activity works with a closed package or the word alone until classroom policy and peanut-allergy precautions are confirmed.
 
 This revision targets the existing GitHub branch. It does not deploy the site, contact organizers, or rewrite the dissertation.

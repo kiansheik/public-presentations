@@ -1,11 +1,11 @@
 ---
 theme: default
 title: Tupi e português no meu caminho
-info: Aula participativa de português, Yale, 7 de dezembro de 2026.
+info: Português, Yale, 7 de dezembro de 2026. Trajetória pessoal, fontes históricas e palavras do tupi.
 layout: default
 defaults:
-  class: dec26
-class: dec26
+  class: dec26 pt26
+class: dec26 pt26
 aspectRatio: 16/9
 canvasWidth: 1200
 colorSchema: light
@@ -24,519 +24,567 @@ transition: none
 
 # Tupi e português<br>no meu caminho
 
-<p class="lead">As palavras que eu ouvia no Brasil me levaram a ler páginas como esta.</p>
-
+<p class="lead">Palavras, encontros<br>e uma mudança de planos.</p>
 <p class="byline">Kian Arad Sheik<br>Doutorando em Linguística · USP</p>
 </div>
 <figure class="cover-art">
-<DeckImage image="anchieta-arte-grammatica.png" alt="Abertura da gramática de Anchieta, com o título em português histórico" />
-<figcaption>José de Anchieta · <em>Arte de grammatica</em> · 1595</figcaption>
+<DeckImage image="anchieta-arte-grammatica.png" alt="Abertura da Arte de grammatica de José de Anchieta" />
+<figcaption>José de Anchieta · 1595</figcaption>
 </figure>
 </div>
 
 <!--
-01 · 1 minuto de apresentação.
-Bom dia / Boa tarde! Eu sou o Kian. Também aprendi português. Hoje vou contar um pouco da minha história e mostrar algumas palavras que talvez vocês já conheçam.
-Versão simples: “Eu estudo línguas. Hoje vamos conversar e fazer duas atividades.”
-Apontar para a página: “Daqui a pouco vamos ler três palavras deste título juntos.” A imagem volta ampliada no slide 7; esta antecipação dá um objeto concreto à história pessoal. Reutilização do recorte da Oficina UnB, preservado inteiro, sem tratar a abertura como capa.
-Vocabulário: doutorando = pessoa que faz um doutorado; USP = universidade em São Paulo.
-Notas completas, horários e adaptações em notes/december-2026/portuguese-presenter.md.
+0:45. Bom dia / Boa tarde! Eu sou o Kian. Sempre gostei de línguas, mas não imaginava que aprender português fosse me levar à pós-graduação em Linguística no Brasil.
+Antes de contar essa história, começar com algumas palavras do inglês. A abertura de Anchieta volta depois como objeto de leitura, em fac-símile identificado.
+Fonte visual: ativo da Oficina UnB, anchieta-arte-grammatica.png. Relato pessoal atualizado pelo autor em 6 de dezembro de 2026.
 -->
 
 ---
 
-<p class="kicker">1 · Aprender português</p>
+# O tupi também chegou ao inglês
 
-# Eu comecei com perguntas
-
-<p class="large">pipoca · jacaré · caju</p>
-
-Eu ouvia essas palavras no Brasil.
-
-De onde elas vieram?
-
-<p class="reading-prompt">E vocês? “Uma palavra que eu lembro é…”</p>
-
-<p class="source">História pessoal de Kian; relato de qualificação anterior, seção “História pessoal”.</p>
+<div class="pt-loans">
+<div><strong>cashew</strong><span>castanha de caju</span></div>
+<div><strong>maraca</strong><span>maracá</span></div>
+<div><strong>tapir</strong><span>anta</span></div>
+<div><strong>jaguar</strong><span>onça-pintada</span></div>
+<div><strong>piranha</strong><span>piranha</span></div>
+<div><strong>toucan</strong><span>tucano</span></div>
+</div>
+<p class="takeaway">Palavras com raízes no tupi, que viajaram por outras línguas.</p>
 
 <!--
-02 · 2 minutos de apresentação, com duas respostas rápidas.
-Em 2022, quando me mudei para o Brasil, comecei a prestar mais atenção ao português brasileiro. Algumas palavras despertaram minha curiosidade. Depois encontrei materiais para estudar tupi antigo.
-Versão simples: “Eu queria saber a história das palavras.”
-Dar um exemplo real da própria experiência, sem acrescentar uma história fabricada de erro ou mal-entendido. Perguntar: “Você lembra de uma palavra interessante?” Aceitar uma palavra isolada; não corrigir a pessoa durante a resposta.
-O resumo fornecido pelo autor em 3 de dezembro destaca o pedido de Kevin para ouvir a experiência de aprender português. Escolher uma lembrança real sobre uma prática, uma dificuldade ou uma conversa; contar em até um minuto dentro deste bloco, sem acrescentar tempo ao roteiro.
-Não afirmar que todas as palavras desconhecidas têm origem indígena.
+2:00. Estas palavras já fazem parte do inglês. Cashew costuma nomear a castanha; o caju é o fruto com o qual ela está associada. Anta, onça-pintada e tucano ajudam a reconhecer os animais.
+Não são todos empréstimos diretos do tupi ao inglês. Merriam-Webster registra intermediação do português para os cinco exemplos pedidos; para toucan inclui português e francês. Oxford também menciona espanhol para tapir; há uma descrição com francês para cashew em Collins. Não transformar essas rotas em uma cadeia única para todas as palavras.
+Fontes: https://www.merriam-webster.com/dictionary/cashew ; https://www.merriam-webster.com/dictionary/maraca ; https://www.merriam-webster.com/dictionary/tapir ; https://www.merriam-webster.com/dictionary/jaguar ; https://www.merriam-webster.com/dictionary/piranha ; https://www.merriam-webster.com/dictionary/toucan . Links completos, variantes e correspondências no dicionário Navarro em notes/december-2026/portuguese-english-loans-20261206.md.
+Ponte: eu também encontrava palavras conhecidas cujo passado não conseguia explicar.
 -->
 
 ---
 
-# Meu caminho até a USP
+<p class="kicker">Brasil · 2022</p>
 
-| Quando | O que mudou |
-|---|---|
-| 2022 | Fui morar no Brasil e estudar mais português |
-| Depois | Fiz um conjugador para me ajudar a aprender tupi |
-| Agosto de 2024 | Entrei na pós-graduação da USP |
-| Hoje | Faço doutorado sobre tupi antigo e computação |
+# Eu sempre gostei de línguas
 
-<p class="source">Kian, relato pessoal; relatório de doutorado, 14 nov. 2026, caps. 6 e 11.</p>
+<div class="pt-story">
+<p class="pt-hero">Morar no Brasil.<br>Aprender todos os dias.</p>
+<p>Conversas, palavras novas<br>e vídeos sobre português.</p>
+</div>
 
 <!--
-03 · 2 minutos de apresentação.
-Minha formação é em Ciência de Dados. Eu já trabalhava com programação. Primeiro fiz um conjugador para ajudar no meu próprio aprendizado. O professor Thomas Finbow me incentivou a procurar a pós-graduação. Na USP comecei a estudar linguística de forma mais sistemática.
-Versão simples: “Eu trabalhava com computadores. Queria aprender uma língua. As duas coisas se encontraram.”
-“Pós-graduação” inclui mestrado e doutorado. Não dizer que entrei no doutorado direto em agosto de 2024; a fonte registra ingresso na pós-graduação nessa data.
-O resumo de preparação sugere uma breve menção ao CELPE-Bras, mas não informa experiência, resultado ou data. Kian pode acrescentar uma lembrança factual em 20–30 segundos dentro destes dois minutos. Até essa contribuição pessoal, não projetar nem narrar um resultado ou uma história de prova presumidos.
+0:45. Eu sempre gostei de línguas. Tinha me mudado recentemente para o Brasil, estava aprendendo muita coisa e fazia vídeos sobre português. A língua estava presente no meu dia inteiro, não só em um curso.
+Cronologia: mudança em 2022 já documentada no relato anterior; detalhes fornecidos pelo autor em 6 de dezembro. Não acrescentar episódios, vídeos específicos ou resultados de exame que ele não relatou.
 -->
 
 ---
 
-# E o seu português?
+# Algumas palavras não se explicavam
 
-<p class="kicker">Em duplas · 2 minutos</p>
-
-Complete uma frase e converse com a outra pessoa.
-
-<p class="large">Eu comecei a estudar português porque…</p>
-
-<p class="large">Eu quero usar português para…</p>
-
-Você pode usar uma palavra, uma frase ou um exemplo.
+<div class="pt-story">
+<p class="pt-hero">Eu conhecia a palavra.<br>Mas não entendia<br>de onde ela vinha.</p>
+<p>Nem as pessoas a quem eu perguntava.</p>
+</div>
 
 <!--
-04 · 2 minutos de interação.
-Dar 20 segundos para pensar; 40 segundos por pessoa; ouvir uma resposta no final.
-Versão simples: “Por que português? Música? Família? Viagem? Trabalho?”
-Para o grupo mais fluente: “O que é mais fácil? O que é mais difícil?”
-Não pedir apresentações pessoais de toda a turma. Esta atividade cria uma relação entre a experiência do convidado e a dos estudantes sem consumir o período.
-Ponte: “Aprender português também me fez perguntar de onde vinham algumas palavras. Para investigar, precisei conhecer outra história.” Até o minuto 8, passar ao próximo slide.
+0:45. Eu conseguia reconhecer muita coisa no português, mas de repente encontrava palavras que não conseguia desmontar nem entender historicamente. As pessoas que eu conhecia também não sabiam explicar. Isso me levou a procurar outras fontes.
+Relato pessoal do autor; não atribuir a esse primeiro episódio uma lista exata de palavras que ele não identificou. As palavras da abertura são exemplos etimológicos, não uma lista comprovada de suas primeiras dúvidas.
 -->
 
 ---
 
-<p class="kicker">2 · Palavras e histórias</p>
+<p class="kicker">Tupinizando</p>
 
-# O que é tupi antigo?
+# Uma mensagem mudou o caminho
+
+<blockquote class="pt-quote">Como você está<br>aprendendo essa língua?</blockquote>
+
+<p class="lead">Vi o canal do meu amigo<br>e fui perguntar.</p>
+
+<!--
+0:45. Foi quando encontrei o Tupinizando, o canal do meu amigo. Na época ele ainda não era tão conhecido. Mandei uma mensagem perguntando como ele estava aprendendo aquela língua.
+A pergunta projetada é a versão em português da pergunta que Kian forneceu em inglês nesta revisão, não uma captura de uma conversa privada. Não inventar data, plataforma ou resposta literal.
+-->
+
+---
+
+<p class="kicker">CPB Tupi</p>
+
+# Uma língua para conversar
+
+<div class="pt-story">
+<p class="pt-hero">Um grupo de estudos.<br>Conversas todos os dias.</p>
+<p>Novas palavras.<br>Novas maneiras de dizer as coisas.</p>
+</div>
+
+<!--
+0:50. Com o tempo entrei no grupo CPB Tupi. Ali havia pessoas que estudavam tupi antigo e conseguiam usá-lo. Eu conversava diariamente com meus amigos para aprender palavras e construções novas.
+Isso foi muito importante: o estudo não ficava só na leitura. Eu tentava dizer coisas e percebia o que ainda não sabia.
+Relato pessoal de 6 de dezembro. Não exibir participantes, mensagens privadas ou convite de acesso ao grupo.
+-->
+
+---
+
+# Comecei a fazer vídeos sobre tupi
+
+<div class="pt-three-steps">
+<div><span>01</span><p>Comprei o dicionário<br>que recomendaram.</p></div>
+<div><span>02</span><p>Continuei estudando<br>e conversando.</p></div>
+<div><span>03</span><p>Levei essa curiosidade<br>para o Instagram.</p></div>
+</div>
+
+<!--
+0:40. Comprei o dicionário que o pessoal recomendou. Continuei aprendendo com o grupo e comecei a fazer vídeos sobre tupi no meu Instagram. Um desses encontros pela internet acabaria me levando à USP.
+A sequência reproduz o relato pessoal; não há números de seguidores, datas ou exemplos de vídeos inventados.
+-->
+
+---
+
+# Um convite para ir ao Jaraguá
+
+<div class="pt-story">
+<p class="pt-hero">Uma seguidora estudava tupi<br>na FFLCH.</p>
+<p>O professor era o autor dos livros que eu usava.</p>
+<p>Naquele fim de semana, a turma visitaria<br>uma aldeia <strong>Mbya Guarani</strong>, no Jaraguá.</p>
+</div>
+
+<!--
+1:00. Uma seguidora, aluna da graduação na USP, me mandou uma mensagem. Ela estava fazendo a disciplina de tupi na FFLCH, e o professor era justamente o autor do dicionário e do método que eu usava. Naquele fim de semana haveria uma visita a uma aldeia Mbya no Jaraguá, acessível a partir do metrô. Ela perguntou ao professor se eu poderia ir, e ele deixou.
+Não inventar o nome da estudante, o nome específico da aldeia ou a data. Mbya Guarani não é tupi antigo: a visita faz parte da minha trajetória, não demonstra que a comunidade falava a língua que eu estudava.
+-->
+
+---
+
+# Um autógrafo no meu livro
+
+<div class="pt-book-layout">
+<div>
+<p class="pt-hero">Eduardo de<br>Almeida Navarro</p>
+<p>Eu levei meu <em>Método moderno de tupi antigo</em> para ele assinar.</p>
+<p class="takeaway">Eu ainda não imaginava quantas vezes voltaria a vê-lo.</p>
+</div>
+<figure>
+<SharedImage image="portuguese/metodo-navarro-cover.jpg" alt="Capa de Método moderno de tupi antigo, de Eduardo de Almeida Navarro" />
+</figure>
+</div>
+
+<!--
+0:50. Quando cheguei, pedi um autógrafo no Método moderno de tupi antigo. Não imaginava que aquele professor apareceria tanto no meu futuro! Conversamos bastante. Quando ele percebeu meu interesse, me convidou a acompanhar suas aulas como ouvinte.
+A imagem mostra a capa editorial, não o exemplar pessoal nem um autógrafo fotografado. Fonte da capa: Global, https://grupoeditorialglobal.com.br/catalogos/livro/?id=2605 ; arquivo https://grupoeditorialglobal.com.br/capas/400/2605.jpg . História fornecida pelo autor em 6 de dezembro.
+-->
+
+---
+
+# Ouvinte na USP
+
+<div class="pt-story">
+<p class="pt-hero">Vinte minutos de ônibus.</p>
+<p>Por coincidência, eu morava perto da universidade.</p>
+<p>Comecei a frequentar as aulas.<br>E a estudar tupi o tempo todo.</p>
+</div>
+
+<!--
+0:55. Por coincidência, eu já morava ao lado da USP: eram cerca de vinte minutos de ônibus. Passei a ir às aulas como ouvinte, sem estar matriculado. Eu tinha tanto tempo e entusiasmo para estudar tupi que comecei a me sentir o aluno favorito, mesmo sem ser aluno oficial.
+Os outros estudantes tinham várias disciplinas e compromissos. Eu podia concentrar minha energia ali. Contar com humor sobre minha própria dedicação, sem julgar o interesse dos colegas.
+Ouvinte = pessoa que acompanha uma disciplina sem matrícula regular nela. Tempo de deslocamento conforme relato pessoal, não uma instrução de transporte atual.
+-->
+
+---
+
+# O dicionário que eu queria consultar
 
 <div class="archive-layout">
 <div>
-
-### Onde e quando?
-
-Variedades próximas entre si, faladas em grande parte do **litoral do Brasil**.
-
-Os textos estudados aqui são sobretudo dos **séculos XVI e XVII**.
-
+<p class="lead">Eu queria poder pesquisar no dicionário.</p>
+<p>Navarro me cedeu o arquivo do dicionário.</p>
+<p>Transformei esse material em uma interface no meu site.</p>
+<p><a href="https://kiansheik.io/nhe-enga/">Dicionário de tupi antigo</a></p>
 </div>
-<div>
-
-### O que podemos ler?
-
-Gramáticas, dicionários, cartas e textos religiosos.
-
-Quem registrou a língua escolheu o que escrever e como explicar.
-
+<figure class="archive-figure pt-interface">
+<DeckImage image="qualification-dic.png" alt="Interface do dicionário de tupi antigo desenvolvido por Kian, com o verbete nhe'eng" />
+</figure>
 </div>
-</div>
-
-<p class="takeaway">Um documento conta uma parte da história.</p>
-
-<p class="source">Finbow (2025), pp. 7–9, 12–16; relatório de doutorado, cap. 2.</p>
 
 <!--
-05 · 2 minutos de apresentação.
-“Antigo” aqui fala do nosso conjunto de fontes. Há gramáticas, dicionários, textos religiosos, cartas e outros textos. Muitos foram registrados em contextos coloniais, e precisam ser lidos com cuidado.
-Versão simples: “São textos de cerca de quatrocentos anos atrás.” Apontar para litoral = perto do mar. Século XVI = anos 1500; século XVII = anos 1600.
-Não dizer que havia uma única língua em todo o Brasil, nem que toda população do litoral se identificava pelo mesmo nome. Não transformar uma classificação histórica em autodenominação de todos os povos.
+1:00. No nosso estudo cotidiano faltava um dicionário online que atendesse ao que queríamos fazer. Convenci o professor Navarro a me ceder o arquivo do dicionário, e construí uma interface pesquisável no meu site.
+O conteúdo lexicográfico é de Eduardo de Almeida Navarro; a interface e as ferramentas são meu trabalho. O exemplo de interface reutiliza a captura da UnB, uma versão anterior. Não pedir leitura do texto miúdo: a imagem apresenta a ferramenta; as definições usadas adiante estarão em tamanho de leitura.
+Opcionalmente abrir a busca se a conversa pedir, sem uma tarefa programada para a turma. A apresentação funciona sem internet.
 -->
 
 ---
 
-# Línguas e comunidades hoje
+# Um conjugador para aprender
 
-**Tupi antigo** é o nome histórico que uso nesta pesquisa.
-
-**Nheengatu** é uma língua viva da Amazônia, com sua própria história.
-
-**Potĩguara, Tupinambá e Tupinakyîa** têm projetos diferentes de ensino e retomada.
-
-<p class="takeaway">Uma história relacionada não torna as línguas e os projetos iguais.</p>
-
-<p class="source">Finbow (2025), pp. 7–8, 14–17; Cabral (2024); Santos e Porto (2020); Secult-ES (6 maio 2026).</p>
+<div class="pt-conjugation">
+<div><p class="pt-form">ixé <strong>anhe'eng</strong></p><p>eu falo</p></div>
+<div><p class="pt-form">endé <strong>erenhe'eng</strong></p><p>tu falas / você fala</p></div>
+</div>
+<p class="takeaway">Criei a ferramenta. Usei as formas para estudar.<br>Os problemas relatados ajudaram a melhorá-la.</p>
 
 <!--
-06 · 2 minutos de apresentação.
-“Retomada” pode ser explicada como voltar a aprender, ensinar e usar uma língua em um projeto comunitário. São projetos com objetivos e histórias próprios. Não chamar o nheengatu simplesmente de “tupi antigo falado hoje”. Não sugerir que todos os povos indígenas falam tupi, nem atribuir aos projetos uma avaliação positiva das minhas ferramentas.
-Versão simples: “Os povos são diferentes. As línguas e os projetos também.”
-Nome usado no relato de Finbow: Potĩguara; Tupinakyîa é a forma solicitada para o projeto do povo também referido em português como Tupiniquim. Preservar as autodenominações da fonte ou pessoa citada.
+1:00. Depois quis aprender a conjugar. As regularidades do tupi me pareceram mais manejáveis do que as do português e do inglês. Criei um conjugador e usei as formas que ele gerava para me ensinar. Os relatos de problemas me ajudaram a corrigir a ferramenta. Hoje tenho confiança nela e conjugar ficou muito mais natural para mim.
+A confiança é meu relato de experiência, não um índice de acerto medido nesta revisão. Não prometer cobertura perfeita. As duas formas projetadas estão na captura qualification-dic.png da própria interface: ixé anhe'eng, endé erenhe'eng. nhe'eng = falar, conforme Navarro (2013). Os pronomes explicitam o contraste de pessoa; não são uma tabela completa de paradigmas.
 -->
 
 ---
 
-# Uma página de 1595
+<div class="pt-statement">
+
+# Se não encontro o que preciso,<br>eu faço
+
+<p>Aprender uma língua também me levou<br>a construir ferramentas.</p>
+</div>
+
+<!--
+0:30. Não sou muito de esperar que entreguem uma solução pronta. Quando não encontro o que preciso, tento fazer. Foi assim com a busca do dicionário e com o conjugador.
+Esta frase condensa a autodescrição fornecida por Kian; não é um slogan atribuído a outra pessoa. Transição para o convite de Finbow.
+-->
+
+---
+
+# O convite de Thomas Finbow
+
+<div class="pt-story">
+<p class="pt-hero">Continuar aquele trabalho<br>na USP.</p>
+<p>Thomas Daniel Finbow já participava<br>do nosso grupo de estudos.</p>
+<p>A proposta inicial: ajudar a desenvolver<br>um tradutor português–tupi.</p>
+</div>
+
+<!--
+0:55. O professor Thomas Daniel Finbow era uma das pessoas mais experientes do grupo, com muito conhecimento de línguas indígenas e de linguística. Ele me propôs continuar aquele trabalho de interesse pessoal na USP, ajudando a desenvolver um tradutor português-tupi.
+Foi o convite para buscar a pós-graduação, não uma dispensa do processo seletivo. A tradução é a motivação inicial relatada; não anunciar que já existe um tradutor automático completo e validado. O projeto mudou conforme eu estudava linguística.
+-->
+
+---
+
+# Antes, o processo seletivo
+
+<div class="pt-admission">
+<div><p class="kicker">Minha formação</p><p class="lead">Ciência de Dados<br>USF · 2019</p></div>
+<div><p class="kicker">O próximo passo</p><p class="lead">Mestrado em Linguística<br>USP</p></div>
+</div>
+<p class="large">Semanas de estudo.<br>Uma redação para entrar na Linguística.</p>
+
+<!--
+1:15. Eu tinha me formado em Ciência de Dados na USF em 2019. Não tinha graduação em Letras ou Linguística, mas podia concorrer à seleção. Precisei estudar muito nas semanas antes das provas. A parte da redação e a preparação me deixaram bastante estressado. Para mim, passar foi a etapa mais difícil.
+Explicar processo seletivo pela própria experiência: um exame de ingresso, com critérios que precisávamos atingir; vaga disponível não era aprovação automática. Não generalizar regras para toda universidade ou todo serviço público. Não dizer que mestrado dispensava graduação: o ponto é não exigir formação anterior em Linguística.
+Kian lembrou aproximadamente 35 candidatos, cerca de 12 aprovados e 15 vagas, mas apresentou os números como incertos; não projetá-los nem convertê-los em estatística. Línguas possíveis da redação e detalhes do edital podem ficar na conversa se ele desejar, sem anunciar regras atuais. Ingresso na pós-graduação em agosto de 2024 conforme fonte anterior; hoje é doutorando.
+-->
+
+---
+
+# Por que Linguística?
+
+<div class="pt-story">
+<p class="pt-hero">Eu já programava<br>desde os doze anos.</p>
+<p>Queria aprender outra maneira<br>de entender a linguagem.</p>
+<p>A primeira “gramática” que li:<br>a especificação da linguagem Go.</p>
+</div>
+
+<!--
+1:00. Por que não fazer Computação e trabalhar no mesmo projeto? Eu já programava desde os doze anos. Brinco que a primeira gramática que li foi a especificação da linguagem Go: regras de uma linguagem de programação. Mas eu precisava aprender a pensar sobre línguas humanas.
+A referência a Go é autobiográfica; explicar em uma frase o que é uma especificação, sem ensinar programação. Documento mencionado: https://go.dev/ref/spec . Não supor que a turma conheça Go nem equiparar línguas naturais a linguagens de programação.
+-->
+
+---
+
+# As disciplinas mudaram o projeto
+
+<div class="pt-three-steps">
+<div><span>Sintaxe</span><p>Como as partes<br>se relacionam.</p></div>
+<div><span>Morfologia</span><p>Como as palavras<br>se formam.</p></div>
+<div><span>Linguística histórica</span><p>Como as línguas<br>mudam.</p></div>
+</div>
+<p class="takeaway">Não aprendi só mais fatos.<br>Mudou a maneira de entender o que eu estava fazendo.</p>
+
+<!--
+0:55. Olhando para esses dois anos, as disciplinas foram fundamentais. Sintaxe, morfologia e linguística histórica mudaram minha compreensão da linguagem e a maneira de desenvolver a pesquisa. A ferramenta deixou de ser só uma maneira de obter uma resposta: passei a me perguntar que análise sustentava aquela resposta.
+Relato do autor, sem atribuir a cada disciplina resultados empíricos que ele não declarou. Transição: para explicar por que isso importa, mostrar de que língua e de que documentos estamos falando.
+-->
+
+---
+
+# Tupi antigo na costa do Brasil
 
 <div class="archive-layout">
 <div>
+<p class="lead">Muitos povos e línguas.<br>Variedades de tupi na costa.<br>Uma longa história de contato.</p>
+<p>As fontes dos séculos XVI e XVII registram parte dessa história.</p>
+</div>
+<figure class="archive-figure pt-map">
+<DeckImage image="tupi-dist-mapa.jpg" alt="Mapa esquemático moderno da distribuição estimada de povos na costa brasileira no século XVI" />
+<figcaption>Distribuições estimadas no século XVI<br>Epalitot / Walrasiad · CC BY-SA 3.0</figcaption>
+</figure>
+</div>
 
-### Primeiro, observem
+<!--
+1:30. Apontar a costa do Brasil e os diferentes povos. Tupi antigo é a designação que uso para estudar esse conjunto de variedades e documentos históricos. Não havia uma única língua em todo o país. O contato entre povos, colonização e missões faz parte da história registrada por essas fontes.
+O mapa é moderno e esquemático, não uma fonte cartográfica colonial nem um desenho de fronteiras fixas. Sua legenda Tupi/Tapuia simplifica diferenças; Tapuia é uma categoria colonial, não uma família linguística atual. Não identificar automaticamente a comunidade Mbya visitada no Jaraguá com essas variedades históricas.
+Reuso: UnB, tupi-dist-mapa.jpg. Crédito: Epalitot; adaptação inglesa de Walrasiad (2011), CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ . Fonte https://commons.wikimedia.org/wiki/File:Map_of_indigenous_peoples_of_Brazil_(16th_C.).jpg . História: Finbow (2025), pp. 7–9, 12–17 e capítulo histórico do relatório.
+-->
 
-Encontrem três palavras conhecidas.
+---
 
-**língua · costa · Brasil**
+# Muitas línguas, uma língua de contato
 
-### Depois, perguntem
-
-Quem escreveu este livro?<br>
-Para quem ele era útil?
-
+<div class="archive-layout">
+<div>
+<blockquote>Em toda esta provincia ha muitas e varias nações de differentes linguas, porém uma é a principal […]</blockquote>
+<p>Fernão Cardim descreve a costa brasileira no século XVI.</p>
 </div>
 <figure class="archive-figure">
-<DeckImage image="anchieta-arte-grammatica.png" alt="Cabeçalho da Arte de Anchieta com a expressão lingva mais vsada na costa do Brasil" style="height:350px" />
-<figcaption>O título está em português. A língua descrita no livro é outra.</figcaption>
+<DeckImage image="cardimtratados.png" alt="Página de Cardim, Da diversidade de nações e línguas, em edição de 1925" />
+<figcaption>Cardim · <em>Tratados</em> · 1925 [1584], p. 194</figcaption>
 </figure>
 </div>
 
-<p class="source">José de Anchieta, Arte de grammatica da lingva mais vsada na costa do Brasil (1595), abertura.</p>
-
 <!--
-07 · 2 minutos e meio de apresentação + 1 minuto de interação.
-Dar vinte segundos para observar antes de explicar. Mostrar V em LINGVA/VSADA como parte da escrita e tipografia históricas; não usar isso como regra geral de pronúncia do tupi.
-Versão simples: “Este livro é antigo. A escrita é diferente. Mas vocês reconhecem algumas palavras.”
-Anchieta era jesuíta. O livro descreve a língua em um contexto de missão e colonização. A página oferece informações, mas não representa todas as vozes indígenas. “Para quem?” é uma pergunta sobre a situação de produção, não um teste com uma única resposta completa.
-Esta imagem é um recorte da abertura da obra, não uma reprodução da capa moderna. A atividade trata do português do título, não de uma frase em tupi.
+1:15. O texto reconhece muitas nações e línguas e ao mesmo tempo descreve uma língua de ampla comunicação. É o testemunho de Cardim, um autor jesuíta: precisamos ler o que ele observa e também o ponto de vista pelo qual descreve.
+A ideia é semelhante à sequência de testemunhos da UnB, condensada em um único exemplo. Não tratar o trecho como censo neutro nem apagar as diferenças entre povos. Há gramáticas, vocabulários, catecismos, cartas e relatos; cada gênero preserva coisas diferentes.
+Fonte: Fernão Cardim, Tratados da terra e gente do Brasil, Rio de Janeiro: J. Leite & Cia, 1925 [1584], p. 194. Imagem original da UnB, com destaque preexistente; não é manuscrito do século XVI. Citação original, sem modernizar silenciosamente.
 -->
 
 ---
 
-# Que palavras vieram de línguas indígenas?
+# Uma gramática escrita em português
 
-<p class="kicker">Em duplas · 3 minutos</p>
-
-1. Eu como pipoca no cinema.
-2. Eu vi um jacaré no rio.
-3. Eu gosto de suco de caju.
-
-Escolha uma palavra de cada frase. Depois vamos conferir.
-
-<p class="reading-prompt">“Eu acho que a palavra … tem origem indígena.”</p>
+<div class="pt-page-layout">
+<figure>
+<SharedImage image="portuguese/anchieta-1876-opening-page.png" alt="Primeira página da gramática de Anchieta, com título e capítulo Das letras" />
+<figcaption>Anchieta (1595) · fac-símile de 1876</figcaption>
+</figure>
+<div>
+<blockquote>ARTE DE GRAMMATICA DA LINGVA MAIS VSADA NA COSTA DO BRASIL</blockquote>
+<p class="lead">O português explica outra língua.</p>
+<p>Mesmo falando português,<br>eu precisei aprender a ler essa escrita.</p>
+</div>
+</div>
 
 <!--
-08 · 3 minutos de interação.
-Dar 30 segundos para ler e circular uma hipótese por frase, 90 segundos em duplas e um minuto para ouvir escolhas. Respostas previstas: pipoca, jacaré e caju. Elas ainda não estão destacadas; revelar e conferir no slide 9.
-Versão simples: ler uma frase por vez. Se necessário, explicar “pipoca” como alimento de milho, “jacaré” como animal e “caju” como fruta usada em sucos. Essas pistas explicam sentidos atuais, não comprovam uma origem histórica.
-Se ninguém souber, aceitar uma hipótese ou “não sei”. Perguntar “Como podemos conferir?” antes da revelação. Não corrigir pelo som da palavra nem ensinar que uma palavra desconhecida necessariamente tem origem indígena. O ponto é formular uma pergunta e usar uma fonte para respondê-la.
-Para o grupo mais fluente, pedir onde a pessoa já ouviu uma das palavras. Não é preciso conhecer tupi para participar. As três origens são apresentadas no próximo slide com referência lexicográfica.
+1:30, podendo alongar a leitura conforme a turma. Esta é a abertura textual, página impressa1, reproduzida em fac-símile de 1876. Ler o título com a turma, sem transformar o momento em exercício com instruções e cronômetro. Começar pelo que eles reconhecem.
+Eu já falava português, mas no início achava difícil ler a ortografia e a linguagem de Anchieta. Com a prática fui me acostumando. O título está em português; a língua descrita é outra.
+Fonte: Anchieta1595, fac-símile de Julius Platzmann, Leipzig1876, páginaPDF 13; fonte/recorte documentados em portuguese-history-reading-20261206.md. O título expande continuamente a separação tipográfica GRAMMA-TICA da página, sem alterar o conteúdo. Não depender do link page_number=1 do leitor: há um problema de normalização no site. A imagem local está disponível offline.
 -->
 
 ---
 
-# Palavras que o português recebeu
+# “Das letras”
 
-| Frase | Palavra com origem tupi |
-|---|---|
-| Eu como **pipoca** no cinema. | pipoca |
-| Eu vi um **jacaré** no rio. | jacaré |
-| Eu gosto de suco de **caju**. | caju |
-
-As três palavras têm origem tupi registrada em dicionário.
-
-<p class="takeaway">A história da palavra vai além do uso que fazemos dela hoje.</p>
-
-<p class="source">Dicionário Caldas Aulete, verbetes <a href="https://www.aulete.com.br/pipoca">pipoca</a>, <a href="https://www.aulete.com.br/jacar%C3%A9">jacaré</a> e <a href="https://www.aulete.com.br/caju">caju</a>.</p>
+<figure class="pt-wide-source">
+<SharedImage image="portuguese/anchieta-1876-letters-detail.png" alt="Detalhe do capítulo Das letras, mantendo a descrição de s e ç em contexto" />
+<figcaption>Anchieta (1595) · fac-símile de 1876 · abertura</figcaption>
+</figure>
+<div class="pt-spelling">
+<span><b>lingoa</b> → língua</span><span><b>ha</b> → há</span><span><b>ſ</b> → s</span><span><b>zeura</b> → cedilha</span>
+</div>
 
 <!--
-09 · 2 minutos de apresentação.
-Conferir as hipóteses com os verbetes citados. Não apresentar uma escolha correta como prova de que o som permite adivinhar etimologias. Explicar “origem” como história da palavra. Essas palavras fazem parte do português. A origem tupi não as torna menos portuguesas no uso atual.
-Versão simples: “As pessoas entram em contato. As palavras também viajam.” Explicar que esse contato ocorreu dentro de relações coloniais desiguais, sem alongar a discussão neste ponto.
-Não decompor pipoca em “pele + estourar” nem oferecer decomposição de jacaré/caju sem trabalhar a análise e sua fonte. O objetivo é reconhecer empréstimos documentados, não inventar uma regra para adivinhar a história de qualquer palavra.
-Pergunta opcional de dez segundos: “Você conhece uma palavra que sua língua recebeu de outra língua?”
+2:00, com leitura compartilhada a critério de Kian. Apontar Nesta lingoa do Brasil..., reconhecer palavras antes de explicar as grafias. A imagem mantém o parágrafo da lista e o contexto imediato. Anchieta diz que não há certas letras e logo descreve o uso de ç: não resumir como uma ausência simples do som /s/.
+O propósito é decifrar português histórico, não ensinar uma análise fonológica completa. ſ é a forma longa do s. O c com cedilha é mencionado como ç com zeura. Perguntas podem surgir espontaneamente; não há rodada obrigatória.
+Fonte: mesmo fac-símile, PDF 13, capítulo I. Recorte literal e nota de leitura em portuguese-history-reading-20261206.md. O apoio de grafia é moderno, distinto do texto fotografado.
 -->
 
 ---
 
-# Paçoca: doce ou salgada?
+# O uso era o melhor mestre
 
-| Uma paçoca doce | Uma paçoca salgada |
-|---|---|
-| Pode levar **amendoim** | Pode levar **carne e farinha** |
-
-A palavra tem origem tupi. O nome reúne preparos diferentes.
-
-<p class="reading-prompt">“Eu conheço…” · “Na minha família…”<br>Você conhece uma comida com mais de uma receita?</p>
-
-<p class="source">Dicionário Caldas Aulete, <a href="https://www.aulete.com.br/pa%C3%A7oca">paçoca</a>, acepções 1, 2 e 8.</p>
+<figure class="pt-wide-source pt-usage">
+<SharedImage image="portuguese/anchieta-1876-use-detail.png" alt="Continuação da gramática de Anchieta sobre pronunciação e o uso de diversas partes do Brasil" />
+<figcaption>Anchieta (1595) · fac-símile de 1876 · continuação</figcaption>
+</figure>
+<p class="pt-reading-label">Em português de hoje</p>
+<blockquote>Há alguma diferença na pronúncia, e o uso de diversas partes do Brasil será o melhor mestre.</blockquote>
 
 <!--
-10 · 2 minutos de apresentação.
-Se permitido, mostrar uma embalagem fechada da paçoca trazida pelo autor como objeto de observação. Perguntar “Doce ou salgada?” e “Quais ingredientes aparecem aqui?”. Não atribuir à embalagem comercial a condição de receita indígena original.
-Versão simples: “O mesmo nome pode ter receitas diferentes.” “Amendoim” = peanut; “farinha” = flour.
-ANTES de qualquer distribuição: confirmar a política de alimentos da sala com o docente e as precauções para alergia a amendoim; verificar ingredientes e avisos de contato cruzado no rótulo. Se não estiver confirmado, não distribuir nem abrir o alimento. A atividade funciona só com a palavra e a embalagem. Ninguém precisa comer, tocar ou explicar uma restrição pessoal.
-Não oferecer a decomposição “mão + socar” ou “todo + socar” como fato. Aulete registra a origem tupi; não resolve aqui toda a análise histórica.
-A pergunta final é uma escolha de resposta, não mais uma rodada obrigatória. Com a embalagem visível, priorizar “Que palavra vocês reconhecem no rótulo?”. Mostrar o nome e um ingrediente; só depois conectar o objeto à origem registrada da palavra. Sem embalagem, usar a comparação projetada. Ouvir uma resposta curta dentro dos dois minutos. Se ninguém conhecer paçoca, o quadro já permite comparar ingredientes; seguir sem esperar experiência prévia.
+1:45, leitura compartilhada. Localizar na página a passagem que começa ha algũa differença. A frase no slide é apoio de leitura modernizado, não uma transcrição diplomática. Comparar algũa/alguma, &/e, vſo/uso, diuerſas/diversas, milhor/melhor.
+Eu precisei me acostumar tanto com as grafias quanto com palavras e construções antigas. Há também uma observação sobre aprender pelo uso e sobre variação regional, não apenas uma lista de regras. Relacionar brevemente à minha aprendizagem por conversas, sem tratar o grupo atual como falantes históricos ou prova da pronúncia do século XVI.
+Original: ha algũa differença na pronunciação, & o vſo de diuerſas partes do Braſil ſera o milhor meſtre. Fonte: fac-símile de 1876, PDF 14, verso após a página impressa1; bloco 1v da transcrição de Emerson José Silveira da Costa. Detalhes no registro de fontes.
 -->
 
 ---
 
-<p class="kicker">3 · Pesquisar e aprender</p>
+# Socar
 
-# Como eu estudo esses textos?
-
-1. Leio a página antiga.
-2. Comparo palavras e explicações.
-3. Escrevo uma análise.
-4. Uso o computador para testar essa análise.
-
-<p class="takeaway">A página antiga continua sendo necessária para conferir a explicação.</p>
-
-<p class="source">Kian Sheik, relatório de doutorado (14 nov. 2026), resumo e caps. 3, 5 e 9.</p>
+<div class="pt-evidence">
+<div>
+<p class="pt-root">sok</p>
+<p class="pt-definition">socar · pilar</p>
+<p><em>abati soka</em><br>pilar milho</p>
+<p class="pt-link">sok → socar</p>
+</div>
+<figure>
+<SharedImage image="portuguese/figueira-1687-1878-p73-socar-detail.png" alt="Figueira: Aioçóc, Çóca e Abátiçóca, pilar milho, na página73" />
+<figcaption>Figueira · <em>Arte</em>, p. 73<br>1687 · fac-símile de 1878</figcaption>
+</figure>
+</div>
 
 <!--
-11 · 2 minutos de apresentação.
-“Fonte” é o documento de onde vem a informação. “Análise” é a explicação que proponho. O computador pode calcular consequências da explicação, mas a pesquisa continua dependendo de ler e interpretar os textos.
-Versão simples: “Eu leio, explico, testo e volto a ler.” Não prometer tradução automática correta nem cobertura de toda a língua.
-Ponte: “Um dicionário nos ajudou a conferir a origem de paçoca. Na pesquisa, eu preciso conferir também como as palavras se comportam.” Usar o dicionário seguinte para mostrar consulta, depois xe ruba / xe rub para observar uma diferença de forma. Não falar aqui de Python, classes, árvores ou detalhes de implementação.
+1:30. Voltar às palavras do português, começando por uma ação. O verbete sok do dicionário dá socar, pilar; o exemplo abati soka é explicado como pilar milho. Na página histórica aparece Abátiçóca. A forma normalizada no dicionário não tem exatamente a ortografia do impresso.
+Fonte lexical: Navarro (2013), sok¹; interface https://kiansheik.io/nhe-enga/?query=sok . Imagem: Figueira, Arte, edição de 1687, fac-símile de Platzmann (1878), p. 73. A nota lexical e o rastreamento estão em portuguese-lexical-audit-20261206.md. A fonte ilustra a base histórica; a seta resume a relação etimológica no dicionário, não uma regra automática de transformação de toda palavra tupi em português.
 -->
 
 ---
 
-# Um dicionário para explorar
+# Pocar
+
+<div class="pt-evidence">
+<div>
+<p class="pt-root">pok</p>
+<p class="pt-definition">estalar · arrebentar</p>
+<p class="pt-link">pok → pocar</p>
+<p>A pipoca começou a <strong>pocar</strong>.</p>
+</div>
+<figure>
+<SharedImage image="portuguese/vlb-1952-v1-p127-pok-detail.png" alt="Vocabulário na Língua Brasílica: Estalar como arrebentando, Apôc" />
+<figcaption><em>Vocabulário na Língua Brasílica</em><br>vol. I, p. 127 · edição de 1952</figcaption>
+</figure>
+</div>
+
+<!--
+1:20. Pocar é estourar, estalar. Pode ser mais familiar em algumas regiões do que em outras. A frase portuguesa é um exemplo didático atual, não uma citação histórica.
+Navarro, pok, remete a VLB, I, 127; a imagem imprime Estalar como arrebentando.—Apôc. O a- faz parte da forma verbal do exemplo; o verbete é pok. A nota seguinte no dicionário relaciona POCAR e PIPOCA.
+Fonte: https://kiansheik.io/nhe-enga/?query=pok . VLB, ediçãoDrumond (1952),vol. I, p. 127. Esta é uma edição impressa de uma fonte antiga, não uma foto do manuscrito. Sem áudio obrigatório nem tarefa de resposta.
+-->
+
+---
+
+# Pipoca
+
+<div class="pt-word-parts">
+<div><strong>pir</strong><span>pele</span></div><b>+</b>
+<div><strong>pok</strong><span>estourar</span></div><b>+</b>
+<div><strong>-a</strong><span>forma nominal</span></div>
+</div>
+<p class="pt-result">“a pele estourada (de milho)”</p>
+<figure class="pt-pira-source">
+<SharedImage image="portuguese/castilho-1937-p30-pira-detail.png" alt="Castilho, item65: Bira, pelle, na edição1937" />
+<figcaption>Castilho · <em>Nomes</em>, p. 30 · edição de 1937</figcaption>
+</figure>
+
+<!--
+1:20. Agora a palavra pipoca fica mais interessante: a nota do dicionário a analisa como pir+pok+-a, pele estourada de milho. A ideia é mostrar uma análise concreta e sua fonte, não inventar explicações a partir de semelhanças sonoras.
+Navarro (2013), nota PIPOCA após pira; pok remete a esse verbete. Texto literal curto preservado; -a é apresentado como elemento da forma nominal, sem aula sobre todas as análises morfológicas possíveis. O quadro é uma segmentação didática da análise publicada; não uma representação fonética da palavra portuguesa atual.
+O recorte de Castilho, p. 30, item 65, imprime Bira, pelle: esse registro sustenta a base nominal normalizada como pira no dicionário. A folha histórica de pok no slide anterior atesta a base verbal, não o nome moderno da comida. Fonte https://kiansheik.io/nhe-enga/?query=pira .
+-->
+
+---
+
+# Paçoca
+
+<div class="pt-pacoca-intro">
+<div>
+<p class="pt-root">apasok</p>
+<p class="pt-definition">pilar, socar,<br>compactando numa massa</p>
+</div>
+<div>
+<p class="lead">Amendoim socado<br>para fazer um doce.</p>
+<p class="pt-link">apasok → paçoca</p>
+</div>
+</div>
+<figure class="pt-pacoca-source">
+<SharedImage image="portuguese/vlb-1953-v2-p77-apasok-detail.png" alt="Vocabulário na Língua Brasílica: Pilar no pilão, Aioçoc e Aiapaçoc" />
+<figcaption><em>Vocabulário na Língua Brasílica</em> · vol. II, p. 77 · edição de 1953</figcaption>
+</figure>
+
+<!--
+1:30. A relação com socar aparece de novo. O verbete apasok descreve pilar ou socar compactando a matéria em uma massa. A nota PAÇOCA inclui tanto preparos salgados quanto o doce com amendoim socado, rapadura ou doce de leite seco. A paçoca que trouxe permite mostrar uma versão doce.
+Fonte lexical: Navarro (2013), apasok e nota PAÇOCA; https://kiansheik.io/nhe-enga/?query=apasok . A páginaVLB II, 77 imprime Aioçoc e Aiapaçoc, não a palavra portuguesa moderna paçoca. CréditoVLB, ediçãoDrumond (1953).
+Não abrir a embalagem neste slide: o aviso seguinte deve aparecer antes. Não apresentar uma marca comercial ou qualquer receita única como a receita indígena original.
+-->
+
+---
+
+<div class="pt-allergy">
+<p class="kicker">Antes de abrir a embalagem</p>
+
+# Contém amendoim
+
+<p class="pt-peanut">Peanuts</p>
+<p class="lead">Vamos verificar as alergias<br>e os ingredientes primeiro.</p>
+<p>Experimentar é opcional.</p>
+</div>
+
+<!--
+1:00 para o aviso; qualquer distribuição cabe na margem livre da aula, sem atividade cronometrada. Manter a embalagem fechada enquanto confirma com o docente se é seguro abrir e distribuir. Conferir ingredientes e advertências do rótulo, inclusive outros alérgenos ou contato cruzado; não presumir que só há amendoim. Não pedir que ninguém exponha sua condição publicamente.
+O usuário trouxe paçoca para oferecer e pediu aviso visível de alergia antes da abertura. Se houver impedimento, manter fechada e seguir com a explicação da palavra. Não afirmar segurança para alguém só porque a pessoa não pretende comer.
+-->
+
+---
+
+# Pamonha
+
+<div class="pt-evidence">
+<div>
+<p class="pt-root">(e)mimõîa</p>
+<p class="pt-definition">coisa cozida · cozido</p>
+<p>Milho verde preparado<br>e cozido na própria palha.</p>
+<p class="pt-link">apá- + mimõîa → pamonha</p>
+</div>
+<figure>
+<SharedImage image="portuguese/figueira-1687-1878-p79-mimoia-detail.png" alt="Figueira: Mimõia, cousa cosida e Xeremimõia, na página79" />
+<figcaption>Figueira · <em>Arte</em>, p. 79<br>1687 · fac-símile de 1878</figcaption>
+</figure>
+</div>
+
+<!--
+1:30. No dicionário, (e)mimõîa é coisa cozida/cozido. A nota PAMONHA apresenta apá-+mimõîa, o totalmente cozido, e descreve preparo com milho verde,leite, açúcar etc.,cozido nas folhas do milho. Há outras receitas; não fazer da definição uma receita obrigatória.
+A grafia histórica da imagem é Mimõia,cousa cosida; a coluna esquerda usa a notação normalizada do dicionário. A imagem atesta a base histórica, não o nome português pamonha.
+Navarro (2013), (e)mimõîa e nota PAMONHA; https://kiansheik.io/nhe-enga/?query=mim%C3%B5%C3%AEa . Figueira (1687), fac-símile de 1878,p. 79. Não substituir esta etimologia por outra explicação popular sem comparar as fontes.
+-->
+
+---
+
+# A língua também está nos projetos de hoje
 
 <div class="archive-layout">
 <div>
-
-Vamos procurar uma palavra.
-
-**nhe'eng** tem o sentido de **falar**.
-
-Encontrem **a palavra** e **o significado**.
-
-[Abrir o dicionário](https://kiansheik.io/nhe-enga/?query=nhe%27eng)
-
+<p class="lead">Texto, canto e ensino.</p>
+<p>Guyraakanga Potiguara reúne tupi e português neste material sobre o Toré.</p>
+<p>Aprender a língua pode ter propósitos muito diferentes do meu.</p>
 </div>
 <figure class="archive-figure">
-<DeckImage image="qualification-dic.png" alt="Registro anterior da interface do dicionário de tupi antigo com busca por nhe'eng" style="height:350px;object-fit:contain" />
-<figcaption>O verbete indica exemplos e fontes para continuar a pesquisa.</figcaption>
+<DeckImage image="tore-rorypaba.jpg" alt="Toré Rorypaba, material de José Romildo Araújo da Silva, Guyraakanga Potiguara" />
+<figcaption>Guyraakanga Potiguara · <em>Toré Rorypaba</em></figcaption>
 </figure>
 </div>
 
-<p class="source">Navarro (2013), verbete nhe'eng; interface de Kian Sheik, registro de versão anterior.</p>
-
 <!--
-12 · 3 minutos de apresentação/demonstração.
-Abrir a busca já preparada, ampliar o navegador e mostrar somente o verbete, uma definição e uma referência. Pedir “Onde está a palavra? Onde está o significado?”. Se a página ampliada estiver disponível, acrescentar “Onde está um exemplo?”. Não ler o verbete inteiro; o texto da captura serve para reconhecer a interface, não para leitura coletiva.
-Versão simples: “Aqui está a palavra. Aqui está o significado.” Na página ampliada, acrescentar “Aqui está um exemplo.”
-O verbete e o registro de interface já contêm esse sentido. A captura é antiga, reutilizada da Oficina UnB; não anunciar uma nova captura ou afirmar que a busca atual foi testada em aula. Se o site não abrir, usar a captura e a transcrição curta do slide, sem pedir que encontrem um exemplo na imagem reduzida; seguir em até vinte segundos.
-Crédito separado: o dicionário de referência é de Eduardo de Almeida Navarro; Kian desenvolve a interface e ferramentas computacionais. Não apresentar os verbetes como autoria lexical exclusiva de Kian.
+1:00. Voltar ao presente com um material concreto do Guyraakanga Potiguara. Ele apresenta letra em tupi e tradução em português. A página é de uma produção contemporânea, com autoria e finalidade próprias, não uma gravação do século XVI e não resultado do meu programa.
+Não tentar ler a página inteira no tamanho de projeção. Mostrar as duas línguas e a autoria. Nheengatu, Mbya Guarani e os diferentes projetos de ensino/retomada têm histórias próprias; não dizer que são todos a mesma língua.
+Fonte: José Romildo Araújo da Silva, A Língua Tupinambá nas músicas do Ritual do Toré, Toré Rorypaba; imagem já usada na UnB. Não há clipe nem tarefa de grupo obrigatórios nesta revisão.
 -->
 
 ---
 
-# Falar de alguém ou chamar alguém
-
-<EvidenceExample example="my-father" lang="pt" :simple="true" />
-
-<div class="cols">
-<div>
-
-**Falo sobre ele.**<br>Aponto quem é meu pai.
-
-</div>
-<div>
-
-**Falo com ele.**<br>Chamo: “Meu pai!”
-
-</div>
-</div>
-
-<p class="reading-prompt">A situação mudou. O que mudou na palavra?</p>
-
-<!--
-13 · 2 minutos de apresentação.
-Ler os exemplos e indicar a ausência de -a na segunda forma. “Chamar” aqui significa dirigir a palavra a alguém. A distinção entre falar sobre alguém e falar com alguém é uma simplificação didática deste contraste documentado, não uma análise completa de todos os contextos.
-Versão simples: apontar para uma terceira pessoa para a primeira linha e dirigir-se a alguém para a segunda. Não chamar o aluno de pai, apenas representar a diferença de situação.
-A escrita é normalizada para a pesquisa; a grafia histórica descrita em Anchieta é xérúba/xérúb. Não generalizar que basta retirar todo a final para produzir um vocativo. Não tratar esses dois itens como tradução de uma frase portuguesa inteira.
--->
-
----
-
-# Qual expressão você escolheria?
-
-<p class="kicker">Em duplas · 3 minutos</p>
-
-**A.** Você fala sobre seu pai.<br>
-**B.** Você chama seu pai.
-
-<EvidenceExample example="my-father" lang="pt" :simple="true" :quiz="true" />
-
-Explique sua escolha em português.
-
-“Eu escolho … porque …”
-
-<!--
-14 · 3 minutos de interação.
-Resposta A = xe ruba; B = xe rub. Dar trinta segundos de preparação e um minuto de conversa, depois ouvir duas duplas. Perguntar qual parte mudou. Se a sala estiver pouco falante, votar A/B com as mãos e justificar coletivamente.
-Versão simples: “A: falo sobre ele. B: falo com ele.”
-Esta atividade interpreta um contraste apresentado, não pede que estudantes inventem frases de tupi sem evidência. A expressão dirigida ao pai exige o contexto de chamamento; não usar a forma sem -a como prova de que qualquer cadeia semelhante tem sempre essa função.
--->
-
----
-
-# Materiais feitos pelas comunidades
+# Hoje, minha pesquisa na USP
 
 <div class="archive-layout">
 <div>
-
-### Texto, canto e escola
-
-Este material Potiguara apresenta uma letra do **Toré**, com tradução em português.
-
-Em Aracruz, o projeto **Tupinakyîa** reúne jovens para pesquisar palavras e criar desenhos.
-
-<p class="reading-prompt">Quem cria? Para quem? Para usar onde?</p>
-
+<p class="lead">Ler os textos.<br>Explicar as formas.<br>Testar as análises.</p>
+<p>A computação entrou no meu estudo.<br>A linguística mudou o que eu queria construir.</p>
 </div>
 <figure class="archive-figure">
-<DeckImage image="tore-rorypaba.jpg" alt="Toré Rorypaba, página do material de José Romildo Araújo da Silva com letra em tupi e tradução em português" style="height:320px" />
-<figcaption>José Romildo Araújo da Silva (Guyraakanga Potiguara)<br><em>Toré Rorypaba</em></figcaption>
+<SharedImage image="araujo-invocation-crop.png" alt="Trecho histórico da oração no catecismo de Araújo" />
+<figcaption>Araújo · <em>Catecismo</em> · 1686</figcaption>
 </figure>
 </div>
 
-<p class="source">Araújo da Silva, <em>A Língua Tupinambá nas músicas do Ritual do Toré</em>, “Toré Rorypaba”; Secult-ES, <a href="https://secult.es.gov.br/projeto-valoriza-lingua-originaria-do-povo-tupinikim-em-aracruz">projeto Tupinakyîa em Aracruz</a> (6 maio 2026).</p>
-
 <!--
-15 · 2 minutos e meio de apresentação.
-Começar pelo objeto à direita: apontar as duas línguas, o título e a autoria. A imagem vem do material de José Romildo Araújo da Silva reutilizado na UnB; não é um registro colonial nem um produto do meu software. Não exigir leitura coletiva da letra em tamanho reduzido. Ela mostra um uso e uma autoria; o propósito aqui não é analisar ou executar o canto.
-Os dois exemplos são de projetos e povos distintos. A página do Toré é Potiguara; não é uma imagem do projeto de Aracruz. Fazer essa distinção oralmente antes de aproximar suas finalidades pedagógicas.
-O relato de maio descreve encontros, pesquisa de nomes e desenhos produzidos com jovens. Aplicativo, cartilha e documentário eram projetos anunciados; não afirmar que já estão concluídos.
-Versão simples: “Os jovens também criam. Eles não são só alunos de um livro antigo.”
-A minha ferramenta é um recurso de pesquisa que pode ajudar; isso não estabelece que este projeto a adota ou aprova. A decisão sobre o uso pertence às pessoas e comunidades envolvidas.
-“Aracruz” fica no Espírito Santo. “Retomada” não significa que a história tenha parado e depois recomeçado sem mudança.
+1:00. Hoje desenvolvo um corpus e uma gramática executável de tupi antigo. Leio documentos, proponho análises e escrevo essas análises de modo que o computador possa testá-las. O projeto cresceu a partir da vontade de aprender, mas mudou com minha formação em linguística.
+Esta é uma apresentação para a aula de português: explicar o projeto sem entrar emPython, árvores ou métricas. Não prometer tradução automática completa. A imagem é uma fonte histórica efetivamente usada na pesquisa, não uma ilustração inventada.
+Fonte: relatório submetido14 nov. 2026; Araújo,Catecismo 1686,abertura da oração,p. 1 / scan 37; recorte arquivado em assets/december-2026. Mantém o escopo já documentado.
 -->
 
 ---
 
-# Uma conversa com as leituras da turma
+<div class="pt-statement">
 
-<p class="kicker">Em duplas, depois em grupo · 4 minutos</p>
+# Obrigado!
 
-Pense em *Futuro ancestral* ou *Nova Iorque, mais uma cidade*.
-
-Escolha **uma imagem, uma palavra ou uma cena**.
-
-Quem fala? Que lugar aparece? O que essa pessoa percebe?
-
-<p class="reading-prompt">“Eu lembro de…”<br>“Essa cena me fez pensar em…”</p>
+<p class="lead">Kian Arad Sheik</p>
+<p><a href="https://kiansheik.io/nhe-enga/">Dicionário e conjugador de tupi</a><br><a href="https://kiansheik.io/oldtupicorpus/">Corpus de tupi antigo</a></p>
+</div>
 
 <!--
-16 · 4 minutos de interação.
-Não resumir uma obra não relida nem inventar uma citação. As obras constam no resumo de preparação fornecido pelo autor. Pedir aos estudantes que tragam um exemplo do que efetivamente leram ou viram.
-Dividir: trinta segundos para recordar, noventa segundos em duplas, dois minutos para duas respostas e uma relação com fontes históricas ou espaços urbanos/ambientais.
-Versão simples: “Quem fala? Sobre qual lugar? O que essa pessoa vê?” Aceitar português simples e vocabulário oferecido pelo docente. Pergunta adicional para intermediários: “Uma cidade pode ter mais de uma história?”
-Krenak e Patrícia Ferreira Pará Yxapy têm percursos e pertencimentos próprios. Não apresentá-los como falantes de tupi antigo ou representantes de uma única visão indígena. Não transformar sua produção em prova de uma afirmação gramatical sobre tupi.
--->
-
----
-
-# Uma palavra e uma pergunta
-
-<p class="kicker">Para levar da aula · 1 minuto</p>
-
-Escolha uma palavra: **pipoca**, **paçoca**, **fonte**, **retomada**…
-
-Diga o que ela ajuda a contar sobre a aula.
-
-<p class="reading-prompt">“Hoje eu aprendi…”<br>“Agora eu quero saber…”</p>
-
-<!--
-17 · 1 minuto de interação.
-Pedir uma anotação curta no verso da folha ou no caderno. Ouvir uma resposta se houver tempo. Esta é uma saída leve, sem nota ou coleta de dados pessoais.
-Versão simples: “Escreva uma palavra. Escreva uma pergunta.”
-Se a conversa anterior já ocupou o tempo, incorporar esta pergunta ao fechamento oral. Não retirar a sessão de dúvidas para completar um formulário.
--->
-
----
-
-# Vamos conversar
-
-Aprender português · Estudar no Brasil · Pesquisar tupi
-
-<p class="large">O que vocês gostariam de perguntar?</p>
-
-[Dicionário e ferramentas](https://kiansheik.io/nhe-enga/)<br>
-[Corpus de tupi antigo](https://kiansheik.io/oldtupicorpus/)
-
-**Obrigado!**
-
-<!--
-18 · 5 minutos de perguntas. Na rota de 50 minutos, perguntas do minuto 44 ao 49 e devolução ao docente no minuto 50. Na rota de 45 minutos, perguntas do minuto 39 ao 44 e devolução no minuto 45. As transições e explicações já estão incluídas na margem distribuída pelo roteiro.
-Versão simples: “Perguntem sobre o português, o Brasil ou a pesquisa.”
-Aceitar perguntas curtas; reformular em português claro antes de responder. Não fazer os estudantes lerem URLs em voz alta. Eles também constam na folha de atividades.
-Encerrar aqui a sequência principal. Os slides seguintes são reservas, a selecionar antes da aula ou durante perguntas específicas.
--->
-
----
-
-<p class="kicker">Opcional · Escuta · substitui a demonstração do slide 12</p>
-
-# Uma aula em conversa
-
-[Aula com Guyraakanga Potiguara e Kian Sheik](https://www.youtube.com/watch?v=gmCtlKj4S5E)
-
-Guyraakanga Potiguara e Kian Sheik<br>
-Uma conversa sobre tradições Potiguara.
-
-<p class="reading-prompt">Anote uma palavra que você reconhece.</p>
-
-“Eu ouvi…”
-
-<p class="source">Registro de aula indicado por Kian; Guyraakanga Potiguara e Kian Sheik. Data não verificada; título descritivo no relatório de doutorado.</p>
-
-<!--
-19 · OPCIONAL, até 3 minutos no lugar dos três minutos do slide 12; usar somente após prévia seleção de 30–60 segundos de trecho pelo apresentador. Na rota de 45 minutos, omitir.
-O link consta na bibliografia atual, indicado pelo autor. A extração web não permitiu reproduzir o vídeo nem verificar um ponto de entrada nesta preparação. Não há timecode inventado. Confirmar acesso, conteúdo do trecho, crédito e adequação de exibição com os participantes antes da aula. Não usar arquivo comunitário não listado; não baixar nem redistribuir a gravação.
-Ao selecionar o trecho, preparar uma legenda curta em português que o situe e nomear a língua ou variedade efetivamente ouvida. Não presumir a língua de cada passagem pelo título do vídeo ou pelo pertencimento do participante. Apresentar quem está falando antes de tocar. Esses dados dependem da escuta prévia e não foram inventados nesta revisão.
-Caso o trecho não esteja selecionado e autorizado para esse uso, omitir o slide. A aula principal é completa sem vídeo.
-Após a escuta, não pedir tradução de fala ainda não apresentada. Pedir uma observação. Uma gravação contemporânea é prática contemporânea; não é registro sonoro do século XVI.
--->
-
----
-
-<p class="kicker">Opcional · Outra atividade · 2 minutos</p>
-
-# Um material para sua comunidade
-
-Você pode criar uma coisa para ajudar alguém a aprender uma língua.
-
-**Um jogo? Um livro? Um vídeo? Uma conversa?**
-
-Quem vai usar?
-
-O que essa pessoa precisa?
-
-<!--
-20 · OPCIONAL, 2 minutos de interação; substituir a atividade da leitura se a turma ainda não trabalhou as obras.
-Em duplas, escolher um usuário e uma finalidade. A própria turma pode ser a comunidade de aprendizagem. Não simular que os estudantes podem decidir por um povo indígena.
-Versão simples: “Para quem? Para fazer o quê?”
-Para um grupo mais fluente, acrescentar: “Como você saberia se ajudou?”. Relacionar respostas ao fato de que criar software e avaliar seu uso são tarefas diferentes.
--->
-
----
-
-<p class="kicker">Referências para continuar</p>
-
-# Fontes da aula
-
-- Anchieta, José de. *Arte de grammatica…* 1595, cap. IV, ff. 8r–8v.
-- Araújo da Silva, José Romildo. *A Língua Tupinambá nas músicas do Ritual do Toré*. “Toré Rorypaba”.
-- Caldas Aulete. Verbetes **pipoca**, **jacaré**, **caju** e **paçoca**. Lexikon.
-- Finbow, Thomas. “A Sociophilological Account… Língua Geral…”. *Cadernos de Linguística* 6(1), 2025.
-- Navarro, Eduardo de Almeida. *Dicionário de tupi antigo*. Global, 2013.
-- Secult-ES. “Projeto valoriza língua originária do povo Tupinikim em Aracruz”. 6 maio 2026.
-
-<p class="source">Referências completas, links, notas sobre as imagens e roteiro em notes/december-2026/.</p>
-
-<!--
-21 · Referência, sem tempo reservado na sequência principal.
-A página de Araújo da Silva foi reutilizada do ativo tore-rorypaba.jpg, já presente e atribuído na Oficina UnB. A inspeção desta revisão confirmou que o arquivo mostra o título “Toré Rorypaba” e as duas colunas da letra/tradução. Não foi editada a imagem.
-As referências completas para Cabral (2024), Santos e Porto (2020), obras da disciplina e fontes pessoais estão em sources-portuguese.md. Este slide não exige leitura coletiva.
+0:30 para fechar, deixando a conversa acontecer conforme o tempo da turma. Agradecer e indicar os dois recursos. Não há rodada de perguntas, formulário, trabalho em duplas ou dever de casa obrigatório no slide.
+A rota preserva margem para a leitura de Anchieta, reações espontâneas e a paçoca. Encerrar dentro dos50 minutos de cada turma.
 -->

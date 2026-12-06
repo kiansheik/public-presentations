@@ -1,8 +1,16 @@
 # Current State
 
-Last updated: 2026-12-03
+Last updated: 2026-12-06
 
-## December 3 organizer-brief alignment (current source state)
+## December 6 Portuguese revision (current source state)
+
+Only the Portuguese deck has been revised again, to **31 slides / 31 notes**. The author supplied his full personal story and rejected audience-visible editorial footnotes and programmed group activities. The deck opens with six English words with Tupi roots, follows the trajectory in short slides, reuses UnB history, reads Anchieta’s opening pages, and explains socar/pocar/pipoca/paçoca/pamonha through the author’s dictionary and cited source images. Slide 27 warns about peanuts before any package is opened. Sources and presenter detail remain in comments; actual image captions remain visible.
+
+Start with [the new handoff](session-handoffs/2026-12-06-portuguese-personal-story.md) and [Portuguese guide](../../notes/december-2026/portuguese-presenter.md). The modeled route uses 34:30 of speech/reading, 2:30 transitions and 13 minutes free within the confirmed 50-minute class. No fixed response rounds remain. Local review: **http://localhost:3040/**; temporary PDFs/notes: `/tmp/portuguese-review-20261206/`.
+
+The other three decks remain unchanged at 32/17/29 slides; the four-deck total is now **109**. Styles added for this revision are scoped to `.pt26` in `styles/yale-portuguese-2026.css`. Tracked generated artifacts still date from December 1. Source-page screenshots were requested and supplied; no Playwright screenshots of presentation slides were taken. Final checks and limits are recorded in the handoff and verification log.
+
+## December 3 organizer-brief alignment (historical; other decks still current)
 
 Start with [DECEMBER_2026.md](../../DECEMBER_2026.md), the [reconciled brief](../../notes/december-2026/CONFIRMED_BRIEF.md), and the [latest handoff](session-handoffs/2026-12-03-organizer-brief-alignment.md). The branch remains `codex/yale-usp-presentations-20261201`. Claire's direct emails establish **December 8, 9:30, 37 Hillhouse G-08, about 45 minutes plus discussion**. Kian's supplied synthesis guides the Portuguese classes and shared Lisa/Anna class; it is distinguished from original correspondence.
 
