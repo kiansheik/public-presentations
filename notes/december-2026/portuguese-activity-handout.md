@@ -20,14 +20,25 @@ Essas palavras têm raízes no tupi e chegaram ao inglês por outras línguas. A
 | socar | **sok**: socar, pilar |
 | pocar | **pok**: estalar, arrebentar |
 | pipoca | **pir + pok + -a**: a pele estourada (de milho) |
+| quarar | possivelmente de **kûara**, sol: clarear a roupa, pondo-a ao sol |
 | paçoca | **apasok**: pilar, socar, compactando numa massa |
 | pamonha | **apá- + mimõîa**: o totalmente cozido; **(e)mimõîa**: coisa cozida |
 
 São análises do dicionário; a grafia dos documentos antigos pode ser diferente. [Definições e fontes reproduzidas nos slides](portuguese-lexical-audit-20261206.md).
 
+| Nome de lugar | Análise apresentada no dicionário |
+|---|---|
+| Pindamonhangaba | **pindá + monhang + -aba**: lugar de fazer anzóis |
+| Jundiaí | **îundi’a + ’y**: rio dos jundiás |
+| Paraíba | **pará + aíb + -a**: rio ruim (para navegar ou pescar); nota consultada trata do Nordeste |
+| Paraná | **paranã**: mar, em tupi antigo; uso para rios nas línguas gerais coloniais |
+| Pernambuco | **paranã + puka / paranã-mbuka**: fenda do mar, mar furado |
+
+[Verbetes e limites dessas análises](portuguese-toponyms-20261206.md).
+
 **Paçoca: contém amendoim (peanuts).** Verificar alergias e ingredientes antes de abrir ou distribuir. Experimentar é opcional.
 
-No português de Anchieta: **lingoa → língua; ha → há; ſ → s; zeura → cedilha; algũa → alguma; & → e; vſo → uso.** O texto descreve o tupi em português. A reprodução usada na aula é o fac-símile de 1876 da obra de 1595.
+No português de Anchieta: **lingoa → língua; ha → há; ſ → s; zeura → cedilha; algũa → alguma; & → e; vſo → uso.** Há também latim: **vt = ut**, “como”; **&c. = et cetera**; **pro**, “em lugar de”. O texto descreve o tupi em português do século XVI. A reprodução usada na aula é o fac-símile de 1876 da obra de 1595.
 
 - [Dicionário e conjugador](https://kiansheik.io/nhe-enga/)
 - [Corpus de tupi antigo](https://kiansheik.io/oldtupicorpus/)

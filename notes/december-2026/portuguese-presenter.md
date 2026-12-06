@@ -1,72 +1,78 @@
 # Português 1300 · roteiro do apresentador
 
-Revisão de 6 de dezembro de 2026, com a trajetória que Kian contou nesta sessão. A apresentação mantém as três turmas de 50 minutos em português: **7 de dezembro, 9h25 e 10h30 com Kevin; 14h35 com Adriana**. As instruções mais recentes do autor substituem o formato anterior de atividades em duplas e respostas programadas.
+Revisão visual e de revelações de 6 de dezembro de 2026. São **30 slides**, para as três turmas de **50 minutos em 7 de dezembro: 9h25 e 10h30 com Kevin; 14h35 com Adriana**. A última orientação do autor pede imagens, uma narrativa pessoal menos fragmentada, construção por cliques e mais tempo para ler Anchieta. Mantém a conversa espontânea; não restabelece exercícios em duplas ou rodadas obrigatórias.
 
-São **31 slides**, com frases curtas para acompanhar a fala. O relato completo e as fontes ficam nos comentários de apresentador. Os únicos momentos de participação preparados são a leitura livre das páginas de Anchieta e o aviso antes de abrir a paçoca; o restante da conversa acontece a critério de Kian.
+## Abrir e conduzir
+
+[Apresentação](http://localhost:3040/) · [Notas](http://localhost:3040/presenter/) · [Visão geral](http://localhost:3040/overview/).
+
+- **Seta direita / espaço:** próxima revelação; depois da última, próximo slide. Seta esquerda volta uma revelação.
+- **Slide 2:** seis fotografias. Um clique mostra a foto e a palavra inglesa; o seguinte revela o nome em português. São doze passos, no ritmo da conversa. A castanha está presa à parte inferior do caju fotografado.
+- **Slides 3–12:** a história aparece em blocos completos, com fotografias de São Paulo e da USP, o canal Tupinizando, a capa do método, a interface do dicionário e a especificação oficial de Go. As fotos de contexto e as capturas atuais não documentam os acontecimentos pessoais antigos.
+- **Slides 15–17:** o original abre sozinho. A metade direita fica vazia até o primeiro clique. **Ampliar página** abre a imagem em resolução maior; rolar para ler, **Esc** para voltar. O próximo toque na seta continua as revelações. A ampliação não avança a apresentação.
+- **Slides 18–24:** as bases, segmentações e sentidos aparecem aos poucos. Os topônimos não são apresentados como adivinhações por semelhança sonora.
+- **Slide 26:** aviso de amendoim. Deve aparecer antes de abrir a paçoca.
+
+Os comentários de cada slide guardam o relato, as fontes e a condução. Não ler tudo literalmente. Créditos de imagem são visíveis; instruções editoriais não são.
 
 ## Ordem e ritmo
 
-| Bloco | Slides | Tempo de fala/leitura modelado |
+| Bloco | Slides | Fala/leitura modelada |
 |---|---|---:|
-| Abertura e palavras em inglês | 1–2 | 2:45 |
-| Minha trajetória até a pesquisa | 3–17 | 13:05 |
-| História, documentos e Anchieta | 18–22 | 8:00 |
-| Socar, pocar, pipoca, paçoca e pamonha | 23–28 | 8:10 |
-| Usos atuais, pesquisa e fechamento | 29–31 | 2:30 |
-| **Total** | **31 slides** | **34:30** |
+| Abertura e fotografias das palavras inglesas | 1–2 | 3:45 |
+| Minha trajetória até a pesquisa | 3–12 | 11:00 |
+| História e fontes | 13–14 | 2:30 |
+| Leitura compartilhada de Anchieta | 15–17 | 9:30 |
+| Socar, pocar, pipoca, quarar e topônimos | 18–24 | 7:50 |
+| Paçoca, aviso e pamonha | 25–27 | 3:20 |
+| Presente, pesquisa e fechamento | 28–30 | 2:30 |
+| **Total** | **30 slides** | **40:25** |
 
-Com 2:30 para transições, ficam **13 minutos livres dentro da aula de 50 minutos**. Essa margem acomoda a leitura em voz alta, comentários espontâneos, o alimento e perguntas. Não precisa ser preenchida por mais exposição. Os tempos são estimativas de preparação, não uma gravação de ensaio.
+Com **2:00 de transições**, ficam **7:35 livres dentro dos 50 minutos**. A leitura em voz alta já está incluída nos 9:30 de Anchieta; a margem acolhe tentativas mais longas, comentários e eventual distribuição. Esses tempos são estimativas, não um ensaio humano medido.
 
-Uma rota de 45 minutos omite os slides **4, 7 e 19**, incorporando a informação desses momentos à fala vizinha. Modela 31:50 de fala, 2:15 de transições e 10:55 de margem. Mantém a história principal, as páginas de Anchieta, todas as palavras pedidas e o aviso de alergia. O manifesto em `shared/december-2026/rehearsal-routes.json` registra as duas rotas.
+A alternativa de **45 minutos** omite o slide 14 (Cardim): 39:15 de conteúdo + 2:00 de transições + 3:45 de margem. Preserva todas as palavras pedidas, a trajetória, as três leituras e o aviso. As rotas ficam em `shared/december-2026/rehearsal-routes.json`.
 
-A história tem vários slides, mas cada um contém um momento de menos de um minuto em média. Não ler todas as notas literalmente. A estrutura serve para mudar de imagem ou frase enquanto conta a trajetória.
+Simulações de preparação: se Anchieta consumir mais dois minutos, a rota de 50 ainda deixa 5:35 livres. Se a turma não quiser ler, Kian lê junto e controla os mesmos cliques. Se a internet cair, todas as imagens necessárias estão locais. Se o alimento não puder ser aberto, a palavra e sua fonte continuam funcionando. Um PDF convencional mostra os estados finais; a navegação Slidev é o modo para preservar a descoberta.
 
 ## História pessoal
 
-O relato de 6 de dezembro agora sustenta a sequência: interesse por línguas; mudança para o Brasil e vídeos de português; palavras cuja história não conseguia explicar; Tupinizando; CPB Tupi; livros e vídeos de tupi; convite de uma aluna da FFLCH para a visita ao Jaraguá; autógrafo e aulas como ouvinte; dicionário pesquisável; conjugador; convite de Finbow; seleção e mudança de formação.
+O relato segue: gosto por línguas, mudança para o Brasil, vídeos de português e palavras difíceis de explicar; Tupinizando e CPB Tupi; vídeos de tupi e convite de uma aluna da FFLCH; visita ao Jaraguá, autógrafo e aulas como ouvinte; dicionário pesquisável e conjugador; Finbow, seleção e formação em Linguística.
 
-Preservar as distinções na fala:
+Preservar na fala: a comunidade visitada era **Mbya Guarani**, não uma comunidade de tupi antigo; Navarro é o autor do dicionário/método, Kian construiu a interface; o convite antecedeu a seleção. Kian tinha graduação em Ciência de Dados, embora não em Letras/Linguística. As quantidades de candidatos e aprovados foram lembradas aproximadamente e continuam fora dos slides. A tradução foi a proposta inicial, não um produto completo anunciado. A confiança no conjugador é relato de experiência, não taxa de acerto medida.
 
-- A visita foi a uma comunidade **Mbya Guarani**. Isso não a torna falante de tupi antigo.
-- Navarro escreveu o dicionário e o método; Kian construiu a interface e as ferramentas.
-- O convite para a USP antecedeu o processo seletivo. Kian tinha graduação em Ciência de Dados, embora não em Letras/Linguística. Não dizer que o mestrado dispensava uma graduação.
-- Os números de candidatos e aprovados foram lembrados como aproximados e não estão projetados. Não transformá-los em estatística confirmada ou regra geral de todas as universidades.
-- O tradutor português–tupi foi uma motivação inicial. Não anunciar um sistema completo e validado como resultado já entregue.
-- A confiança de Kian no conjugador é seu relato de experiência e das correções acumuladas, não uma porcentagem de acerto produzida nesta revisão.
+A capa do método é editorial, não o exemplar autografado. O canal e a especificação de Go foram capturados agora, não na época dos episódios. Nenhuma conversa privada foi reproduzida ou inventada.
 
-A capa do *Método moderno de tupi antigo* vem do catálogo da editora; não é fotografia do exemplar autografado. Não há captura de mensagem privada nem fotografia inventada da visita.
+## Anchieta: deixar tentar antes de explicar
 
-## Palavras e fontes
+São duas páginas completas do fac-símile de **1876 da obra de 1595**, reapresentadas em três momentos. Chamar de **português do século XVI / quinhentista**. A metade direita é uma paráfrase de apoio em português de hoje, não transcrição diplomática nem tradução publicada.
 
-O slide 2 abre com **cashew, maraca, tapir, jaguar, piranha e toucan**. As correspondências em português ajudam a reconhecer o referente; os caminhos de empréstimo ficam nas notas. *Cashew*, quando significa a parte que se come como castanha, corresponde a **castanha de caju**. As palavras chegaram ao inglês por outras línguas, não necessariamente diretamente do tupi.
+1. **Slide 15:** tentar o título; revelar seu apoio. Tentar o primeiro parágrafo; revelar a leitura, mantendo a continuação sobre **ç**. Por fim, distinguir português, latim e tupi: `lingoa/língua`, `ſerue/serve`; `vt = ut`, `&c. = et cetera`; `Açô, çatâ` como exemplos tupis.
+2. **Slide 16:** tentar os parágrafos sobre til e consoantes, revelando um por vez. `acabão/acabam`, `he/é`, `hũa/uma`, `q̃/que`. O til pode participar de abreviaturas portuguesas; nos exemplos tupis, Anchieta descreve uma pronúncia. Não uniformizar todos os sinais como substitutos de m/n.
+3. **Slide 17:** localizar a frase sobre uso e depois o contraste regional. Revelar a paráfrase, a comparação de formas e a chave de grafia/latim. A restrição do texto é o **verbo afirmativo**; não generalizar a perda da consoante a todos os contextos.
 
-Os slides 23–28 usam o dicionário de Navarro na interface Nhe'ẽnga. As formas normalizadas aparecem na explicação, e as imagens preservam a grafia da fonte. As páginas de Figueira, VLB e Castilho atestam formas históricas; as análises dos nomes portugueses dos alimentos vêm das notas do dicionário. Não afirmar que a página de VLB imprime a palavra moderna *paçoca*.
+A fala pode começar com a pergunta sugerida pelo autor: “Quem aqui é bom de ler português em voz alta?” Uma tentativa voluntária basta; não é preciso corrigir cada hesitação. O ponto é descobrir como grafia, línguas citadas e terminologia gramatical se cruzam. O texto não é apenas uma lista de sons ausentes. `muta com liquida` é terminologia histórica, não “letra muda”.
 
-- [Verificação das palavras inglesas](portuguese-english-loans-20261206.md).
-- [Definições, registros lexicais, imagens e páginas](portuguese-lexical-audit-20261206.md).
-- [História e leitura de Anchieta](portuguese-history-reading-20261206.md).
-- [Folha de consulta, sem exercícios](portuguese-activity-handout.md).
+[Transcrições, colação e notas linguísticas](portuguese-anchieta-reading-20261206.md). [Procedência das imagens](portuguese-history-reading-20261206.md). A imagem ampliada funciona offline; não depender do problema conhecido de `page_number=1` no leitor do dicionário.
 
-## Leitura de Anchieta
+## Palavras, lugares e paçoca
 
-Slides 20–22 usam uma reprodução claramente identificada: **Anchieta (1595), fac-símile de 1876**. O primeiro mostra a abertura inteira; o seguinte amplia *Das letras*; o terceiro lê o trecho sobre pronúncia e uso. O apoio em português de hoje está separado da imagem antiga.
+As formas normalizadas vêm de Navarro. Fotografias das fontes preservam as grafias históricas; a fonte que atesta *apasok* não imprime necessariamente o nome moderno *paçoca*. Para **quarar**, manter a incerteza do próprio dicionário: **pode vir de kûara, “sol”**. Em **Paraná**, distinguir *paranã*, “mar”, em tupi antigo, do uso para rios nas línguas gerais coloniais. **Paranã-mbuka** está registrado no comentário de Pernambuco. A nota consultada de Paraíba trata do Nordeste; não constitui atestação independente do Paraíba do Sul.
 
-Deixar a turma tentar ler e comentar conforme o momento. Mostrar `lingoa/língua`, `ha/há`, `ſ/s`, `zeura/cedilha`, `algũa/alguma`, `&/e`, `vſo/uso`. A frase modernizada é um apoio, não uma transcrição diplomática. Não reduzir a observação sobre letras a uma afirmação simples de ausência do som /s/: o texto logo descreve o emprego de ç.
+- [Inglês e rotas intermediárias](portuguese-english-loans-20261206.md).
+- [Socar, pocar e alimentos: verbetes e páginas](portuguese-lexical-audit-20261206.md).
+- [Quarar e topônimos](portuguese-toponyms-20261206.md).
+- [Fotografias, capturas, autores e licenças](portuguese-media-20261206.md).
+- [Folha de consulta](portuguese-activity-handout.md).
 
-As imagens estão locais. O link `page_number=1` do leitor tem um problema de normalização identificado nesta revisão; não depender dele durante a aula. Não foi alterado o repositório do dicionário.
+Manter a embalagem fechada até o slide **26, “Contém amendoim / Peanuts”**. Conferir ingredientes/avisos e combinar com o docente se é seguro abrir. Experimentar é opcional; ninguém precisa expor uma condição publicamente.
 
-## Paçoca
-
-Manter a embalagem fechada até o slide **27, “Contém amendoim / Peanuts”**. Conferir com o docente se é seguro abrir e distribuir, além dos ingredientes e avisos reais da embalagem. Ninguém precisa comer nem declarar uma condição publicamente. Se houver impedimento, mostrar apenas a palavra e continuar; o alimento não é necessário para entender a etimologia.
-
-## Revisar localmente
-
-[Apresentação](http://localhost:3040/) · [Notas do apresentador](http://localhost:3040/presenter/) · [Visão geral](http://localhost:3040/overview/).
-
-Se o processo não estiver ativo:
+## Verificação e reinício
 
 ```sh
 npm run dev:yale-portuguese-2026 -- --port 3040
+node scripts/check-portuguese-clicks.mjs
+node scripts/check-december-layout.mjs /tmp/portuguese-layout.json yale-portuguese-2026
+node scripts/check-december-rehearsal.mjs
 ```
 
-Os PDFs rastreados de 1 de dezembro continuam antigos. As exportações de revisão ficam em `/tmp/portuguese-review-20261206/`. As outras três apresentações não fazem parte desta revisão.
+As verificações de cliques usam teclado e DOM, sem screenshots de slides. O verificador de layout agora visita cada slide real: a versão instalada de Slidev não habilita `/print` no servidor de desenvolvimento. Exportações temporárias desta revisão: `/tmp/portuguese-visual-review-20261206/`. Os PDFs rastreados de 1 de dezembro continuam antigos. As outras apresentações não foram editadas.

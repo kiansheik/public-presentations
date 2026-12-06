@@ -66,8 +66,12 @@ The research deck expands to 32 slides: 21 timed, one reference screen, and 10 d
 
 The Chorus source bank retains 17 slides but removes the assumption of a 75-minute Kian allocation. Its default prepared selection is 12 minutes including a question and hand-back; supporting history and music remain optional. Beinecke follows the supplied 16:00–17:30 plan. No exact Copia shelfmark or content claim was added after catalogue retrieval failed.
 
-## Portuguese revision on 6 December
+## Portuguese personal-story revision on 6 December (preceding version)
 
 The author supplied the full personal trajectory and requested short slides, source-led history and no assigned audience exercises. The new [Portuguese source overview](notes/december-2026/sources-portuguese.md) links the three detailed checks: English loanwords, dictionary etymologies and literal source-page images, and Anchieta reading. The dictionary now supports the displayed decompositions rather than relying only on Aulete. Page reproductions retain edition identities; they are not all original manuscript images. No private chats or invented photographs were used.
 
 The 31-slide Portuguese deck adds a scoped `.pt26` stylesheet and new assets under `public/assets/december-2026/portuguese/`. Source credits stay readable; autobiographical provenance and editorial guidance move to comments. The other three deck sources and shared linguistic examples are unchanged. Temporary review exports use `/tmp/portuguese-review-20261206/`; tracked generated artifacts remain December 1 snapshots.
+
+## Portuguese visual/reveal revision, later on 6 December
+
+The current deck has **30 slides**. Added [media provenance](notes/december-2026/portuguese-media-20261206.md), [full-page Anchieta reading collation](notes/december-2026/portuguese-anchieta-reading-20261206.md) and [quarar/toponym audit](notes/december-2026/portuguese-toponyms-20261206.md). Eight real Commons photos and two current public source screenshots are bundled locally. `PortugueseSourcePage.vue` supplies accessible page enlargement while preserving whole-page thumbnails and delayed reading aids. No private messages or historical personal photographs were fabricated. Temporary exports now use `/tmp/portuguese-visual-review-20261206/`.

@@ -1,5 +1,16 @@
 # Delivery verification
 
+
+## December 6 Portuguese visual/reveal revision — current
+
+**30 slides / 30 notes.** Portuguese build, all 12 route checks, and the corrected visible-slide DOM check pass: zero overflow, broken-image or raw-markup flags. Report: `/tmp/portuguese-visual-layout.json`. The new keyboard check exercises all twelve English-card steps and all three Anchieta panels, including initial hiding, reversal, page enlargement, Esc/focus and resumed navigation. No browser errors.
+
+The old DOM check's `/print?print=true` URL is **not a print route in the installed Slidev dev server**. Hidden slides had zero bounds and were skipped. Earlier “zero geometry” claims from that path cannot establish layout correctness. The revised checker visits each numbered slide at `?clicks=999`, waits for a visible canvas and rejects zero-size measurements. Only Portuguese was rerun with this correction here.
+
+A 30-page current PDF and notes are in `/tmp/portuguese-visual-review-20261206/`. PDFKit page renders were inspected; the initial render exposed a clipped caption on 15, now fixed. The PDF shows final reveal states; Slidev preserves buildup. Real source screenshots were explicitly requested and captured; no Playwright screenshots of presentation slides. The temporary assets do not replace tracked December 1 deliverables.
+
+Source/copy subtasks checked photographs/licenses, full-page Anchieta readings and quarar/toponyms. The integrated text preserves dictionary uncertainty and historical spelling/normalization distinctions. These are advisory agent checks, not author approval, community approval or a measured human rehearsal. See the [current handoff](../../docs/agent/session-handoffs/2026-12-06-portuguese-visual-reveals.md).
+
 ## 6 December: Portuguese-only revision
 
 The Portuguese deck now contains **31 slides / 31 notes**; the other deck sources are unchanged (32/17/29). Its build, all route checks and a final Portuguese-only DOM check pass with **zero geometry flags, broken images or raw-markup failures**. Report: `/tmp/portuguese-layout-20261206.json`. An initial check found two filename errors; both were corrected before the successful final check.

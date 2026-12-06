@@ -12,7 +12,7 @@ This is a concise requirements record, not a transcript of private correspondenc
 
 ## Portuguese update supplied by Kian on 6 December
 
-The class times and 50-minute duration stand. The author supplied his full personal trajectory and requested a new format: quick narrative slides, English loanwords first, fuller UnB history/source reuse, dictionary-derived Portuguese examples, shared reading of Anchieta, and a visible peanut warning before opening the paçoca. Remove assigned group activities and audience-visible editorial footnotes. This supersedes the earlier sentence-discovery workshop and fixed 25–30-minute exposition model. The revised 31-slide route models 34:30 of speech/source reading plus transitions and free time; it is not a human rehearsal.
+The class times and 50-minute duration stand. The author supplied his full personal trajectory and requested a new format: quick narrative slides, English loanwords first, fuller UnB history/source reuse, dictionary-derived Portuguese examples, shared reading of Anchieta, and a visible peanut warning before opening the paçoca. Remove assigned group activities and audience-visible editorial footnotes. This supersedes the earlier sentence-discovery workshop and fixed 25–30-minute exposition model. The subsequent visual revision uses 30 slides, real photos, incremental reveals, a connected narrative and three full-page Anchieta readings. Its route models 40:25 of content/shared reading + 2:00 transitions + 7:35 free. The author explicitly requested buildup and voluntary aloud reading; this supersedes any blanket ban on interaction. It is not a human rehearsal.
 
 ## Resolved conflicts and distinctions
 

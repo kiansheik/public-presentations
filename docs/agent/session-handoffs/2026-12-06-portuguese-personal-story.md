@@ -1,5 +1,7 @@
 # Handoff · Portuguese personal story and source reading · 6 December 2026
 
+Superseded later on December 6 by [the visual/reveal revision](2026-12-06-portuguese-visual-reveals.md): 30 slides, image buildup, full-page reading and corrected DOM checks. This file preserves the earlier 31-slide pass.
+
 ## Goal
 
 Revise only the Portuguese presentation from Kian’s detailed new personal account and editorial feedback. Retain the approved theme; remove projected agent-like footnotes and scripted group activities; replace the single trajectory table with quick narrative slides; open with English words of Tupi origin; expand UnB-based history and Anchieta reading; use Kian’s dictionary and actual cited source images for Portuguese words; show a peanut warning before opening paçoca. Leave the next author review concrete and ready.

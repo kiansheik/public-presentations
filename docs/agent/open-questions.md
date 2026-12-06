@@ -2,16 +2,16 @@
 
 ## December 2026 presentations
 
-Claire's direct emails and the user's supplied planning synthesis are reconciled in [CONFIRMED_BRIEF.md](../../notes/december-2026/CONFIRMED_BRIEF.md). Claire's 9:30 start and 45-minute talk are established; the supplied 17:30 Beinecke end time controls this plan. Full four-deck DOM checks now pass. See the [current handoff](session-handoffs/2026-12-03-organizer-brief-alignment.md).
+Claire's direct emails and the user's supplied planning synthesis are reconciled in [CONFIRMED_BRIEF.md](../../notes/december-2026/CONFIRMED_BRIEF.md). Claire's 9:30 start and 45-minute talk are established; the supplied 17:30 Beinecke end time controls this plan. The earlier four-deck DOM pass used a print route unavailable in the current dev server; it is not reliable geometry evidence. The corrected visible-slide check has been run for the current Portuguese deck only. See the [current handoff](session-handoffs/2026-12-03-organizer-brief-alignment.md).
 
 Remaining author/organizer decisions:
 
 - Direct visual review and an aloud rehearsal, especially source reading and student-response time. Modeled routes are not measured delivery times.
 - Lisa's spoken language, entry cue and sharing with Anna. A 12-minute prepared selection is a target, not a confirmed slot.
-- Portuguese: author review of the December 6 narrative and actual aloud pacing. The personal story has been supplied; no CELPE-Bras anecdote or video is needed for this version. Confirm ingredients and peanut-allergy precautions before opening the paçoca.
+- Portuguese: author review of the December 6 visual/reveal revision and actual aloud pacing, especially the three Anchieta pages and twelve-step photo opening. The personal story has been supplied; no CELPE-Bras anecdote or video is needed for this version. Confirm ingredients and peanut-allergy precautions before opening the paçoca.
 - USP oral duration. Preserve the submitted November 14 manuscript's scope; incorporate only actual later Yale feedback.
 - Exact Beinecke Copia identity/contents and remaining linguistic/source decisions, including physical folio collation for the Anchieta passage. The digital quotation locator is checked; it is not a new physical-copy verification.
-- Replacement of tracked generated PDFs/notes/QA once requested. They remain December 1 snapshots; current Portuguese temporary exports are in `/tmp/portuguese-review-20261206/`; other December 3 review exports are in `/tmp/december-2026-brief-review/`.
+- Replacement of tracked generated PDFs/notes/QA once requested. They remain December 1 snapshots; current Portuguese temporary exports are in `/tmp/portuguese-visual-review-20261206/`; other December 3 review exports are in `/tmp/december-2026-brief-review/`.
 
 The November 14 qualification manuscript and UnB reuse base were confirmed by the author. [REVIEW.md](../../REVIEW.md) consolidates decisions; the qualification preparation guide retains evidence-based answers without treating computation as historical adjudication.
 

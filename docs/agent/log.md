@@ -232,3 +232,11 @@
 - Portuguese build, all route checks, 31-slide DOM/image/markup checks, temporary PDF/notes export and rendered visual inspection passed. Fixed two image-path errors caught by the first DOM pass and enlarged the paçoca source after visual review. No Playwright screenshots of slides; requested source-detail screenshots only.
 - Current guide models 34:30 speech/reading plus transitions and free time within 50 min; timing is not a human rehearsal. Preview remains http://localhost:3040/. Temporary exports: `/tmp/portuguese-review-20261206/`.
 - Updated source/brief/decision/verification/wiki docs and [new handoff](session-handoffs/2026-12-06-portuguese-personal-story.md). Other deck sources, sibling repos and tracked generated deliverables unchanged. No merge, deployment or organizer communication.
+
+## 2026-12-06 · Portuguese photographs, staged reveals and full-page reading
+
+- Reworked only Portuguese to 30 slides: consolidated biography, eight attributed real photographs, actual public Go/Tupinizando captures, sequential English/Portuguese cards and etymology reveals. Added quarar and requested place names from audited dictionary entries.
+- Expanded Anchieta to three readings from two complete pages, with hidden modern paraphrases and spelling/Latin/Tupi keys. Added accessible enlargement and tested keyboard/Esc/focus behavior. Peanut warning moved to 26.
+- Fixed the layout checker: current Slidev dev mode does not serve `/print`, so previous hidden-node geometry passes were not reliable. It now visits real numbered slides and rejects zero-sized canvases. Portuguese passed all 30; other decks were not rerun in this scope.
+- Build, all 12 route models, click/zoom regression checks, temporary PDF/notes and PDF-render review passed. Corrected a clipped source caption and focus-related shortcut failure. No Playwright screenshots of slides; requested public source captures only.
+- Modeled route: 40:25 content/reading, 2:00 transitions, 7:35 free in 50 minutes. This is not human rehearsal. Updated source/guide/wiki/verification and [new handoff](session-handoffs/2026-12-06-portuguese-visual-reveals.md); local preview 3040. Other deck sources and tracked generated artifacts unchanged; no merge/deploy/messages.

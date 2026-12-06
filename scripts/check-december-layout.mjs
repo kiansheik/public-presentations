@@ -26,24 +26,32 @@ try {
       if (!ready) throw new Error(`No local server for ${deck.slug}`)
       const errors = []
       page.on('pageerror', error => { if (!error.message.includes('Wake Lock permission request denied')) errors.push(error.message) })
-      await page.goto(`http://localhost:${port}/print?print=true`, { waitUntil: 'networkidle' })
-      await page.locator('[data-slidev-no]').first().waitFor({ timeout: 30000 })
-      await page.evaluate(() => document.fonts.ready)
-      await page.evaluate(() => Promise.all([...document.images].map(image => image.decode().catch(() => {}))))
-      const slides = await page.evaluate(() => [...document.querySelectorAll('[data-slidev-no]')].map(slide => {
-        const box = slide.getBoundingClientRect()
-        const overflow = []
-        for (const el of slide.querySelectorAll('h1,h2,h3,p,li,table,pre,img,figcaption,blockquote,.process,.example')) {
-          const b = el.getBoundingClientRect()
-          if (!b.width || !b.height) continue
-          if (b.right > box.right + 1 || b.bottom > box.bottom - 25 || b.left < box.left - 1 || b.top < box.top - 1)
-            overflow.push({ element: el.tagName, text: el.textContent?.trim().slice(0, 90), x: Math.round(b.x-box.x), y: Math.round(b.y-box.y), w: Math.round(b.width), h: Math.round(b.height) })
-        }
-        return { slide: Number(slide.getAttribute('data-slidev-no')), title: slide.querySelector('h1')?.textContent, overflow,
-          brokenImages: [...slide.querySelectorAll('img')].filter(im => !im.complete || !im.naturalWidth).map(im => im.getAttribute('src')),
-          rawMarkupBlocks: [...slide.querySelectorAll('pre')].filter(el => /<(div|p|SharedImage|EvidenceExample)\b/.test(el.textContent)).length,
-          text: slide.innerText }
-      }))
+      // Current Slidev dev mode has no /print route. Visit each real slide at
+      // its final reveal state; hidden zero-sized nodes cannot establish fit.
+      const slides = []
+      for (let n = 1; n <= parsed.slides.length; n++) {
+        await page.goto(`http://localhost:${port}/${n}?clicks=999`, { waitUntil: 'networkidle' })
+        const current = page.locator(`[data-slidev-no="${n}"]`)
+        await current.waitFor({ state: 'visible', timeout: 30000 })
+        await page.evaluate(() => document.fonts.ready)
+        await current.locator('img').evaluateAll(images => Promise.all(images.map(image => image.decode().catch(() => {}))))
+        const result = await current.evaluate(slide => {
+          const box = slide.getBoundingClientRect()
+          if (box.width < 100 || box.height < 100) throw new Error('Slide has no measurable canvas')
+          const overflow = []
+          for (const el of slide.querySelectorAll('h1,h2,h3,p,li,table,pre,img,figcaption,blockquote,.process,.example')) {
+            const b = el.getBoundingClientRect()
+            if (!b.width || !b.height) continue
+            if (b.right > box.right + 1 || b.bottom > box.bottom - 25 || b.left < box.left - 1 || b.top < box.top - 1)
+              overflow.push({ element: el.tagName, text: el.textContent?.trim().slice(0, 90), x: Math.round(b.x-box.x), y: Math.round(b.y-box.y), w: Math.round(b.width), h: Math.round(b.height) })
+          }
+          return { slide: Number(slide.getAttribute('data-slidev-no')), title: slide.querySelector('h1')?.textContent, overflow,
+            brokenImages: [...slide.querySelectorAll('img')].filter(im => !im.complete || !im.naturalWidth).map(im => im.getAttribute('src')),
+            rawMarkupBlocks: [...slide.querySelectorAll('pre')].filter(el => /<(div|p|SharedImage|EvidenceExample)\b/.test(el.textContent)).length,
+            text: slide.innerText }
+        })
+        slides.push(result)
+      }
       if (slides.length !== parsed.slides.length || errors.length) throw new Error(`${deck.slug}: rendered ${slides.length}/${parsed.slides.length} slides; ${errors.join('; ')}`)
       results.push({ slug: deck.slug, slides })
       console.log(`${deck.slug}: ${slides.length} slides, ${slides.filter(s=>s.overflow.length).length} with geometry flags, ${slides.reduce((n,s)=>n+s.brokenImages.length+s.rawMarkupBlocks,0)} asset/markup failures`)

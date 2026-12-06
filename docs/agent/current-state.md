@@ -2,7 +2,15 @@
 
 Last updated: 2026-12-06
 
-## December 6 Portuguese revision (current source state)
+## December 6 Portuguese visual/reveal revision (current source state)
+
+Only the Portuguese deck changed: **30 slides / 30 notes**, with real photo cards and staged reveals, a connected visual biography, the actual Go specification, and three full-page Anchieta readings whose modern Portuguese starts hidden. Added quarar and the requested place names; peanut warning now slide 26. The complete source page can be enlarged and closed with Esc without losing the reveal position.
+
+Start with [the current handoff](session-handoffs/2026-12-06-portuguese-visual-reveals.md) and [presenter guide](../../notes/december-2026/portuguese-presenter.md). The route models **40:25 content/reading + 2:00 transitions + 7:35 free** within 50 minutes, including 9:30 for Anchieta. Local review: **http://localhost:3040/**; temporary PDF/notes/pages: `/tmp/portuguese-visual-review-20261206/`. Other sources remain 32/17/29; total 108.
+
+Build, route integrity and real keyboard/zoom checks pass. The corrected DOM check visits each visible slide and reports no geometry/image/markup flags. **Earlier DOM results used an unavailable dev `/print` route and hidden zero-sized nodes; they cannot establish fit.** The corrected check was run for Portuguese only. PDF render inspection caught and fixed a clipped caption; source content and Latin/Portuguese/Tupi distinctions received focused reviews. No Playwright screenshots of slides, generated-deliverable edits, merge, deployment or organizer messages.
+
+## December 6 Portuguese personal-story revision (preceding version)
 
 Only the Portuguese deck has been revised again, to **31 slides / 31 notes**. The author supplied his full personal story and rejected audience-visible editorial footnotes and programmed group activities. The deck opens with six English words with Tupi roots, follows the trajectory in short slides, reuses UnB history, reads Anchieta’s opening pages, and explains socar/pocar/pipoca/paçoca/pamonha through the author’s dictionary and cited source images. Slide 27 warns about peanuts before any package is opened. Sources and presenter detail remain in comments; actual image captions remain visible.
 
