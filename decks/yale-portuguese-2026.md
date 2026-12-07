@@ -1,7 +1,8 @@
 ---
 theme: default
 title: Oficina de tupi antigo
-info: Oficina introdutória de tupi antigo, Yale, 7 de dezembro de 2026. Palavras, formas e textos para estudantes de português.
+info: Oficina introdutória de tupi antigo, Yale, 8 de dezembro de 2026.
+  Palavras, formas e textos para estudantes de português.
 layout: default
 defaults:
   class: dec26 pt26
@@ -16,11 +17,12 @@ fonts:
 drawings:
   persist: false
 transition: none
+preloadImages: false
 ---
 
 <div class="editorial-cover">
 <div class="cover-copy">
-<p class="kicker">Yale · Português 1300<br>7 de dezembro de 2026</p>
+<p class="kicker">Yale · Português 1300<br>8 de dezembro de 2026</p>
 
 # Oficina de<br>tupi antigo
 

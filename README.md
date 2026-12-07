@@ -92,7 +92,7 @@ npm run export:anchieta:pdf
 - `decks/components/` — componentes Vue disponíveis para decks dentro de `decks/`
 - `decks/styles/index.css` — entrada global de CSS para decks dentro de `decks/`
 - `scripts/build-all.mjs` — build multi-deck para GitHub Pages
-- `.github/workflows/deploy.yml` — deploy de `dist` via GitHub Actions
+- `.github/workflows/deploy.yml` — verificação de build; publicação pela branch `gh-pages`
 - `components/` — componentes Vue dos decks antigos na raiz
 - `styles/oficina-unb.css` — estilo fiel ao visual do Google Slides original
 - `styles/custom.css` — estilo dos decks iniciais de rascunho
@@ -152,3 +152,26 @@ Se ajustar esse deck, prefira mudar as classes/variáveis em `styles/oficina-unb
 6. Adicione o deck ao array `decks` em `scripts/build-all.mjs`.
 7. Adicione scripts `dev:<slug>` e `export:<slug>:pdf` em `package.json` se forem úteis.
 8. Rode `npm run build` antes de publicar.
+
+## Publicação testada para sala de aula
+
+O build usa rotas com `#` para abrir e recarregar slides diretamente no GitHub Pages. Para publicar apenas a oficina de português e as duas apresentações já públicas, sem incluir os outros rascunhos de dezembro:
+
+```sh
+DECEMBER_OUTPUT_DIR=/tmp/portuguese-release node scripts/december-2026.mjs pdf yale-portuguese-2026
+SLIDEV_DECKS=yale-portuguese-2026,oficina-unb,enapol-2026-executable-grammar \
+SLIDEV_PORTUGUESE_PDF=/tmp/portuguese-release/yale-portuguese-2026.pdf npm run build
+```
+
+O PDF é copiado para `yale-portuguese-2026/oficina-tupi-antigo.pdf`; a página inicial e a tela anterior à inicialização do aplicativo oferecem esse plano de reserva. Os exports antigos em `deliverables/` não são usados nessa publicação.
+
+Servir `dist` sob `/public-presentations/` em um servidor estático, sem redirecionamento de SPA. Instalar Firefox e WebKit de teste com `node node_modules/playwright-core/cli.js install firefox webkit` (ou usar `PLAYWRIGHT_BROWSERS_PATH` para um diretório temporário). A matriz usa também o Chrome instalado:
+
+```sh
+PUBLISHED_DECK_URL=http://127.0.0.1:4177/public-presentations/yale-portuguese-2026/ node scripts/check-published-portuguese.mjs
+PUBLISHED_DECK_URL=http://127.0.0.1:4177/public-presentations/yale-portuguese-2026/ node scripts/check-portuguese-video.mjs
+```
+
+A matriz verifica todos os slides em perfis de navegador, fontes bloqueadas, modo escuro, alto contraste e telas diferentes, além de revelações, recarga e áudio. Repetir os testes sobre o URL público após a publicação. Um alvo de compilação antigo não significa que todas as versões antigas foram executadas; registrar versões efetivamente testadas no handoff.
+
+No slide 33, **Preparar vídeo** permite colar o link pessoal no computador da sala. Ele fica somente na aba (`sessionStorage`), não no endereço, no build público ou no PDF. O arquivo local ignorado continua disponível para desenvolvimento.

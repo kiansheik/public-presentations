@@ -260,3 +260,9 @@
 - Located the matching *Tupi Potiguara Kuapa* chapter page after confirming the shorter presentation lacked the QR. Decoded the book page 35 QR and downloaded its actual `Capítulo 4.mp3` unchanged.
 - Added the local 1:53 recording and manual controls on Portuguese slide 28, with pause on leaving and original-source link. Notes preserve timing with an optional short excerpt.
 - Build, modeled routes and actual offline-request-blocked browser playback/seek/navigation checks pass. Source hashes and verification are in the [handoff](session-handoffs/2026-12-06-portuguese-tore-audio.md). Other decks, tracked generated files and private-video configuration unchanged; no merge/deploy/messages.
+
+## 2026-12-06 · Portuguese publication preparation
+
+- Author authorized Pages publication and confirmed 8 December cover. Added font swap/fallback coverage, conservative compilation targets, static hash routes and corrected invalid image preloads.
+- Added fresh PDF/no-JS backup and session-only setup for the personal video on classroom computers; fixed bulk-export privacy.
+- All 33 slides pass text/layout/image checks in nine profiles; Chrome playback and private-video lifecycle pass. Firefox/WebKit playback remains unconfirmed. Updated guide/wiki and [publication handoff](session-handoffs/2026-12-06-portuguese-pages-publication.md); deployment evidence follows there.

@@ -18,7 +18,7 @@ for (const deck of targets) {
     continue
   }
   const args = mode === 'build'
-    ? ['build', deck.file, '--out', resolve('dist', deck.slug), '--base', `/${process.env.DECEMBER_BASE || 'public-presentations'}/${deck.slug}/`]
+    ? ['build', deck.file, '--out', resolve('dist', deck.slug), '--base', `/${process.env.DECEMBER_BASE || 'public-presentations'}/${deck.slug}/`, '--router-mode', 'hash']
     : ['export', deck.file, '--format', 'pdf', '--output', `${out}/${deck.slug}.pdf`, '--timeout', '120000', '--wait', '1500']
   const result = spawnSync(resolve('node_modules/.bin/slidev'), args, { stdio: 'inherit' })
   if (result.error || result.status) throw result.error || new Error(`Slidev failed for ${deck.slug}: ${result.status}`)

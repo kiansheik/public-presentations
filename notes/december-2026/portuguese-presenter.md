@@ -1,10 +1,10 @@
 # Oficina de tupi antigo · roteiro do apresentador
 
-Revisão de 6 de dezembro de 2026: **32 slides + 1 bônus opcional**, para as três turmas de Português 1300 de **50 minutos em 7 de dezembro: 9h25 e 10h30 com Kevin; 14h35 com Adriana**. A oficina passa da trajetória pessoal às palavras, formas e fontes. A conversa é livre; reconhecer palavras ou tentar uma leitura é um convite, sem exercícios ou rodadas obrigatórias.
+Revisão de 6 de dezembro de 2026: **32 slides + 1 bônus opcional**, com capa de **8 de dezembro de 2026**, data confirmada pelo autor para a publicação. O roteiro conserva as **aulas de 50 minutos** do brief. Os horários das três turmas eram referentes a 7 de dezembro; a correção da capa não confirma uma remarcação desses horários. A oficina passa da trajetória pessoal às palavras, formas e fontes. A conversa é livre; reconhecer palavras ou tentar uma leitura é um convite, sem exercícios ou rodadas obrigatórias.
 
 ## Abrir e conduzir
 
-[Apresentação](http://localhost:3040/) · [Notas](http://localhost:3040/presenter/) · [Visão geral](http://localhost:3040/overview/).
+[Apresentação pública](https://kiansheik.io/public-presentations/yale-portuguese-2026/) · [PDF para baixar](https://kiansheik.io/public-presentations/yale-portuguese-2026/oficina-tupi-antigo.pdf) · [Preview local](http://localhost:3040/). No site publicado, links de slides usam `#/28`, por exemplo; no preview local, usam `/28`.
 
 - **Seta direita / espaço:** próxima revelação; depois da última, próximo slide. Seta esquerda volta uma revelação.
 - **Slides 1–10:** introdução pessoal de **7:40**. Ao chegar perto de oito minutos, passar às palavras inglesas. O relato abre a oficina; não deve consumir o tempo de língua e leitura.
@@ -69,7 +69,7 @@ Abrir somente se houver tempo na conversa final. Contar brevemente como começou
 
 A conversão para a história oral fica nas notas: **9 alqueires mineiros = 435.600 m² = 43,56 ha ≈ 108 acres**, usando o alqueire de 48.400 m² informado pelo autor. Não é uma medição independente do sítio.
 
-O vídeo pessoal funciona no preview local pelo arquivo ignorado `decks/.env.local`, com `VITE_WORKSHOP_VIDEO_ID` definido para o identificador do vídeo fornecido pelo autor. Não copiar esse valor para fontes, notas, links públicos ou commits. Em outro computador, configurar localmente a partir da mensagem do autor; o build público e o modo de impressão não incluem o link. Clicar em **Assistir à conversa**, depois no play do YouTube. **Abrir no YouTube** é a alternativa. Sair do slide interrompe o player. Verificar internet e áudio antes da aula; a reprodução real não foi confirmada pelo navegador automatizado.
+O vídeo pessoal funciona no preview local pelo arquivo ignorado `decks/.env.local`, com `VITE_WORKSHOP_VIDEO_ID` definido para o identificador do vídeo fornecido pelo autor. Não copiar esse valor para fontes, notas, links públicos ou commits. No computador da sala, abrir o slide 33 no site publicado, clicar em **Preparar vídeo**, colar o link da mensagem pessoal do autor e clicar em **Usar vídeo**. O endereço fica somente na aba (`sessionStorage`); não entra no URL público nem no PDF. Uma aba nova precisa ser preparada novamente. O build público não contém esse identificador. Clicar em **Assistir à conversa**, depois no play do YouTube. **Abrir no YouTube** é a alternativa. Sair do slide interrompe o player. Verificar internet e áudio antes da aula; a reprodução real não foi confirmada pelo navegador automatizado.
 
 ## Consulta e preparação técnica
 
@@ -78,3 +78,5 @@ O vídeo pessoal funciona no preview local pelo arquivo ignorado `decks/.env.loc
 Para iniciar: `npm run dev:yale-portuguese-2026 -- --port 3040`. Conferir o endereço real **3040**; uma instância antiga pode manter o inventário de imagens em cache. Se arquivos novos não aparecerem, reiniciar essa instância e verificar novamente. Antes da aula, conferir revelações, ampliação/Esc e as imagens nas posições finais. Um PDF convencional mostra os estados finais; Slidev preserva a descoberta por cliques.
 
 Nesta revisão, o servidor 3040 foi reiniciado e a verificação dos 32 slides passou com solicitações externas bloqueadas: nenhuma imagem quebrada ou não local. Os testes reais de cliques passaram, incluindo a ampliação das duas capturas do conjugador. Isso não substitui o ensaio oral. Exportações temporárias: `/tmp/portuguese-workshop-review-20261206/`. Os PDFs rastreados de 1 de dezembro continuam antigos. Ver o [handoff desta oficina](../../docs/agent/session-handoffs/2026-12-06-portuguese-workshop.md) para o registro completo.
+
+A publicação inclui um PDF novo de 33 páginas com fontes incorporadas. Baixar antes da aula: ele funciona sem internet e preserva os estados finais, mas não reproduz as revelações nem o áudio/vídeo. Mesmo sem JavaScript, a página inicial da oficina oferece o PDF. Ver o [handoff de publicação](../../docs/agent/session-handoffs/2026-12-06-portuguese-pages-publication.md) para a matriz de navegadores e os limites dos testes.

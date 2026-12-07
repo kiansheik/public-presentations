@@ -2,7 +2,15 @@
 
 Last updated: 2026-12-06
 
-## December 6 Toré QR audio (current source state)
+## December 6 Portuguese Pages publication
+
+The author authorized publishing the Portuguese workshop and confirmed **8 December 2026** for its cover. The release has **33 slides / 33 notes**, preserving the 50/45-minute modeled routes. It includes only Portuguese plus the previously public UnB/ENAPOL decks; the other December drafts remain unpublished.
+
+Prepared fixes: immediate system-font fallback (`font-display: swap` on all Charis faces), conservative compilation targets, hash routes for static-host reloads, removal of invalid logical-image preloads, and a fresh 33-page PDF offered even when JavaScript cannot start. The personal video can be configured in one classroom tab via **Preparar vídeo**, without publishing its address. Bulk PDF exports now omit personal-video links correctly.
+
+Static production verification: all 33 slides render without text/geometry/image flags across nine Chrome/Chromium/Firefox/WebKit profiles, including blocked fonts, dark mode, high contrast and phone/projector dimensions. Chrome playback passes; automated Firefox/WebKit playback remains unconfirmed. The PDF fallback and public-video session lifecycle pass. See the [publication handoff](session-handoffs/2026-12-06-portuguese-pages-publication.md) for deployment status, commands, exact versions and limits. Earlier no-deployment and dev-only-video statements below describe preceding states.
+
+## December 6 Toré QR audio (preceding source state)
 
 Portuguese remains **33 slides / 33 notes**. Slide **28** now plays the actual chapter recording resolved from the QR on *Tupi Potiguara Kuapa*, PDF page 35. The unchanged MP3 is local: **1:53**, with manual native controls, seeking, pause on leaving and an original-source fallback link. Build and audio playback checks pass with external requests blocked. Existing routes are unchanged; notes allow a short excerpt within the 0:50 allocation. [Audio handoff](session-handoffs/2026-12-06-portuguese-tore-audio.md) · **http://localhost:3040/28**.
 

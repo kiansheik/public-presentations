@@ -8,7 +8,7 @@ Remaining author/organizer decisions:
 
 - Direct visual review and an aloud rehearsal, especially source reading and student-response time. Modeled routes are not measured delivery times.
 - Lisa's spoken language, entry cue and sharing with Anna. A 12-minute prepared selection is a target, not a confirmed slot.
-- Portuguese: author review of the workshop sequence and actual aloud pacing: keep the personal opening within 5–10 minutes, read the full indicative table, and protect the final discussion time. The personal story has been supplied; no CELPE-Bras anecdote is needed. The optional personal-video bonus is now slide 33; test actual playback and room audio before class. Its address remains local, not in public Git. Confirm ingredients and peanut-allergy precautions before opening the paçoca.
+- Portuguese: author review of the workshop sequence and actual aloud pacing: keep the personal opening within 5–10 minutes, read the full indicative table, and protect the final discussion time. The personal story has been supplied; no CELPE-Bras anecdote is needed. The optional personal-video bonus is now slide 33; test actual playback and room audio before class. Its address stays out of public Git; prepare it in the classroom tab through **Preparar vídeo**. The author confirmed **8 December 2026** for the published cover; this does not independently reschedule the earlier class times. Confirm ingredients and peanut-allergy precautions before opening the paçoca.
 - USP oral duration. Preserve the submitted November 14 manuscript's scope; incorporate only actual later Yale feedback.
 - Exact Beinecke Copia identity/contents and remaining linguistic/source decisions, including physical folio collation for the Anchieta passage. The digital quotation locator is checked; it is not a new physical-copy verification.
 - Replacement of tracked generated PDFs/notes/QA once requested. They remain December 1 snapshots; current Portuguese temporary exports are in `/tmp/portuguese-workshop-review-20261206/`; other December 3 review exports are in `/tmp/december-2026-brief-review/`.
@@ -17,7 +17,7 @@ The November 14 qualification manuscript and UnB reuse base were confirmed by th
 
 ## Earlier repository questions
 
-- Confirm whether `public-presentations` is the final GitHub repository name. `scripts/build-all.mjs` uses that as the local fallback base path and `GITHUB_REPOSITORY` in Actions.
+- GitHub Pages is configured for the `gh-pages` branch root of `kiansheik/public-presentations`; HTTPS public host is being verified as part of publication.
 - Confirm whether a tracked source-level `index.html` is wanted. The deployed landing page is currently generated as `dist/index.html`.
-- The active manifest now contains six decks. Confirm the publication scope before a future deployment; the December task requests branch commits/pushes, not publication.
+- Publication is now explicitly authorized for Portuguese. Preserve the existing UnB and ENAPOL decks; the other three December drafts remain outside the published selection. No merge or organizer messages are authorized.
 - Decide whether `@slidev/theme-default` should remain installed as an optional fallback theme or be removed in a later dependency cleanup.

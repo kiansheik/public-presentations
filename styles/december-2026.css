@@ -1,6 +1,8 @@
-@font-face{font-family:Charis;src:url('../public/assets/december-2026/fonts/CharisSIL-Regular.ttf')}
-@font-face{font-family:Charis;src:url('../public/assets/december-2026/fonts/CharisSIL-Bold.ttf');font-weight:700}
-@font-face{font-family:Charis;src:url('../public/assets/december-2026/fonts/CharisSIL-Italic.ttf');font-style:italic}
+/* Show readable system text immediately, even when a school blocks fonts. */
+@font-face{font-family:Charis;src:url('../public/assets/december-2026/fonts/CharisSIL-Regular.ttf') format('truetype');font-display:swap;font-weight:400;font-style:normal}
+@font-face{font-family:Charis;src:url('../public/assets/december-2026/fonts/CharisSIL-Bold.ttf') format('truetype');font-display:swap;font-weight:700;font-style:normal}
+@font-face{font-family:Charis;src:url('../public/assets/december-2026/fonts/CharisSIL-Italic.ttf') format('truetype');font-display:swap;font-weight:400;font-style:italic}
+@font-face{font-family:Charis;src:url('../public/assets/december-2026/fonts/CharisSIL-BoldItalic.ttf') format('truetype');font-display:swap;font-weight:700;font-style:italic}
 .slidev-layout.dec26{background:#37474f;color:#e1e5e5;font-family:Charis,Georgia,serif;padding:48px 64px 54px;font-size:27px;line-height:1.34;border-top:5px solid #dcc06a}
 .dec26 h1,.dec26 h2,.dec26 h3{font-family:Charis,Georgia,serif;font-weight:700;color:#f5f5f5;line-height:1.13}
 .dec26 h1{font-size:43px;margin:0 0 28px;max-width:1060px}

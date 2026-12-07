@@ -26,9 +26,19 @@ try {
     requests++
     return route.fulfill({ contentType: 'text/html', body: '<p>Offline player test</p>' })
   })
-  const base = process.env.DECEMBER_PREVIEW_URL || 'http://localhost:3040'
-  await page.goto(`${base}/33`, { waitUntil: 'networkidle' })
+  const published = process.env.PUBLISHED_DECK_URL
+  const base = (published || process.env.DECEMBER_PREVIEW_URL || 'http://localhost:3040').replace(/\/$/, '')
+  const url = (n, query = '') => published ? `${base}/${query}#/${n}` : `${base}/${n}${query}`
+  await page.goto(url(33), { waitUntil: 'networkidle' })
   const slide = page.locator('[data-slidev-no="33"]')
+  if (published) {
+    await slide.getByRole('button', { name: 'Preparar vídeo', exact: true }).click()
+    await slide.getByLabel('Link do vídeo para esta sessão').fill(`https://youtube.com/shorts/${id}`)
+    await slide.getByRole('button', { name: 'Usar vídeo' }).click()
+    await page.reload({ waitUntil: 'networkidle' })
+    assert(await page.evaluate(() => !!sessionStorage.getItem('portuguese-workshop-video')))
+    assert(!page.url().includes(id), 'Personal ID must not enter the address bar')
+  }
   const button = slide.getByRole('button', { name: 'Assistir à conversa' })
   await button.waitFor()
   assert.equal(await slide.locator('iframe').count(), 0)
@@ -43,17 +53,24 @@ try {
   assert((await slide.getByRole('link', { name: 'Abrir no YouTube' }).getAttribute('href')).includes(id))
   await slide.locator('h1').click()
   await page.keyboard.press('ArrowLeft')
-  await page.waitForURL('**/32')
+  await page.waitForURL(url(32))
   await iframe.waitFor({ state: 'detached' })
   await page.keyboard.press('ArrowRight')
-  await page.waitForURL('**/33')
+  await page.waitForURL(url(33))
   await button.waitFor()
   assert.equal(await slide.locator('iframe').count(), 0)
   console.log('Local video opens on request, has a direct fallback, stops on leaving, and resets on return.')
-  await page.goto(`${base}/33?print=true`, { waitUntil: 'networkidle' })
+  await page.goto(url(33, '?print=true'), { waitUntil: 'networkidle' })
   await slide.locator('.pt-private-video-placeholder').waitFor()
   assert.equal(await slide.locator('.pt-private-video a, .pt-private-video iframe').count(), 0)
   console.log('Print mode excludes the personal recording link.')
+  if (published) {
+    const fresh = await browser.newPage()
+    await fresh.goto(url(33), { waitUntil: 'networkidle' })
+    await fresh.getByRole('button', { name: 'Preparar vídeo', exact: true }).waitFor()
+    assert.equal(await fresh.locator('.pt-private-video a').count(), 0, 'Personal ID leaked into a fresh session')
+    console.log('Published site accepts a private link for one tab, keeps it out of the URL, and exposes none in a fresh session.')
+  }
 } finally {
   await browser.close()
 }

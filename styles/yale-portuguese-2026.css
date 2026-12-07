@@ -141,6 +141,11 @@
 .slidev-layout.pt26 .pt-private-video button:focus-visible {outline:3px solid #f0d887; outline-offset:3px}
 .slidev-layout.pt26 .pt-private-video>a {display:inline-block; font-size:19px; margin-top:10px}
 .slidev-layout.pt26 .pt-private-video-placeholder {font-size:24px; text-align:center; color:#f0d887}
+.slidev-layout.pt26 .pt-video-setup {position:absolute; inset:155px auto auto 300px; width:600px; z-index:40; background:#f5f5f5; color:#263238; padding:28px; border:2px solid #dcc06a}
+.slidev-layout.pt26 .pt-video-setup label {display:block; font-size:27px; margin-bottom:18px}
+.slidev-layout.pt26 .pt-video-setup input {display:block; width:100%; background:white; color:#263238; border:1px solid #67767c; padding:12px; font-size:22px}
+.slidev-layout.pt26 .pt-video-setup p {font-size:20px}
+.slidev-layout.pt26 .pt-video-setup button {width:auto; height:auto; padding:8px 20px; font-size:23px; color:#263238; margin-right:16px}
 .slidev-layout.pt26 .pt-listening-prompts h2 {font-size:31px; margin:10px 0 25px; color:#dcc06a}
 .slidev-layout.pt26 .pt-listening-prompts li {font-size:29px; line-height:1.35; margin-bottom:23px}
 .slidev-layout.pt26 .pt-listening-prompts .takeaway {font-size:27px; margin-top:30px}
