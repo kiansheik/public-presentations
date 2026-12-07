@@ -1,5 +1,14 @@
 # Delivery verification
 
+## December 6 workshop revision — current
+
+Portuguese now has **32 slides / 32 notes**, title **Oficina de tupi antigo**. Build and all 12 route checks pass. `DECEMBER_PREVIEW_URL=http://localhost:3040` selected the actual running preview for layout and click checks. All 32 slides passed geometry/image/markup checks with external requests blocked: **zero broken images and zero external image URLs**. Report: `/tmp/portuguese-workshop-layout.json`. English reveals, all three reading panels and both full-entry/paradigm enlargements pass keyboard checks with no browser errors.
+
+The author was right about the broken images: inspecting the original running preview returned **six images without a src**. Files had already been downloaded. A stale module glob mapping in that long-running server was the cause; fresh test servers had concealed it. Verified PID 45363 belonged only to the Portuguese preview, stopped it gracefully and restarted port 3040. No remote hotlinks remain. The check helpers now support an existing preview URL so this gap is covered.
+
+A 32-page temporary PDF and extracted notes are in `/tmp/portuguese-workshop-review-20261206/`. PDFKit renders support visual review of the new cover, illustrated place names, author's map, full conjugation table and closing slides. No presentation screenshots were taken; the explicitly requested live dictionary screenshots preserve the complete six-row table and inline-entry context. Map metadata/history and the dictionary's pindaíba analysis received separate source checks. Timing 39:00 + transitions 2:00 + discussion 9:00 remains modeled, not an aloud rehearsal.
+
+
 
 ## December 6 Portuguese visual/reveal revision — current
 

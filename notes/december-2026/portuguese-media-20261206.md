@@ -61,3 +61,26 @@ The two files below, in the parent `public/assets/december-2026/portuguese/` fol
 | `tupinizando-channel.png` — 1100 × 440 | [Tupinizando's public YouTube channel](https://www.youtube.com/@tupinizando), channel artwork/profile credited to **Tupinizando** | The actual green channel banner, portrait within that banner, circular profile image, channel name/handle, description and navigation tabs. The capture waited until both banner and avatar images had loaded. Subscriber/video counts are incidental current interface content, not historical evidence. |
 
 The earlier Tupinizando capture included only the inner text header and missed the banner. This replacement captures the contiguous banner/header area directly from the live page. Source captures used Playwright through `/tmp/capture-portuguese-sources-improved.mjs`; no presentation-slide screenshot or image editing was involved. Both PNGs were opened locally after capture to check meaningful source content, loaded artwork and absence of cookie overlays.
+
+## Jundiaí and Pindamonhangaba vocabulary images
+
+Two additional photographs were downloaded locally and visually inspected on **6 December 2026**. These illustrate the fish and hook vocabulary; they are not evidence of either place-name's etymology or of the historical identity of its namers.
+
+| Local file in `portuguese/media/` | Identification and use | Credit and license | Exact source |
+| --- | --- | --- | --- |
+| `jundia.jpg` — 1280 × 660 | A live catfish in an aquarium, with barbels, fins and body visible. Its source identifies it as **Rhamdia quelen**; this is the source's identification, not a fresh zoological determination. Use as a jundiá example, without suggesting it was photographed in Jundiaí. | **Ictiologia Universidad Católica de Oriente**, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Rhamdia quelen (16335507449).jpg](https://commons.wikimedia.org/wiki/File:Rhamdia_quelen_(16335507449).jpg); [original photographer's Flickr record](https://www.flickr.com/photos/129734889@N05/16335507449/) |
+| `anzol-osso-lapa-do-santo.jpg` — 500 × 333 | Photograph of six archaeological **bone hooks from Lapa do Santo**, shown with a ruler. This is an actual object photograph, not a modern generic metal hook, drawing or 3D reconstruction. Prefer the caption **“Anzóis de osso — Lapa do Santo (MG)”**. | **MAE-USP / André Menezes Knauss**, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The personal credit is preserved exactly as listed in the Commons page and its source wikitext. | [Lapa do Santo - Anzois feitos em osso.tif](https://commons.wikimedia.org/wiki/File:Lapa_do_Santo_-_Anzois_feitos_em_osso.tif) |
+
+**Hook provenance limit:** the checked source establishes the archaeological site and material, but does not attribute these objects to Tupi speakers or to Pindamonhangaba. Use the site-specific caption. Do not relabel them “anzóis tupis”, “anzóis de Pindamonhangaba”, or a particular living people's traditional implement. A securely identified Tupi/Pindamonhangaba hook photograph was not located in this bounded search. The Lapa do Santo photograph is a documented Brazilian archaeological comparison, not a substitute claim of that missing attribution. No exact age for these pictured objects was inferred from dates attached to other hooks or 3D models.
+
+Alt text:
+
+- Jundiá: **“Jundiá identificado na fonte como Rhamdia quelen, visto de lado em um aquário, com os barbilhões visíveis.”**
+- Hooks: **“Seis anzóis arqueológicos de osso de Lapa do Santo, alinhados sobre tecido claro junto a uma régua.”**
+
+Downloaded without local image edits from the Commons-generated derivatives:
+
+- [Jundiá download](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Rhamdia_quelen_%2816335507449%29.jpg/1280px-Rhamdia_quelen_%2816335507449%29.jpg).
+- [Bone-hooks JPEG download](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lapa_do_Santo_-_Anzois_feitos_em_osso.tif/lossy-page1-500px-Lapa_do_Santo_-_Anzois_feitos_em_osso.tif.jpg). The source is a 698 × 465 TIFF; Commons supplied this browser-friendly JPEG thumbnail. Its lower resolution is suitable for a small card, not a large detailed enlargement. Retain the ruler and use `contain` if the card would otherwise cut off an object.
+
+The fish selection was compared visually with two other identified Commons photos; the aquarium photograph keeps the body unobscured and avoids the alternative showing a fish held in cloth. The hook's metadata was checked through Commons `imageinfo` and raw revision content because the web reader failed to open that TIFF's description page. The raw record specifies 2010 as the photograph date, `GLAM initiative` as source, and the `MAE-license` template; parsed license metadata specifies CC BY-SA 4.0 and museum/photographer attribution. Dimensions were verified with `sips`. This follow-up changed only the two new image files and this provenance note.

@@ -97,3 +97,37 @@
 .slidev-layout.pt26 .pt-pacoca-intro {display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:start; margin-top:35px}
 .slidev-layout.pt26 .pt-pacoca-source {margin:20px 0 0}
 .slidev-layout.pt26 .pt-pacoca-source img {width:100%; height:auto; max-height:100px; object-fit:contain; object-position:left center}
+
+/* Workshop sequence: full paradigms, author's map, illustrated place names. */
+.slidev-layout.pt26 .pt-reflection {font-size:31px; margin:28px 0}
+.slidev-layout.pt26 .pt-fields {font-size:26px; color:#dcc06a; margin:24px 0}
+.slidev-layout.pt26 .pt-author-map {display:grid; grid-template-columns:1.45fr .75fr; gap:38px; align-items:start}
+.slidev-layout.pt26 .pt-author-map .pt-source-open img {background:#f8f8f4; height:430px; max-height:430px}
+.slidev-layout.pt26 .pt-author-map .lead {font-size:30px; margin-top:0}
+.slidev-layout.pt26 .pt-author-map p {font-size:25px}
+.slidev-layout.pt26 .pt-conjugator-source {display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start}
+.slidev-layout.pt26 .pt-conjugator-source .pt-source-open img {height:460px; max-height:460px}
+.slidev-layout.pt26 .pt-conjugator-context p {font-size:26px; margin:0 0 16px}
+.slidev-layout.pt26 .pt-conjugator-context .pt-source-open img {height:375px; max-height:375px}
+.slidev-layout.pt26 .pt-place-photos {margin:0; gap:40px}
+.slidev-layout.pt26 .pt-place-photos>div {padding-top:14px}
+.slidev-layout.pt26 .pt-place-photos h2 {font-size:35px; margin:0 0 12px}
+.slidev-layout.pt26 .pt-place-photos figure {margin:0}
+.slidev-layout.pt26 .pt-place-photos img {width:100%; height:165px; max-height:165px; object-fit:contain; background:#f6f4ed}
+.slidev-layout.pt26 .pt-place-photos figcaption {font-size:12px; margin:6px 0 14px; min-height:33px}
+.slidev-layout.pt26 .pt-place-photos .pt-place-parts {font-size:28px; margin:14px 0}
+.slidev-layout.pt26 .pt-place-photos .pt-place-meaning {font-size:30px; margin:12px 0}
+.slidev-layout.pt26 .pt-pindaiba {font-size:27px; border-top:1px solid #87948f; padding-top:17px; margin-top:20px; color:#fff1c6}
+.slidev-layout.pt26 .pt-reading-list {display:grid; grid-template-columns:1fr 1fr; gap:64px; margin-top:38px}
+.slidev-layout.pt26 .pt-reading-list h2 {font-size:30px; color:#dcc06a; border-top:2px solid #dcc06a; padding-top:20px}
+.slidev-layout.pt26 .pt-reading-list p {font-size:27px; margin:25px 0}
+.slidev-layout.pt26 .pt-sharing-path {margin-top:38px}
+.slidev-layout.pt26 .pt-sharing-path>div {display:grid; grid-template-columns:1fr 1.2fr; gap:30px; border-top:1px solid #87948f; padding:18px 0}
+.slidev-layout.pt26 .pt-sharing-path h2 {font-size:30px; color:#dcc06a; margin:0}
+.slidev-layout.pt26 .pt-sharing-path p {font-size:27px; margin:0}
+.slidev-layout.pt26 .pt-open-ending {border-left:3px solid #dcc06a; padding-left:32px; padding-top:14px}
+.slidev-layout.pt26 .pt-open-ending h1 {font-size:47px; line-height:1.15; margin-bottom:30px}
+.slidev-layout.pt26 .pt-open-ending .lead {font-size:30px}
+.slidev-layout.pt26 .pt-open-ending>p {font-size:26px}
+.slidev-layout.pt26 .pt-contact {display:flex; justify-content:space-between; gap:30px; border-top:1px solid #87948f; margin-top:30px; padding-top:14px}
+.slidev-layout.pt26 .pt-contact p {font-size:26px; margin:0}

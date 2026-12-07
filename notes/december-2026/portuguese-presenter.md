@@ -1,78 +1,70 @@
-# Português 1300 · roteiro do apresentador
+# Oficina de tupi antigo · roteiro do apresentador
 
-Revisão visual e de revelações de 6 de dezembro de 2026. São **30 slides**, para as três turmas de **50 minutos em 7 de dezembro: 9h25 e 10h30 com Kevin; 14h35 com Adriana**. A última orientação do autor pede imagens, uma narrativa pessoal menos fragmentada, construção por cliques e mais tempo para ler Anchieta. Mantém a conversa espontânea; não restabelece exercícios em duplas ou rodadas obrigatórias.
+Revisão de 6 de dezembro de 2026: **32 slides**, para as três turmas de Português 1300 de **50 minutos em 7 de dezembro: 9h25 e 10h30 com Kevin; 14h35 com Adriana**. A oficina passa da trajetória pessoal às palavras, formas e fontes. A conversa é livre; reconhecer palavras ou tentar uma leitura é um convite, sem exercícios ou rodadas obrigatórias.
 
 ## Abrir e conduzir
 
 [Apresentação](http://localhost:3040/) · [Notas](http://localhost:3040/presenter/) · [Visão geral](http://localhost:3040/overview/).
 
 - **Seta direita / espaço:** próxima revelação; depois da última, próximo slide. Seta esquerda volta uma revelação.
-- **Slide 2:** seis fotografias. Um clique mostra a foto e a palavra inglesa; o seguinte revela o nome em português. São doze passos, no ritmo da conversa. A castanha está presa à parte inferior do caju fotografado.
-- **Slides 3–12:** a história aparece em blocos completos, com fotografias de São Paulo e da USP, o canal Tupinizando, a capa do método, a interface do dicionário e a especificação oficial de Go. As fotos de contexto e as capturas atuais não documentam os acontecimentos pessoais antigos.
-- **Slides 15–17:** o original abre sozinho. A metade direita fica vazia até o primeiro clique. **Ampliar página** abre a imagem em resolução maior; rolar para ler, **Esc** para voltar. O próximo toque na seta continua as revelações. A ampliação não avança a apresentação.
-- **Slides 18–24:** as bases, segmentações e sentidos aparecem aos poucos. Os topônimos não são apresentados como adivinhações por semelhança sonora.
-- **Slide 26:** aviso de amendoim. Deve aparecer antes de abrir a paçoca.
+- **Slides 1–10:** introdução pessoal de **7:40**. Ao chegar perto de oito minutos, passar às palavras inglesas. O relato abre a oficina; não deve consumir o tempo de língua e leitura.
+- **Slide 11:** seis fotografias, doze passos. Um clique mostra foto e inglês; o seguinte, português. Avançar conforme a conversa, sem exigir uma resposta para cada imagem.
+- **Slides 12–21:** palavras portuguesas, alimentos e lugares. **Socar 12 → paçoca 13 → aviso de amendoim 14**; só depois decidir sobre abrir a embalagem. Pocar 15, pipoca 16, pamonha 17, quarar 18 e topônimos 19–21.
+- **Slides 22–23:** mapa do autor e conjugador. **Ampliar página** abre a imagem inteira; **Esc** fecha sem avançar as revelações. Na tabela, manter as seis linhas visíveis.
+- **Slides 25–27:** o original de Anchieta aparece antes do apoio em português atual. Ampliar se necessário; deixar uma tentativa voluntária antes de revelar. Se ninguém quiser ler, Kian lê junto.
 
-Os comentários de cada slide guardam o relato, as fontes e a condução. Não ler tudo literalmente. Créditos de imagem são visíveis; instruções editoriais não são.
+Os comentários guardam fontes e detalhes: não é necessário lê-los literalmente. Todas as imagens usadas estão em arquivos locais; os links externos servem para continuar explorando.
 
 ## Ordem e ritmo
 
 | Bloco | Slides | Fala/leitura modelada |
 |---|---|---:|
-| Abertura e fotografias das palavras inglesas | 1–2 | 3:45 |
-| Minha trajetória até a pesquisa | 3–12 | 11:00 |
-| História e fontes | 13–14 | 2:30 |
-| Leitura compartilhada de Anchieta | 15–17 | 9:30 |
-| Socar, pocar, pipoca, quarar e topônimos | 18–24 | 7:50 |
-| Paçoca, aviso e pamonha | 25–27 | 3:20 |
-| Presente, pesquisa e fechamento | 28–30 | 2:30 |
-| **Total** | **30 slides** | **40:25** |
+| Introdução pessoal | 1–10 | 7:40 |
+| Palavras no inglês | 11 | 2:30 |
+| Português, alimentos e lugares | 12–21 | 10:20 |
+| Mapa do autor | 22 | 1:20 |
+| Indicativo afirmativo completo | 23 | 3:00 |
+| Cardim e a diversidade de línguas | 24 | 1:00 |
+| Leitura de Anchieta | 25–27 | 8:00 |
+| Toré, pesquisa, recursos e encerramento | 28–32 | 5:10 |
+| **Total** | **32 slides** | **39:00** |
 
-Com **2:00 de transições**, ficam **7:35 livres dentro dos 50 minutos**. A leitura em voz alta já está incluída nos 9:30 de Anchieta; a margem acolhe tentativas mais longas, comentários e eventual distribuição. Esses tempos são estimativas, não um ensaio humano medido.
+**39:00 de conteúdo + 2:00 de transições + 9:00 de conversa livre = 50:00.** As tentativas de leitura já cabem nos oito minutos de Anchieta. A conversa pode surgir durante a oficina: usar essa margem ao longo da aula, sem reservar perguntas apenas para o fim. Se a introdução se alongar dois minutos, restam sete de margem; voltar ao ritmo previsto nas palavras. São estimativas, não tempos de um ensaio humano medido.
 
-A alternativa de **45 minutos** omite o slide 14 (Cardim): 39:15 de conteúdo + 2:00 de transições + 3:45 de margem. Preserva todas as palavras pedidas, a trajetória, as três leituras e o aviso. As rotas ficam em `shared/december-2026/rehearsal-routes.json`.
+Na alternativa de **45 minutos**, omitir **24, Cardim**: **38:00 de conteúdo + 2:00 de transições + 5:00 livres**. Preservar a sequência da paçoca e do aviso, os dois “nós” e a passagem pelas três leituras. As duas rotas estão em `shared/december-2026/rehearsal-routes.json`.
 
-Simulações de preparação: se Anchieta consumir mais dois minutos, a rota de 50 ainda deixa 5:35 livres. Se a turma não quiser ler, Kian lê junto e controla os mesmos cliques. Se a internet cair, todas as imagens necessárias estão locais. Se o alimento não puder ser aberto, a palavra e sua fonte continuam funcionando. Um PDF convencional mostra os estados finais; a navegação Slidev é o modo para preservar a descoberta.
+## Pontos que precisam ficar claros
 
-## História pessoal
+**Trajetória, 1–10.** Línguas e vídeos → Tupinizando/CPB Tupi → convite ao Jaraguá → Navarro e aulas como ouvinte → interface do dicionário → Finbow e seleção → formação em Linguística. A comunidade visitada era **Mbya Guarani**. Navarro é autor do dicionário e do método; Kian construiu a interface e as ferramentas. O convite antecedeu a seleção. Kian tinha graduação em Ciência de Dados, embora não em Linguística. A tradução era a proposta inicial, não um produto completo anunciado. As imagens de cidade/campus e as capturas atuais não documentam aqueles encontros antigos.
 
-O relato segue: gosto por línguas, mudança para o Brasil, vídeos de português e palavras difíceis de explicar; Tupinizando e CPB Tupi; vídeos de tupi e convite de uma aluna da FFLCH; visita ao Jaraguá, autógrafo e aulas como ouvinte; dicionário pesquisável e conjugador; Finbow, seleção e formação em Linguística.
+**Palavras, 11–21.** A castanha de caju é a parte presa abaixo do caju fotografado. As palavras inglesas viajaram por outras línguas. Quarar **pode** vir de *kûara*, “sol”: conservar a hipótese. Em Paraná, distinguir *paranã*, “mar”, do uso posterior para rios nas línguas gerais. A nota consultada de Paraíba trata do Nordeste. **Pindaíba: pindá + ’yba, “haste de anzol / vara de pescar”**; não substituir por *aíba*, “ruim”. A explicação financeira vem da nota de Navarro. Os anzóis fotografados são de Lapa do Santo (MG), sem atribuição demonstrada aos tupis ou a Pindamonhangaba.
 
-Preservar na fala: a comunidade visitada era **Mbya Guarani**, não uma comunidade de tupi antigo; Navarro é o autor do dicionário/método, Kian construiu a interface; o convite antecedeu a seleção. Kian tinha graduação em Ciência de Dados, embora não em Letras/Linguística. As quantidades de candidatos e aprovados foram lembradas aproximadamente e continuam fora dos slides. A tradução foi a proposta inicial, não um produto completo anunciado. A confiança no conjugador é relato de experiência, não taxa de acerto medida.
+**Paçoca, 13–14.** Manter a embalagem fechada até o aviso **“Contém amendoim / Peanuts”**, slide 14. Conferir rótulo e demais advertências; combinar com o docente se é seguro abrir. Experimentar é opcional, sem pedir que alguém exponha uma condição publicamente. Se não for possível distribuir, a palavra e a fonte bastam.
 
-A capa do método é editorial, não o exemplar autografado. O canal e a especificação de Go foram capturados agora, não na época dos episódios. Nenhuma conversa privada foi reproduzida ou inventada.
+**Mapa, 22.** Apontar duas ou três regiões do mapa de Kian. São distribuições aproximadas do século XVI, não fronteiras rígidas; *Tapuia* é uma categoria histórica, não uma família linguística atual. Não identificar automaticamente o Jaraguá contemporâneo com essas variedades históricas.
 
-## Anchieta: deixar tentar antes de explicar
+**Conjugador, 23.** A tabela está dentro do verbete *nhe'eng*, “falar”, e mostra **indicativo afirmativo**, com Negar desmarcado. Percorrer as seis linhas: **ixé anhe'eng; oré oronhe'eng; îandé îanhe'eng; endé erenhe'eng; peẽ penhe'eng; a'e onhe'eng**. *Oré* exclui quem ouve; *îandé* inclui. O site reúne a terceira pessoa em uma linha, com a legenda `el@ = ele/ela/eles/elas/elus/isso`: não acrescentar uma linha de plural. É um exemplo intransitivo, não todos os paradigmas nem uma tabela intitulada “presente”. A confiança na ferramenta é experiência relatada, não taxa de precisão medida.
 
-São duas páginas completas do fac-símile de **1876 da obra de 1595**, reapresentadas em três momentos. Chamar de **português do século XVI / quinhentista**. A metade direita é uma paráfrase de apoio em português de hoje, não transcrição diplomática nem tradução publicada.
+## Anchieta, 25–27: ler conforme o interesse
 
-1. **Slide 15:** tentar o título; revelar seu apoio. Tentar o primeiro parágrafo; revelar a leitura, mantendo a continuação sobre **ç**. Por fim, distinguir português, latim e tupi: `lingoa/língua`, `ſerue/serve`; `vt = ut`, `&c. = et cetera`; `Açô, çatâ` como exemplos tupis.
-2. **Slide 16:** tentar os parágrafos sobre til e consoantes, revelando um por vez. `acabão/acabam`, `he/é`, `hũa/uma`, `q̃/que`. O til pode participar de abreviaturas portuguesas; nos exemplos tupis, Anchieta descreve uma pronúncia. Não uniformizar todos os sinais como substitutos de m/n.
-3. **Slide 17:** localizar a frase sobre uso e depois o contraste regional. Revelar a paráfrase, a comparação de formas e a chave de grafia/latim. A restrição do texto é o **verbo afirmativo**; não generalizar a perda da consoante a todos os contextos.
+Duas páginas completas do fac-símile de **1876 da obra de 1595**, em três momentos. O texto é português do século XVI; o apoio revelado é uma paráfrase didática atual, não transcrição diplomática ou tradução publicada.
 
-A fala pode começar com a pergunta sugerida pelo autor: “Quem aqui é bom de ler português em voz alta?” Uma tentativa voluntária basta; não é preciso corrigir cada hesitação. O ponto é descobrir como grafia, línguas citadas e terminologia gramatical se cruzam. O texto não é apenas uma lista de sons ausentes. `muta com liquida` é terminologia histórica, não “letra muda”.
+1. **25 · 3:00:** título e primeiro parágrafo, incluindo a continuação sobre **ç**. Distinguir português, latim e exemplos tupis. `ſ` é s longo; `zeura`, cedilha; `vt = ut`. *Muta com liquida* é terminologia histórica, não “letra muda”.
+2. **26 · 2:30:** til e consoantes; revelar um parágrafo por vez. `acabão/acabam`, `he/é`, `hũa/uma`, `q̃/que`. O til em abreviaturas portuguesas não tem automaticamente a mesma função dos sinais nos exemplos tupis.
+3. **27 · 2:30:** uso e contraste regional. As formas comparadas são de **verbos afirmativos**; não generalizar a perda de consoantes a qualquer contexto. `pro` é latim; `Apâb/Aiúr` são exemplos tupis.
 
-[Transcrições, colação e notas linguísticas](portuguese-anchieta-reading-20261206.md). [Procedência das imagens](portuguese-history-reading-20261206.md). A imagem ampliada funciona offline; não depender do problema conhecido de `page_number=1` no leitor do dicionário.
+Uma tentativa voluntária basta; não corrigir cada hesitação nem exigir a leitura inteira. A página completa fica disponível para quem se interessar. [Colação e notas linguísticas](portuguese-anchieta-reading-20261206.md).
 
-## Palavras, lugares e paçoca
+## Fechar e deixar caminhos abertos
 
-As formas normalizadas vêm de Navarro. Fotografias das fontes preservam as grafias históricas; a fonte que atesta *apasok* não imprime necessariamente o nome moderno *paçoca*. Para **quarar**, manter a incerteza do próprio dicionário: **pode vir de kûara, “sol”**. Em **Paraná**, distinguir *paranã*, “mar”, em tupi antigo, do uso para rios nas línguas gerais coloniais. **Paranã-mbuka** está registrado no comentário de Pernambuco. A nota consultada de Paraíba trata do Nordeste; não constitui atestação independente do Paraíba do Sul.
+**28–30:** apresentar *Toré Rorypaba* com autoria de Guyraakanga Potiguara; situar a pesquisa atual; apontar recursos conforme o interesse. O material do Toré é contemporâneo e não é resultado do programa. O slide 30 pode voltar durante as perguntas, sem ler uma bibliografia inteira.
 
-- [Inglês e rotas intermediárias](portuguese-english-loans-20261206.md).
-- [Socar, pocar e alimentos: verbetes e páginas](portuguese-lexical-audit-20261206.md).
-- [Quarar e topônimos](portuguese-toponyms-20261206.md).
-- [Fotografias, capturas, autores e licenças](portuguese-media-20261206.md).
-- [Folha de consulta](portuguese-activity-handout.md).
+**31–32:** ligar os encontros ao compartilhamento: vídeos → Jaraguá/Navarro; dicionário online → interesse de Finbow; aulas de tupi em inglês publicadas → contato de **Lisa Voigt sobre o Chorus Brasilicus** e esta visita. É o relato do autor, sem reconstruir mensagens privadas. Encerrar com **“Não espere que tudo esteja perfeito para compartilhar”**, abertura do trabalho no GitHub e **[Instagram @taco_chip](https://www.instagram.com/taco_chip/)**. O objetivo é que indígenas, pessoas interessadas e linguistas possam encontrar utilidade no trabalho. Deixar o restante para perguntas, ideias e conversa.
 
-Manter a embalagem fechada até o slide **26, “Contém amendoim / Peanuts”**. Conferir ingredientes/avisos e combinar com o docente se é seguro abrir. Experimentar é opcional; ninguém precisa expor uma condição publicamente.
+## Consulta e preparação técnica
 
-## Verificação e reinício
+[Folha de consulta](portuguese-activity-handout.md) · [Inglês](portuguese-english-loans-20261206.md) · [Palavras e alimentos](portuguese-lexical-audit-20261206.md) · [Topônimos](portuguese-toponyms-20261206.md) · [Mapa e pindaíba](portuguese-map-20261206.md) · [Tabela completa](portuguese-conjugation-20261206.md) · [Imagens e créditos](portuguese-media-20261206.md).
 
-```sh
-npm run dev:yale-portuguese-2026 -- --port 3040
-node scripts/check-portuguese-clicks.mjs
-node scripts/check-december-layout.mjs /tmp/portuguese-layout.json yale-portuguese-2026
-node scripts/check-december-rehearsal.mjs
-```
+Para iniciar: `npm run dev:yale-portuguese-2026 -- --port 3040`. Conferir o endereço real **3040**; uma instância antiga pode manter o inventário de imagens em cache. Se arquivos novos não aparecerem, reiniciar essa instância e verificar novamente. Antes da aula, conferir revelações, ampliação/Esc e as imagens nas posições finais. Um PDF convencional mostra os estados finais; Slidev preserva a descoberta por cliques.
 
-As verificações de cliques usam teclado e DOM, sem screenshots de slides. O verificador de layout agora visita cada slide real: a versão instalada de Slidev não habilita `/print` no servidor de desenvolvimento. Exportações temporárias desta revisão: `/tmp/portuguese-visual-review-20261206/`. Os PDFs rastreados de 1 de dezembro continuam antigos. As outras apresentações não foram editadas.
+Nesta revisão, o servidor 3040 foi reiniciado e a verificação dos 32 slides passou com solicitações externas bloqueadas: nenhuma imagem quebrada ou não local. Os testes reais de cliques passaram, incluindo a ampliação das duas capturas do conjugador. Isso não substitui o ensaio oral. Exportações temporárias: `/tmp/portuguese-workshop-review-20261206/`. Os PDFs rastreados de 1 de dezembro continuam antigos. Ver o [handoff desta oficina](../../docs/agent/session-handoffs/2026-12-06-portuguese-workshop.md) para o registro completo.

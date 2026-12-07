@@ -1,6 +1,6 @@
 # Yale and USP presentations · December 2026
 
-**6 December Portuguese visual revision:** [30 revised slides](decks/yale-portuguese-2026.md), with real photographs, staged reveals, a connected personal narrative, Go documentation, three full-page Anchieta readings, and dictionary-based words/toponyms. [Open the local preview](http://localhost:3040/) or read the [new handoff](docs/agent/session-handoffs/2026-12-06-portuguese-visual-reveals.md). The other three deck sources remain at the December 3 revision.
+**6 December Portuguese workshop revision:** [Oficina de tupi antigo — 32 slides](decks/yale-portuguese-2026.md). A 7:40 personal introduction leads into English/Portuguese words, the complete indicative table and historical Portuguese reading. The ending includes further reading, sharing work in progress and @taco_chip. [Open the verified local preview](http://localhost:3040/) or read the [current handoff](docs/agent/session-handoffs/2026-12-06-portuguese-workshop.md). The other three deck sources remain unchanged.
 
 **3 December brief alignment:** Claire’s direct emails and Kian’s supplied planning synthesis are incorporated in the [current delivery brief](notes/december-2026/CONFIRMED_BRIEF.md). The research talk is **9:30, 37 Hillhouse G-08, about 45 minutes plus discussion**. Chorus is a selectable source bank for a shared class with Anna, not a 75-minute lecture. The UnB source-led style remains. Start with the [latest handoff](docs/agent/session-handoffs/2026-12-03-organizer-brief-alignment.md); the [earlier assessment](notes/december-2026/ASSESSMENT-20261203.md) records the preceding stylistic pass.
 
@@ -12,7 +12,7 @@ The package includes four editable Slidev presentations, presenter guides, two c
 
 | Presentation | PDF snapshot (1 Dec; stale) | Revised editable source | Timing |
 |---|---|---|---|
-| Portuguese classes, 7 December | [Teaching deck](deliverables/december-2026/yale-portuguese-2026.pdf) | [Markdown](decks/yale-portuguese-2026.md) | 30 slides with staged reveals; 40:25 modeled content/reading, 2:00 transitions, 7:35 free within 50 min |
+| Portuguese classes, 7 December | [Teaching deck](deliverables/december-2026/yale-portuguese-2026.pdf) | [Markdown](decks/yale-portuguese-2026.md) | 32 slides; 39:00 modeled content, 2:00 transitions, 9:00 open discussion within 50 min |
 | Historical linguistics, 8 December | [Research deck](deliverables/december-2026/yale-historical-linguistics-2026.pdf) | [Markdown](decks/yale-historical-linguistics-2026.md) | 21 timed + references + 10 discussion backups; 42 min modeled delivery + 3 min reserve |
 | Multilingual Encounters, 8 December | [Chorus discussion](deliverables/december-2026/yale-chorus-2026.pdf) | [Markdown](decks/yale-chorus-2026.md) | 17 selectable source slides; prepare 12 min, with 10/15/25-min alternatives only if useful or invited |
 | USP qualification, 16 December | [Qualification deck](deliverables/december-2026/usp-qualification-2026.pdf) | [Markdown](decks/usp-qualification-2026.md) | 23 core + 6 supplements; 28:15 modeled including transitions; 20-min cut |
@@ -72,6 +72,9 @@ python3 scripts/december-demo.py
 node scripts/check-december-layout.mjs /tmp/december-layout.json
 # Portuguese only
 node scripts/check-december-layout.mjs /tmp/portuguese-layout.json yale-portuguese-2026
+
+# Check the actual preview too; a fresh temporary server cannot expose a stale asset map
+DECEMBER_PREVIEW_URL=http://localhost:3040 node scripts/check-december-layout.mjs /tmp/portuguese-preview.json yale-portuguese-2026
 
 # Portuguese keyboard reveals and source-page enlargement
 node scripts/check-portuguese-clicks.mjs

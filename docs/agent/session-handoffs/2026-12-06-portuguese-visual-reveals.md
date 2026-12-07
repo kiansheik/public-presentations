@@ -1,5 +1,7 @@
 # Handoff · Portuguese visual and reveal revision · 6 December 2026
 
+Superseded by [the workshop revision](2026-12-06-portuguese-workshop.md): 32 slides, revised order, complete conjugation table, author map and verified image repair in the actual preview. This document preserves the preceding pass.
+
 ## Goal
 
 Revise only the Portuguese presentation from the author's latest feedback: real/cute images of the six English loanword referents, deliberate click reveals, a coherent visual biography, an actual Go specification image, full-page Anchieta readings with delayed modern Portuguese, and quarar/toponyms. Preserve the UnB style, dictionary evidence, autobiographical voice, and peanut warning. The author will review again. Branch: `codex/yale-usp-presentations-20261201`; no merge, deployment or organizer messages.

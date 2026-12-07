@@ -75,3 +75,7 @@ The 31-slide Portuguese deck adds a scoped `.pt26` stylesheet and new assets und
 ## Portuguese visual/reveal revision, later on 6 December
 
 The current deck has **30 slides**. Added [media provenance](notes/december-2026/portuguese-media-20261206.md), [full-page Anchieta reading collation](notes/december-2026/portuguese-anchieta-reading-20261206.md) and [quarar/toponym audit](notes/december-2026/portuguese-toponyms-20261206.md). Eight real Commons photos and two current public source screenshots are bundled locally. `PortugueseSourcePage.vue` supplies accessible page enlargement while preserving whole-page thumbnails and delayed reading aids. No private messages or historical personal photographs were fabricated. Temporary exports now use `/tmp/portuguese-visual-review-20261206/`.
+
+## Portuguese workshop revision, final sequence on 6 December
+
+Current source: **Oficina de tupi antigo, 32 slides**. Reordered the biography, loanwords, paçoca warning, grammar and historical reading; added the author's [map/provenance](notes/december-2026/portuguese-map-20261206.md), complete [indicative-table captures](notes/december-2026/portuguese-conjugation-20261206.md), fish/hook photographs and a personal closing about sharing research. All images are local. The old running preview had stale `import.meta.glob` mappings and empty image URLs; restarting that verified server fixed it. The actual localhost3040 preview was then checked with external requests blocked, not merely a fresh QA server. Temporary exports: `/tmp/portuguese-workshop-review-20261206/`.

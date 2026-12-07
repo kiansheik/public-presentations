@@ -8,9 +8,9 @@ The four complete drafts use the November 14 manuscript, confirmed by the author
 
 | Item | Current usable treatment | Decision needed |
 |---|---|---|
-| Portuguese introduction | Full personal story supplied December 6 and organized into connected visual slides; no invented exam result | Author reviews narrative emphasis and delivery pace |
+| Portuguese introduction | Personal introduction timed at 7:40, followed by the workshop content | Author reviews narrative emphasis and delivery pace |
 | Paçoca | Dictionary example and prominent peanut warning before opening the package | Confirm classroom food rules, ingredients, and peanut-allergy precautions before sharing |
-| Portuguese format | Photographs and staged reveals added; three full-page Anchieta readings prepared | Author reviews the 30-slide revision locally |
+| Portuguese format | English then Portuguese words, full indicative table, later Anchieta reading and open discussion | Author reviews the 32-slide workshop locally |
 | Chorus video | Attributed public concert/documentary links and published listening prompts | Confirm instructor's preferred excerpt and room audio |
 | Beinecke contribution | Current supplied plan: 16:00–17:30, Room 38/39; five-minute contribution prepared | Follow the shared event’s cues; five minutes is a preparation target, not a confirmed exclusive allocation |
 | Qualification length | Full route modeled at 28:15 within 30 minutes; explicit 20-minute alternative | Confirm expected oral duration; consulted programme rules do not prescribe it |

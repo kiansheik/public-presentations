@@ -2,13 +2,17 @@
 
 ## Revisão de 6 de dezembro de 2026
 
-A apresentação atual tem **30 slides**, com a história pessoal fornecida diretamente por Kian nesta sessão. Esse relato substitui o resumo de trajetória anterior; não foi acrescentado resultado de CELPE-Bras. As observações editoriais e a proveniência autobiográfica ficam nos comentários, não nos slides. As atividades em duplas foram retiradas. A orientação posterior do autor pede construção por cliques e leitura voluntária de Anchieta, agora preparadas sem respostas antecipadas.
+A apresentação atual tem **32 slides**, com a história pessoal fornecida diretamente por Kian nesta sessão. Esse relato substitui o resumo de trajetória anterior; não foi acrescentado resultado de CELPE-Bras. As observações editoriais e a proveniência autobiográfica ficam nos comentários, não nos slides. As atividades em duplas foram retiradas. A orientação posterior do autor pede construção por cliques e leitura voluntária de Anchieta, agora preparadas sem respostas antecipadas.
 
 As definições de **socar, pocar, pipoca, paçoca e pamonha** agora vêm do dicionário de Navarro disponibilizado na interface Nhe'ẽnga. As notas incluem segmentações que a primeira preparação não havia verificado. Quarar e os topônimos também foram conferidos diretamente no dicionário. Fontes atuais:
 
 - [Registros lexicais e imagens das fontes](portuguese-lexical-audit-20261206.md): Figueira 1687 em fac-símile de 1878, VLB na edição de 1952–1953, Castilho na edição de 1937. Formas normalizadas e grafias fotografadas permanecem distintas.
 - [Empréstimos no inglês](portuguese-english-loans-20261206.md): cashew, maraca, tapir, jaguar, piranha e toucan, com rotas intermediárias nas notas.
 - [História e Anchieta](portuguese-history-reading-20261206.md): mapa e testemunho reutilizados da UnB; abertura e continuação de Anchieta no fac-símile de 1876, com apoio de leitura separado.
+
+A oficina agora acrescenta [o mapa do autor e a leitura de pindaíba](portuguese-map-20261206.md), [o indicativo completo capturado no dicionário](portuguese-conjugation-20261206.md) e duas fotos locais de jundiá/anzóis na nota de mídia. Os anzóis arqueológicos de Lapa do Santo não são apresentados como objetos tupis ou de Pindamonhangaba. A expressão financeira pindaíba segue a análise do dicionário, pindá + 'yba, “vara de pescar”, sem confundir 'yba com aíba.
+
+O fechamento sobre compartilhar trabalho, o contato de Lisa Voigt motivado pelas aulas em inglês e o perfil @taco_chip vêm do novo relato do autor. Não foram inventados trechos de mensagens privadas.
 
 Novas verificações desta revisão:
 

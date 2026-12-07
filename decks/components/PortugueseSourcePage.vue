@@ -47,7 +47,7 @@ onBeforeUnmount(()=>window.removeEventListener('keydown',keyboard,true))
 .pt26 .pt-source-open span {display:block; font:16px Arial,sans-serif; margin-top:5px; text-decoration:underline; text-underline-offset:3px}
 .pt26 .pt-reader-figure figcaption {text-align:center; font-size:15px; margin-top:8px}
 .pt-source-dialog {position:fixed; inset:0; z-index:10000; overflow:auto; background:rgba(18,29,35,.98); padding:70px 32px 40px; text-align:center; overscroll-behavior:contain}
-.pt-source-dialog>img {display:block; width:min(100%,1050px); max-width:none; max-height:none; height:auto; margin:0 auto; object-fit:contain}
+.pt-source-dialog>img {display:block; background:#fff; width:min(100%,1050px); max-width:none; max-height:none; height:auto; margin:0 auto; object-fit:contain}
 .pt-source-close {position:fixed; top:16px; right:24px; z-index:10001; border:1px solid #dcc06a; border-radius:3px; background:#37474f; color:#fff1c6; padding:10px 18px; font:20px Arial,sans-serif; cursor:pointer}
 .pt-source-open:focus-visible,.pt-source-close:focus-visible {outline:3px solid #f0d887; outline-offset:5px}
 html.print .pt26 .pt-source-open span {display:none}

@@ -2,7 +2,15 @@
 
 Last updated: 2026-12-06
 
-## December 6 Portuguese visual/reveal revision (current source state)
+## December 6 Portuguese workshop revision (current source state)
+
+The Portuguese deck is now **Oficina de tupi antigo: 32 slides / 32 notes**. Personal introduction is modeled at **7:40**, then English/Portuguese words, the complete indicative table and historical Portuguese reading. Socar → paçoca → peanut warning are slides 12–14. Kian's own coastal map replaces the Commons map. Added jundiá/bone-hook photos, further reading, the new account of Lisa Voigt's contact, and a closing about sharing work in progress with **@taco_chip**.
+
+**Images fixed in the actual preview:** existing assets were already local, but the long-running port 3040 server had stale glob mappings and six empty image URLs. The verified preview was restarted, then all 32 slides tested there with outside requests blocked: no broken/external images or geometry flags. Keyboard reveals and full-entry/table enlargement also pass. The check scripts now accept `DECEMBER_PREVIEW_URL` so future work verifies the URL given to the author.
+
+[Current handoff](session-handoffs/2026-12-06-portuguese-workshop.md) · [Presenter guide](../../notes/december-2026/portuguese-presenter.md) · **http://localhost:3040/**. Route: **39:00 content + 2:00 transitions + 9:00 open discussion**. Temporary PDF/notes: `/tmp/portuguese-workshop-review-20261206/`. Other sources remain 32/17/29; total 110. Tracked generated artifacts remain unchanged; no merge, deployment or organizer messages.
+
+## December 6 Portuguese visual/reveal revision (preceding version)
 
 Only the Portuguese deck changed: **30 slides / 30 notes**, with real photo cards and staged reveals, a connected visual biography, the actual Go specification, and three full-page Anchieta readings whose modern Portuguese starts hidden. Added quarar and the requested place names; peanut warning now slide 26. The complete source page can be enlarged and closed with Esc without losing the reveal position.
 
