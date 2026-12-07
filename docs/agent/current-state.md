@@ -2,7 +2,15 @@
 
 Last updated: 2026-12-06
 
-## December 6 Portuguese workshop revision (current source state)
+## December 6 personal-video bonus (current source state)
+
+Portuguese has **33 slides / 33 notes**: the 32-slide workshop below plus an optional final listening slide about a conversation near Cambuí. The prepared 50/45-minute routes are unchanged; use the bonus within discussion time only. Total across the four sources: 111 slides.
+
+The personal YouTube ID is in ignored `decks/.env.local`, available only in dev mode. The public branch and production bundle contain no ID/link. `PrivateWorkshopVideo.vue` loads a portrait iframe only on click and removes it when leaving the slide; public builds and print mode display a neutral classroom-recording placeholder. Review **http://localhost:3040/33**. [Current bonus handoff](session-handoffs/2026-12-06-portuguese-listening-bonus.md).
+
+Portuguese build, all 12 routes, 33-slide DOM/assets and local video lifecycle/public-build privacy checks pass. Actual YouTube metadata loaded, but streaming playback was not confirmed; the player has a direct YouTube fallback. Linguistic notes distinguish variable agreement and a contact hypothesis from demonstrated Tupi origins. Area conversion: 9 mineiro alqueires = 435,600 m² ≈ 108 acres.
+
+## December 6 Portuguese workshop revision (preceding source state)
 
 The Portuguese deck is now **Oficina de tupi antigo: 32 slides / 32 notes**. Personal introduction is modeled at **7:40**, then English/Portuguese words, the complete indicative table and historical Portuguese reading. Socar → paçoca → peanut warning are slides 12–14. Kian's own coastal map replaces the Commons map. Added jundiá/bone-hook photos, further reading, the new account of Lisa Voigt's contact, and a closing about sharing work in progress with **@taco_chip**.
 

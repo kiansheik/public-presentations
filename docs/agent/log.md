@@ -247,3 +247,10 @@
 - Reused Kian's own UnB/LaTeX map with metadata/history verification; captured the entire live dictionary table and inline entry; added locally licensed jundiá and bone-hook photos. Preserved the actual Lapa do Santo provenance and corrected pindaíba from the dictionary.
 - Reproduced six empty image URLs in the author's existing port 3040 server. Files were already local; restarted only the verified stale Slidev process. Extended checks to accept the actual preview URL and to block external requests/reject external image URLs for Portuguese. All 32 visible slides and keyboard/zoom checks pass there.
 - Portuguese build, all 12 route checks and temporary PDF/notes export pass. Rendered PDF inspection covered the new content. Modeled 39:00 content + 2:00 transitions + 9:00 discussion; no human-rehearsal claim. Updated [handoff](session-handoffs/2026-12-06-portuguese-workshop.md), guides, sources, brief and wiki. Other decks, generated deliverables and sibling repos unchanged; no merge/deploy/messages.
+
+## 2026-12-06 · Optional personal-video listening bonus
+
+- Added only Portuguese slide 33: portrait video and concise listening prompts after the closing. Core timing remains unchanged; personal context and 9-alqueire conversion stay in notes.
+- Kept the unlisted video ID in ignored local dev configuration and out of public source/build output. Added deliberate loading, direct fallback, and stop/reset on navigation.
+- Described variable agreement and the R-caipira/Língua Geral contact hypothesis without claiming the clip proves Tupi origin or assigning ancestry from appearance.
+- Build, 12 routes, 33-slide local DOM/assets and video lifecycle/public-bundle privacy checks pass. Actual YouTube metadata loaded, but streaming/audio remains unconfirmed after a timeout. No slide screenshots, other-deck changes, tracked-export replacement, merge, deployment or messages. See [handoff](session-handoffs/2026-12-06-portuguese-listening-bonus.md).

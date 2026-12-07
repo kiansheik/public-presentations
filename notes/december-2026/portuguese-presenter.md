@@ -1,6 +1,6 @@
 # Oficina de tupi antigo · roteiro do apresentador
 
-Revisão de 6 de dezembro de 2026: **32 slides**, para as três turmas de Português 1300 de **50 minutos em 7 de dezembro: 9h25 e 10h30 com Kevin; 14h35 com Adriana**. A oficina passa da trajetória pessoal às palavras, formas e fontes. A conversa é livre; reconhecer palavras ou tentar uma leitura é um convite, sem exercícios ou rodadas obrigatórias.
+Revisão de 6 de dezembro de 2026: **32 slides + 1 bônus opcional**, para as três turmas de Português 1300 de **50 minutos em 7 de dezembro: 9h25 e 10h30 com Kevin; 14h35 com Adriana**. A oficina passa da trajetória pessoal às palavras, formas e fontes. A conversa é livre; reconhecer palavras ou tentar uma leitura é um convite, sem exercícios ou rodadas obrigatórias.
 
 ## Abrir e conduzir
 
@@ -60,6 +60,14 @@ Uma tentativa voluntária basta; não corrigir cada hesitação nem exigir a lei
 **28–30:** apresentar *Toré Rorypaba* com autoria de Guyraakanga Potiguara; situar a pesquisa atual; apontar recursos conforme o interesse. O material do Toré é contemporâneo e não é resultado do programa. O slide 30 pode voltar durante as perguntas, sem ler uma bibliografia inteira.
 
 **31–32:** ligar os encontros ao compartilhamento: vídeos → Jaraguá/Navarro; dicionário online → interesse de Finbow; aulas de tupi em inglês publicadas → contato de **Lisa Voigt sobre o Chorus Brasilicus** e esta visita. É o relato do autor, sem reconstruir mensagens privadas. Encerrar com **“Não espere que tudo esteja perfeito para compartilhar”**, abertura do trabalho no GitHub e **[Instagram @taco_chip](https://www.instagram.com/taco_chip/)**. O objetivo é que indígenas, pessoas interessadas e linguistas possam encontrar utilidade no trabalho. Deixar o restante para perguntas, ideias e conversa.
+
+## Bônus 33 · uma conversa com Cotinha
+
+Abrir somente se houver tempo na conversa final. Contar brevemente como começou a amizade; assistir ao vídeo e comentar o R retroflexo e os pronomes/formas verbais que realmente aparecerem. A relação histórica com a língua geral é uma hipótese, não uma conclusão demonstrada por uma pessoa ou gravação. Concordância variável não é ausência de gramática; a própria tabela de tupi mostrou marcas de pessoa nos verbos. Respeitar a maneira como a pessoa se identifica.
+
+A conversão para a história oral fica nas notas: **9 alqueires mineiros = 435.600 m² = 43,56 ha ≈ 108 acres**, usando o alqueire de 48.400 m² informado pelo autor. Não é uma medição independente do sítio.
+
+O vídeo pessoal funciona no preview local pelo arquivo ignorado `decks/.env.local`, com `VITE_WORKSHOP_VIDEO_ID` definido para o identificador do vídeo fornecido pelo autor. Não copiar esse valor para fontes, notas, links públicos ou commits. Em outro computador, configurar localmente a partir da mensagem do autor; o build público e o modo de impressão não incluem o link. Clicar em **Assistir à conversa**, depois no play do YouTube. **Abrir no YouTube** é a alternativa. Sair do slide interrompe o player. Verificar internet e áudio antes da aula; a reprodução real não foi confirmada pelo navegador automatizado.
 
 ## Consulta e preparação técnica
 

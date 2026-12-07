@@ -1,6 +1,12 @@
 # Delivery verification
 
-## December 6 workshop revision — current
+## December 6 optional listening bonus — current
+
+Portuguese: **33 slides / 33 notes**, with slide 33 optional and both modeled routes unchanged. Build, all 12 route checks and the actual 3040 preview DOM check pass: 33 slides, zero geometry/image/markup flags. Report: `/tmp/portuguese-bonus-layout.json`. `node scripts/check-portuguese-video.mjs` passes deliberate-load, direct-link, stop-on-leave and reset-on-return checks with YouTube stubbed; it also scans the production bundle for the private ID and finds none. The ID exists only in ignored local configuration. Print-mode checks confirm the player and fallback link are omitted; the bonus PDF layout was visually inspected.
+
+Actual embedded YouTube metadata loaded (the supplied clip's title and author), but the first check did not establish playing media and a retry timed out loading the frame. No successful streaming/audio check is claimed. The direct YouTube fallback is present. Public builds intentionally omit the recording link; no private video download or thumbnail is committed. See the [bonus handoff](../../docs/agent/session-handoffs/2026-12-06-portuguese-listening-bonus.md).
+
+## December 6 workshop revision — preceding
 
 Portuguese now has **32 slides / 32 notes**, title **Oficina de tupi antigo**. Build and all 12 route checks pass. `DECEMBER_PREVIEW_URL=http://localhost:3040` selected the actual running preview for layout and click checks. All 32 slides passed geometry/image/markup checks with external requests blocked: **zero broken images and zero external image URLs**. Report: `/tmp/portuguese-workshop-layout.json`. English reveals, all three reading panels and both full-entry/paradigm enlargements pass keyboard checks with no browser errors.
 

@@ -695,3 +695,30 @@ Tenho medo de alguém pegar meu código e terminar a tese antes de mim? Sinceram
 Dirigir o conselho aos estudantes: compartilhem o que estão aprendendo, mesmo sem esperar que tudo esteja perfeito. Publicar pode criar encontros e possibilidades que ninguém planejou para vocês. Não é uma promessa de que todos terão o mesmo percurso.
 Instagram @taco_chip: eu postava mais vídeos antes da pós; quero voltar, é questão de tempo. Agradecer e deixar o restante para perguntas e conversa; voltar ao slide de leituras se alguém pedir. Fonte: novo relato pessoal fornecido nesta rodada. O históricoGit é descrito como registro do processo, sem acrescentar garantias jurídicas.
 -->
+
+---
+
+<p class="kicker">Bônus · Zona rural de Cambuí, MG</p>
+
+# Uma conversa com Cotinha
+
+<div class="pt-listening-bonus">
+<PrivateWorkshopVideo />
+<div class="pt-listening-prompts">
+<h2>Para escutar com atenção</h2>
+<ul>
+<li>O <strong>R retroflexo</strong>, conhecido como “R caipira”.</li>
+<li><strong>Pronomes e verbos:</strong> como ela marca quem faz o quê?</li>
+<li>Palavras e maneiras de falar que vale a pena registrar.</li>
+</ul>
+<p class="takeaway">O contato com a língua geral é uma hipótese para investigar nessa história.</p>
+</div>
+</div>
+
+<!--
+Bônus opcional, depois do encerramento: usar apenas se houver tempo e interesse, dentro da conversa final. Introduzir brevemente, assistir e voltar aos trechos que chamarem a atenção. Não acrescentar uma rodada obrigatória nem tirar tempo da leitura de Anchieta.
+Conheci Cotinha por acaso, quando vi uma placa de sítio à venda numa estrada de terra perto de Cambuí. Fomos recebidos com café e queijo; daquela visita nasceu uma amizade que continua. Contar o restante de memória, sem transformar a pessoa num exemplo exótico ou sua fala em erro.
+Escutar o R retroflexo e comparar pronomes e formas verbais que de fato aparecerem. Descrever concordância verbal variável, não ausência de gramática ou de conjugação. O tupi antigo também marca pessoas nos verbos, como vimos em nhe'eng. A hipótese de contato com a língua geral para o R caipira tem discussão acadêmica; estes traços, isoladamente, não demonstram origem tupi. Não atribuir ancestralidade ou identidade a alguém por aparência, sotaque ou práticas; respeitar como a própria pessoa se apresenta. Não generalizar que os jovens perderam todos esses traços.
+Se mencionar a área: 9 alqueires mineiros, usando 48.400 m² por alqueire, correspondem a 435.600 m², 43,56 hectares ou aproximadamente 108 acres (107,64). A medida regional é a informada pelo autor, não uma medição do terreno.
+Fontes: relato pessoal fornecido pelo autor; Oliveira et al. (2021), O /r/ retroflexo no Português caipira como resultado de “interferência” da Língua Geral de São Paulo, https://revistas.gel.org.br/estudos-linguisticos/article/view/3024 ; Brandão e Vieira (2012), Concordância nominal e verbal, https://periodicos.fclar.unesp.br/alfa/article/view/4913 ; SEAB-PR, https://www.agricultura.pr.gov.br/Pagina/A ; NIST, https://www.nist.gov/pml/us-surveyfoot/revised-unit-conversion-factors .
+-->
