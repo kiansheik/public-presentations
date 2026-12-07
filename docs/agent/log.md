@@ -266,3 +266,6 @@
 - Author authorized Pages publication and confirmed 8 December cover. Added font swap/fallback coverage, conservative compilation targets, static hash routes and corrected invalid image preloads.
 - Added fresh PDF/no-JS backup and session-only setup for the personal video on classroom computers; fixed bulk-export privacy.
 - All 33 slides pass text/layout/image checks in nine profiles; Chrome playback and private-video lifecycle pass. Firefox/WebKit playback remains unconfirmed. Updated guide/wiki and [publication handoff](session-handoffs/2026-12-06-portuguese-pages-publication.md); deployment evidence follows there.
+
+- Published source `68febbc` through Pages `ee1481c`; final live matrix checks all 33 slides in nine profiles with zero text/layout/image/script/HTTP failures. Chrome/Chromium and WebKit playback pass; Firefox audio remains unconfirmed.
+- Strengthened lazy-load waits after the first live pass and added an all-page PDF validator after discovering two error pages in the initial export. Regenerated, checked fonts/privacy/text and visually reviewed the corrected media pages; replaced the PDF in Pages `5b9c0ed`. Public URL and final artifact hashes are in the handoff. No merge or organizer messages.

@@ -40,8 +40,11 @@ for (const profile of profiles.filter(p=>!requested || requested.includes(p.name
       if(response)assert(response.ok(),`${name}: failed direct slide URL`)
       const slide=page.locator(`[data-slidev-no="${n}"]`)
       await slide.waitFor({state:'visible'})
+      // A visible Slidev canvas can precede its lazily loaded slide module.
+      await slide.locator('h1').waitFor({state:'visible'})
       await page.evaluate(()=>document.fonts.ready)
       await slide.locator('img').evaluateAll(els=>Promise.all(els.map(im=>im.decode().catch(()=>{}))))
+      await page.waitForFunction(n => [...document.querySelectorAll(`[data-slidev-no="${n}"] img`)].every(im=>im.complete && im.naturalWidth>0), n)
       await page.waitForTimeout(80)
       const check=await slide.evaluate(root=>{
         const box=root.getBoundingClientRect(),scale=box.width/1200,issues=[]
@@ -89,8 +92,13 @@ for (const profile of profiles.filter(p=>!requested || requested.includes(p.name
     const media=page.locator('[data-slidev-no="28"] audio')
     await media.waitFor()
     await media.evaluate(a=>{a.muted=true})
-    await media.focus()
-    await page.keyboard.press('Space')
+    if (engine === chromium) {
+      await media.focus()
+      await page.keyboard.press('Space')
+    } else {
+      // Native media-control keyboard behavior differs by engine.
+      await media.evaluate(a=>{void a.play().catch(()=>{})})
+    }
     await page.waitForFunction(()=>document.querySelector('[data-slidev-no="28"] audio')?.currentTime>.1, null, {timeout:15000})
     await media.evaluate(a=>a.pause())
     results.push({profile:name,version:browser.version(),slides,errors,failedResponses})

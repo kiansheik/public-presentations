@@ -16,7 +16,7 @@
 - `shared/december-2026/rehearsal-routes.json` records 12 modeled routes; `scripts/check-december-rehearsal.mjs` checks arithmetic, order, protected evidence, image paths and notes. The four initial `notes/december-2026/review-*-20261203.md` reports record the style pass; three newer `review-*-brief-20261203.md` reports cover the supplied organizer context. `CONFIRMED_BRIEF.md` records current requirements and provenance; `ASSESSMENT-20261203.md` preserves the earlier assessment.
 - [SOURCE_MAP.md](../../SOURCE_MAP.md) describes the related repositories, manuscript authority, source images, prior-deck reuse, and unresolved source identities. [REVIEW.md](../../REVIEW.md) consolidates author decisions.
 
-- `decks/vite.config.ts` sets conservative JS/CSS compilation targets. `scripts/check-published-portuguese.mjs` checks the actual static/public build across browser engines, final slide states, font failure, display preferences, reveals, direct reloads and media. `scripts/build-all.mjs` supports `SLIDEV_DECKS` for publication scope and `SLIDEV_PORTUGUESE_PDF` for the download/no-JS fallback; production routes use hashes.
+- `decks/vite.config.ts` sets conservative JS/CSS compilation targets. `scripts/check-portuguese-pdf.swift` checks every exported page, embedded font programs and personal-video privacy using macOS PDFKit/CoreGraphics. `scripts/check-published-portuguese.mjs` checks the actual static/public build across browser engines, final slide states, font failure, display preferences, reveals, direct reloads and media. `scripts/build-all.mjs` supports `SLIDEV_DECKS` for publication scope and `SLIDEV_PORTUGUESE_PDF` for the download/no-JS fallback; production routes use hashes.
 
 ## Root Decks
 

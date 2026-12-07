@@ -163,6 +163,8 @@ SLIDEV_DECKS=yale-portuguese-2026,oficina-unb,enapol-2026-executable-grammar \
 SLIDEV_PORTUGUESE_PDF=/tmp/portuguese-release/yale-portuguese-2026.pdf npm run build
 ```
 
+No macOS, validar todas as páginas, fontes e privacidade antes do build: `swift -module-cache-path /tmp/presentations-swift-cache scripts/check-portuguese-pdf.swift /tmp/portuguese-release/yale-portuguese-2026.pdf`. O teste lê o identificador pessoal do arquivo local ignorado; nunca o copia para a saída.
+
 O PDF é copiado para `yale-portuguese-2026/oficina-tupi-antigo.pdf`; a página inicial e a tela anterior à inicialização do aplicativo oferecem esse plano de reserva. Os exports antigos em `deliverables/` não são usados nessa publicação.
 
 Servir `dist` sob `/public-presentations/` em um servidor estático, sem redirecionamento de SPA. Instalar Firefox e WebKit de teste com `node node_modules/playwright-core/cli.js install firefox webkit` (ou usar `PLAYWRIGHT_BROWSERS_PATH` para um diretório temporário). A matriz usa também o Chrome instalado:
