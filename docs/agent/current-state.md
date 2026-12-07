@@ -2,7 +2,11 @@
 
 Last updated: 2026-12-06
 
-## December 6 personal-video bonus (current source state)
+## December 6 Toré QR audio (current source state)
+
+Portuguese remains **33 slides / 33 notes**. Slide **28** now plays the actual chapter recording resolved from the QR on *Tupi Potiguara Kuapa*, PDF page 35. The unchanged MP3 is local: **1:53**, with manual native controls, seeking, pause on leaving and an original-source fallback link. Build and audio playback checks pass with external requests blocked. Existing routes are unchanged; notes allow a short excerpt within the 0:50 allocation. [Audio handoff](session-handoffs/2026-12-06-portuguese-tore-audio.md) · **http://localhost:3040/28**.
+
+## December 6 personal-video bonus (preceding addition; still current)
 
 Portuguese has **33 slides / 33 notes**: the 32-slide workshop below plus an optional final listening slide about a conversation near Cambuí. The prepared 50/45-minute routes are unchanged; use the bonus within discussion time only. Total across the four sources: 111 slides.
 

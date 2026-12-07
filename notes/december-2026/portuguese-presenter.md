@@ -57,6 +57,8 @@ Uma tentativa voluntária basta; não corrigir cada hesitação nem exigir a lei
 
 ## Fechar e deixar caminhos abertos
 
+**28:** o áudio do QR está no player local: **1:53**, sem reprodução automática. Para manter os 0:50 previstos no slide, apresentar brevemente e ouvir 20–30 segundos; o restante pode entrar na conversa final. Sair do slide pausa o áudio. [Fonte e arquivo](portuguese-tore-audio-20261206.md).
+
 **28–30:** apresentar *Toré Rorypaba* com autoria de Guyraakanga Potiguara; situar a pesquisa atual; apontar recursos conforme o interesse. O material do Toré é contemporâneo e não é resultado do programa. O slide 30 pode voltar durante as perguntas, sem ler uma bibliografia inteira.
 
 **31–32:** ligar os encontros ao compartilhamento: vídeos → Jaraguá/Navarro; dicionário online → interesse de Finbow; aulas de tupi em inglês publicadas → contato de **Lisa Voigt sobre o Chorus Brasilicus** e esta visita. É o relato do autor, sem reconstruir mensagens privadas. Encerrar com **“Não espere que tudo esteja perfeito para compartilhar”**, abertura do trabalho no GitHub e **[Instagram @taco_chip](https://www.instagram.com/taco_chip/)**. O objetivo é que indígenas, pessoas interessadas e linguistas possam encontrar utilidade no trabalho. Deixar o restante para perguntas, ideias e conversa.

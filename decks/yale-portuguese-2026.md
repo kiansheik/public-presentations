@@ -612,6 +612,7 @@ Fonte: Anchieta1595,fac-símile1876,verso após p.1/PDF14,bloco1v da transcriç�
 <p class="lead">Texto, canto e ensino.</p>
 <p>Guyraakanga Potiguara reúne tupi e português neste material sobre o Toré.</p>
 <p>Aprender a língua pode ter propósitos muito diferentes do meu.</p>
+<ToreAudio />
 </div>
 <figure class="archive-figure">
 <DeckImage image="tore-rorypaba.jpg" alt="Toré Rorypaba, material de José Romildo Araújo da Silva, Guyraakanga Potiguara" />
@@ -622,7 +623,8 @@ Fonte: Anchieta1595,fac-símile1876,verso após p.1/PDF14,bloco1v da transcriç�
 <!--
 0:50. Voltar ao presente com um material concreto do Guyraakanga Potiguara. Ele apresenta letra em tupi e tradução em português. A página é de uma produção contemporânea, com autoria e finalidade próprias, não uma gravação do século XVI e não resultado do meu programa.
 Não tentar ler a página inteira no tamanho de projeção. Mostrar as duas línguas e a autoria. Nheengatu, Mbya Guarani e os diferentes projetos de ensino/retomada têm histórias próprias; não dizer que são todos a mesma língua.
-Fonte: José Romildo Araújo da Silva, A Língua Tupinambá nas músicas do Ritual do Toré, Toré Rorypaba; imagem já usada na UnB. Não há clipe nem tarefa de grupo obrigatórios nesta revisão.
+O player permite ouvir o áudio do capítulo 4 de Tupi Potiguara Kuapa, encontrado pelo QR na página correspondente do livro (página 35 do PDF de 2024). O arquivo completo está disponível localmente. Para manter os 0:50 previstos, apresentar brevemente e ouvir cerca de 20–30 segundos; ouvir o restante se houver tempo na conversa final. A reprodução é manual e pausa quando saio do slide.
+Fonte da imagem: José Romildo Araújo da Silva, A Língua Tupinambá nas músicas do Ritual do Toré, Toré Rorypaba; imagem já usada na UnB. Fonte do áudio: QR de Tupi Potiguara Kuapa, capítulo 4, arquivo “Capítulo 4.mp3”: https://drive.google.com/file/d/1AfKz5dTQfCEUiDTwtxppmhOt1PwWy88V/view . Atribuir ao material pedagógico; não apresentar como gravação de campo de um ritual específico. Proveniência em portuguese-tore-audio-20261206.md.
 -->
 
 ---

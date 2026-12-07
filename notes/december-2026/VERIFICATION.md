@@ -1,6 +1,10 @@
 # Delivery verification
 
-## December 6 optional listening bonus — current
+## December 6 Toré audio — current
+
+Resolved the QR on *Tupi Potiguara Kuapa*, PDF page 35, to the source's `Capítulo 4.mp3`. Added the unchanged file to local assets and a player on Portuguese slide 28. Build and all 12 routes pass; all 33 slides pass the actual-preview DOM/assets check with zero flags (`/tmp/portuguese-tore-layout.json`). The production build includes the same MP3 bytes. `scripts/check-portuguese-audio.mjs` verifies 113.19-second metadata, actual keyboard playback, seeking, automatic pause on leaving and no autoplay, with external requests blocked. Full source/byte provenance: [Toré audio](portuguese-tore-audio-20261206.md). No room-speaker check or new performer identification is claimed.
+
+## December 6 optional listening bonus — preceding
 
 Portuguese: **33 slides / 33 notes**, with slide 33 optional and both modeled routes unchanged. Build, all 12 route checks and the actual 3040 preview DOM check pass: 33 slides, zero geometry/image/markup flags. Report: `/tmp/portuguese-bonus-layout.json`. `node scripts/check-portuguese-video.mjs` passes deliberate-load, direct-link, stop-on-leave and reset-on-return checks with YouTube stubbed; it also scans the production bundle for the private ID and finds none. The ID exists only in ignored local configuration. Print-mode checks confirm the player and fallback link are omitted; the bonus PDF layout was visually inspected.
 

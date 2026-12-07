@@ -144,3 +144,7 @@
 .slidev-layout.pt26 .pt-listening-prompts h2 {font-size:31px; margin:10px 0 25px; color:#dcc06a}
 .slidev-layout.pt26 .pt-listening-prompts li {font-size:29px; line-height:1.35; margin-bottom:23px}
 .slidev-layout.pt26 .pt-listening-prompts .takeaway {font-size:27px; margin-top:30px}
+.slidev-layout.pt26 .pt-tore-audio {margin-top:28px; border-top:1px solid #87948f; padding-top:16px}
+.slidev-layout.pt26 .pt-tore-audio p {font-size:23px; margin:0 0 12px; color:#dcc06a}
+.slidev-layout.pt26 .pt-tore-audio audio {display:block; width:100%; height:54px}
+.slidev-layout.pt26 .pt-tore-audio a {display:inline-block; font-size:18px; margin-top:10px}

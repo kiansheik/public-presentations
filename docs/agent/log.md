@@ -254,3 +254,9 @@
 - Kept the unlisted video ID in ignored local dev configuration and out of public source/build output. Added deliberate loading, direct fallback, and stop/reset on navigation.
 - Described variable agreement and the R-caipira/Língua Geral contact hypothesis without claiming the clip proves Tupi origin or assigning ancestry from appearance.
 - Build, 12 routes, 33-slide local DOM/assets and video lifecycle/public-bundle privacy checks pass. Actual YouTube metadata loaded, but streaming/audio remains unconfirmed after a timeout. No slide screenshots, other-deck changes, tracked-export replacement, merge, deployment or messages. See [handoff](session-handoffs/2026-12-06-portuguese-listening-bonus.md).
+
+## 2026-12-06 · Toré QR audio
+
+- Located the matching *Tupi Potiguara Kuapa* chapter page after confirming the shorter presentation lacked the QR. Decoded the book page 35 QR and downloaded its actual `Capítulo 4.mp3` unchanged.
+- Added the local 1:53 recording and manual controls on Portuguese slide 28, with pause on leaving and original-source link. Notes preserve timing with an optional short excerpt.
+- Build, modeled routes and actual offline-request-blocked browser playback/seek/navigation checks pass. Source hashes and verification are in the [handoff](session-handoffs/2026-12-06-portuguese-tore-audio.md). Other decks, tracked generated files and private-video configuration unchanged; no merge/deploy/messages.
