@@ -2,6 +2,12 @@
 
 Last updated: 2026-12-08
 
+## December 8 historical talk published
+
+The author explicitly authorized publishing the English historical talk. **Live:** [presentation](https://kiansheik.io/public-presentations/yale-historical-linguistics-2026/) · [PDF backup](https://kiansheik.io/public-presentations/yale-historical-linguistics-2026/auto-gloss-yale-2026.pdf). Pages commit **ab9e0a5** is built; content source **4144abb**, PDF-fallback support **2c34b70**. The landing links four authorized decks. All451 files from Portuguese, UnB, and ENAPOL remain unchanged; Chorus and qualification are excluded.
+
+The English loading page provides the PDF when JavaScript is unavailable. Live HTML and11 entry assets match the release; the public PDF has the exact validated42-page hash. All42 live slides pass Chrome, Firefox, WebKit, and blocked-font projector checks, including navigation/enlargement and no-JavaScript PDF fallback. A temporary local connection loss and an early Firefox test assertion were resolved and recorded. [Publication handoff](session-handoffs/2026-12-08-historical-publication.md) records browser results, deployment commands, and limitations. Earlier no-deployment statements below are historical.
+
 ## December 8 credentials, corpus outputs, and bootstrapping
 
 The English talk remains **42 slides / 42 notes**, with **42:00 content + 1:00 transitions + 2:00 reserve** in the main route and a 30-minute contingency. The cover now gives **PhD candidate in Linguistics** and **Dr. Thomas Daniel Finbow**. The overview includes Tupinakyîa (Tupiniquim, Espírito Santo), mono-/disyllabic reduplication, and Castilho’s 1613 anatomy glossary, distinguished from its 1937 edition.

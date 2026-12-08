@@ -292,3 +292,11 @@
 - Defined surface/annotated realization functions explicitly, added upper-right gloss tables to both worked-clause slides, and linked the community neologism dictionary.
 - Restored the ENAPOL bootstrapping cycle in English before Studio; preserved 42-slide and 45/30-minute routes.
 - Updated the guide, source audit, browser/PDF assertions, repo map, current state, and [handoff](session-handoffs/2026-12-08-historical-outputs.md). Final verification details are recorded there.
+
+## 2026-12-08 — historical talk published
+
+- Added an English PDF fallback via `SLIDEV_HISTORICAL_PDF` and optional downloaded-PDF checks in the browser matrix.
+- Published only the historical folder and landing entry in Pages commit `ab9e0a5`; verified451 existing published files remain byte-identical.
+- GitHub Pages reports built. Live HTML and11 initial JS/CSS resources match release hashes; the downloaded42-page PDF passes text/font checks and matches its validated hash.
+- Added [publication handoff](session-handoffs/2026-12-08-historical-publication.md), updated README/wiki and publication authorization. Live browser results and transient connectivity limits are recorded in the handoff.
+- Final live matrix:42 slides in each of four browser/font profiles, zero historical display/asset/script/HTTP failures; all PDF fallback/hash checks pass. Preserved earlier connection-failure reports and documented the pre-existing UnB preload requests separately.

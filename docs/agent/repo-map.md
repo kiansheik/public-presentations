@@ -21,7 +21,7 @@
 - `shared/december-2026/rehearsal-routes.json` records 12 modeled routes; `scripts/check-december-rehearsal.mjs` checks arithmetic, order, protected evidence, image paths and notes. The four initial `notes/december-2026/review-*-20261203.md` reports record the style pass; three newer `review-*-brief-20261203.md` reports cover the supplied organizer context. `CONFIRMED_BRIEF.md` records current requirements and provenance; `ASSESSMENT-20261203.md` preserves the earlier assessment.
 - [SOURCE_MAP.md](../../SOURCE_MAP.md) describes the related repositories, manuscript authority, source images, prior-deck reuse, and unresolved source identities. [REVIEW.md](../../REVIEW.md) consolidates author decisions.
 
-- `decks/vite.config.ts` sets conservative JS/CSS compilation targets. `scripts/check-portuguese-pdf.swift` checks every exported page, embedded font programs and personal-video privacy using macOS PDFKit/CoreGraphics. `scripts/check-published-portuguese.mjs` checks the actual static/public build across browser engines, final slide states, font failure, display preferences, reveals, direct reloads and media. `scripts/build-all.mjs` supports `SLIDEV_DECKS` for publication scope and `SLIDEV_PORTUGUESE_PDF` for the download/no-JS fallback; production routes use hashes.
+- `decks/vite.config.ts` sets conservative JS/CSS compilation targets. `scripts/check-portuguese-pdf.swift` checks every exported page, embedded font programs and personal-video privacy using macOS PDFKit/CoreGraphics. `scripts/check-published-portuguese.mjs` checks the actual static/public build across browser engines, final slide states, font failure, display preferences, reveals, direct reloads and media. `scripts/build-all.mjs` supports `SLIDEV_DECKS` for publication scope and `SLIDEV_PORTUGUESE_PDF` / `SLIDEV_HISTORICAL_PDF` for per-deck download/no-JS fallbacks; production routes use hashes.
 
 ## Root Decks
 
@@ -65,6 +65,7 @@ Use deck-specific folders for presentation-only assets and `shared/` for reusabl
 ## Build And Deploy
 
 - `README.md` documents the expected workflow for commands, deck structure, styling, image handling, and adding new decks.
+- The December8 historical release is additive: only its directory and landing entry are copied into the existing clean Pages worktree. Do not replace the site with a one-deck build. [Publication handoff](session-handoffs/2026-12-08-historical-publication.md).
 - `Makefile` wraps the common build and branch-deploy commands. `make deploy-gh-pages` builds `dist/`, copies it into a `.gh-pages` worktree, commits there with an automatic message, and pushes `HEAD` to the configured Pages branch. `make prepare-gh-pages` keeps the same flow without the push.
 - `package.json` exposes one dev command per deck.
 - `scripts/build-all.mjs` is the build loop. It builds UnB and ENAPOL plus the four entries imported from `shared/december-2026/decks.json`.

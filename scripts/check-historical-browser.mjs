@@ -159,9 +159,11 @@ for (const profile of profiles.filter(p=>!requested || requested.includes(p.name
     if (process.env.HISTORICAL_PDF_SHA256) {
       const fallbackContext=await browser.newContext({...options,javaScriptEnabled:false})
       const fallbackPage=await fallbackContext.newPage()
-      await fallbackPage.goto(base,{waitUntil:'domcontentloaded'})
+      const fallbackResponse=await fallbackPage.goto(base,{waitUntil:'domcontentloaded'})
+      assert(fallbackResponse?.ok(),`${name}: fallback page failed to load`)
       const link=fallbackPage.getByRole('link',{name:'Open PDF for offline presentation'})
-      assert(await link.isVisible(),`${name}: missing no-JS PDF fallback`)
+      // Firefox can expose the DOM before completing its first layout.
+      await link.waitFor({state:'visible',timeout:15000})
       const pdfURL=new URL(await link.getAttribute('href'),base).href
       const pdf=await fallbackContext.request.get(pdfURL)
       assert(pdf.ok(),`${name}: PDF download failed`)
