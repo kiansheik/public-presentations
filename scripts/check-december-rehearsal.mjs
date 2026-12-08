@@ -12,7 +12,7 @@ for (const plan of plans.decks) {
   const { slides } = await parse(source, file)
   assert.equal(slides.length, plan.expectedSlides, `${plan.slug}: update route plan after adding slides`)
   assert(slides.every(s => s.note?.trim()), `${plan.slug}: missing speaker notes`)
-  for (const match of source.matchAll(/<(SharedImage|DeckImage|PortugueseSourcePage)\b[^>]*image="([^"]+)"/g)) {
+  for (const match of source.matchAll(/<(SharedImage|DeckImage|PortugueseSourcePage|HistoricalSourcePage)\b[^>]*image="([^"]+)"/g)) {
     const folder = match[1] === 'DeckImage' ? 'oficina-unb' : 'december-2026'
     assert(existsSync(`public/assets/${folder}/${match[2]}`), `Missing image: ${match[2]}`)
   }

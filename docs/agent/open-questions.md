@@ -2,7 +2,9 @@
 
 ## December 2026 presentations
 
-Claire's direct emails and the user's supplied planning synthesis are reconciled in [CONFIRMED_BRIEF.md](../../notes/december-2026/CONFIRMED_BRIEF.md). Claire's 9:30 start and 45-minute talk are established; the supplied 17:30 Beinecke end time controls this plan. The earlier four-deck DOM pass used a print route unavailable in the current dev server; it is not reliable geometry evidence. The corrected visible-slide check has been run for the current Portuguese deck only. See the [current handoff](session-handoffs/2026-12-03-organizer-brief-alignment.md).
+Claire's direct emails and the user's supplied planning synthesis are reconciled in [CONFIRMED_BRIEF.md](../../notes/december-2026/CONFIRMED_BRIEF.md). Claire's 9:30 start and 45-minute talk are established; the supplied 17:30 Beinecke end time controls this plan. The earlier four-deck DOM pass used a print route unavailable in the current dev server; it is not reliable geometry evidence. The corrected visible-slide check has now been run for Portuguese and the revised 39-slide historical talk. See the [current handoff](session-handoffs/2026-12-03-organizer-brief-alignment.md).
+
+**7 December update:** the author has delivered today’s presentations successfully. Work is now limited to the English historical talk. Its agreed title and revised route are in the [new handoff](session-handoffs/2026-12-07-historical-linguistics.md). Remaining immediate tasks are Kian’s aloud rehearsal and, if desired, a signed-in Studio preflight; the prepared captures make that demo optional. The historical draft has not been published. Earlier Portuguese preparation questions below are retained as history, not renewed blockers.
 
 Remaining author/organizer decisions:
 

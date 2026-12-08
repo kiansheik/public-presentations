@@ -1,71 +1,70 @@
-# Historical linguistics presentation
+# Auto-gloss · Yale historical linguistics
 
-**Tuesday 8 December 2026, 9:30 a.m., 37 Hillhouse G-08. English. Approximately 45 minutes for the talk, followed by discussion.** Claire's direct email, supplied by the user on 3 December, controls these details and supersedes the attachment's 9:25 start. Departmental visitors are invited. The audience has strong corpus-building and documentation interests, alongside computation and evidence.
+**Tuesday 8 December 2026, 9:30 a.m. · 37 Hillhouse G-08 · English · approximately 45 minutes, followed by discussion.** The title follows Kian’s 3 December reply to Claire: *Auto-gloss: Executable Linguistic Representations. A Research Framework and an Old Tupi Implementation.* Claire has invited the department; corpus building, documentation, evidence, and computation all matter.
 
-The supplied attachment recommends a sequence from present uses through surviving sources, accessible resources, one worked passage, and evaluation. That is the user's planning synthesis, not a quotation from Claire. This revision follows it while preserving the submitted manuscript's scope.
+Revised 7 December. **39 slides: 30 timed, one resources screen, eight discussion backups.** The source comments contain the complete presenter notes. Review at **http://localhost:3041/** and **http://localhost:3041/presenter/**. The Portuguese presentation has been delivered and is unchanged.
 
-The deck now has **32 slides: 22 core including references, and 10 optional discussion slides**. The timed core is **42 modeled minutes plus three minutes of reserve**. This is a planning allocation, not an observed oral rehearsal. The optional material is available for questions; it is not another twenty-minute lecture appended to the core.
+## Argument
 
-## Argument and audience
+Begin with a printed form, *orébe*, and the proposal that relates it to *oré* and *supé*. Establish the archive before showing the code. Distinguish contextual documents from the paired Araújo editions committed to the doctorate. Work through a reading decision, transcription, normalization, and grammatical interpretation. Reuse the ENAPOL dative and daily-food request, explain the vocative domain and equal-output alternatives, then bring the parts together in Studio.
 
-Start with why people need access to these records today, crediting distinct community projects without claiming that they endorse or use these tools. Explain the dictionary, corpus explorer, and authoring environment as different consultation routes. Then narrow to one historical source and one passage: the Araújo 1686 prayer opening on printed page 1, scan page 37.
+The conclusion develops concrete uses: multiple written realizations, revision-aware reading editions, source-linked training data, and existing teaching examples. Separate demonstrated outputs from proposed pipelines and experiments. The project supplies an explicit analysis; execution does not discover or adjudicate that analysis. Ask for specific counterexamples and evaluation designs before the 16 December qualification.
 
-Carry that passage through its reading, normalization, actual stored corpus record, lookup route, grammatical proposal, and computed output. The audience should know what each representation adds. The main computational case is the **oré ruba / oré rub** contrast. It requires no Python knowledge to see why a rule must also explain the unchanged **abá** comparison.
+## Modeled route
 
-Two distinctions carry the argument. First, the corpus explorer's searchable forms are rendered from authored analyses; they are not a complete independent diplomatic transcription of the source books. Second, a successful generated form does not adjudicate the reading, interpretation, or rule's domain. Preserve the practical value of access without turning access into validation.
-
-The title's “executable analyses” means running explicit grammatical proposals. Any advertised “reconstruction” language should be explained in terms of historically grounded analysis; this is not Proto-Tupi-Guarani reconstruction, automatic recovery of a lost language, or a recording of historical speech.
-
-## Modeled 45-minute route
-
-| Elapsed time | Slides | Task |
+| Content clock | Slides | Task |
 |---|---|---|
-| 0:00–5:00 | 1–3 | Present uses, credited resources, and the reason access matters |
-| 5:00–10:30 | 4–6 | Historical names, source types, and the paired Araújo corpus |
-| 10:30–19:30 | 7–10 | Follow one page through transcription, a real record, and lookup |
-| 19:30–31:00 | 11–15 | Separate evidential levels and inspect the vocative analysis |
-| 31:00–36:30 | 16–18 | Revision, evaluation, and the dated inventory |
-| 36:30–42:00 | 19–21 | Database practice, next experiments, and the question for discussion |
-| 42:00–45:00 | — | Reserve for transitions or small overruns |
+| 0:00–3:00 | 1–3 | Title, printed problem, language and geography |
+| 3:00–9:40 | 4–8 | Authors, dates, genres, cutoff, paired doctoral corpus |
+| 9:40–15:10 | 9–11 | Reading variation, editorial layers, stable passage identity |
+| 15:10–23:35 | 12–16 | Define auto-gloss; ENAPOL dative and the complete request |
+| 23:35–29:05 | 17–20 | Vocative domain, competing analyses, revision |
+| 29:05–33:05 | 21–23 | Studio source, structure, and reference correction |
+| 33:05–38:35 | 24–27 | Orthography, reading editions, datasets, teaching |
+| 38:35–42:00 | 28–30 | Dated baseline, evaluation, questions |
+| During discussion | 31; 32–39 as needed | Resources and optional evidence |
 
-Slide 22 is a reference screen with no lecture allocation. Discussion follows the talk. Do not allocate the rest of Claire's class without her direction.
+**42:00 content + 1:00 transitions + 2:00 reserve = 45:00.** Discussion follows; its length is not fixed by this plan. These are modeled allocations, not an aloud rehearsal. The route manifest is authoritative for individual seconds. Checkpoints exclude the shared transition allowance.
 
-For machine-readable integration, the full route is slides **1–22** with seconds **[60,120,120,90,120,120,150,120,120,150,120,150,150,150,120,120,120,90,90,120,120,0]**. The sum is **2,520 seconds**, with **180 seconds reserve**, for **2,700 seconds** total.
+The 30-minute contingency uses slides **1,2,3,4,5,6,8,10,12,13,14,15,18,20,21,23,24,26,27,28,29,30,31**: 27 minutes content, one minute transitions, two minutes reserve. Do not rush all 39 slides. If five minutes are lost during the full route, skip **7,9,17,25** (5:10); preserve the source/analysis distinction, the rule-domain counterexample, Studio correction, and evaluation.
 
-## Modeled 30-minute route
+## Demonstrations and fallback
 
-Use slides **[1,2,3,5,6,7,8,9,10,12,13,14,17,18,20,21]** with seconds **[45,90,90,90,90,135,105,105,135,120,120,120,120,75,90,90]**. These sum to **1,620 seconds** (27 minutes), leaving **180 seconds reserve**.
+**Grammar, slide 15:** `PYTHONDONTWRITEBYTECODE=1 python3 scripts/historical-demo.py --output /tmp/historical-demo-20261207.json`. This reads sibling `nhe-enga` and `oldtupicorpus` without changing them. Seven output checks reproduce the selected dative, possessed noun, vocative, abá control, two nominalization alternatives, and the complete daily-food request. The two nominalizations share a surface but differ in annotations. Three orthographic renderings are also checked. The saved report includes hashes of imported Python sources. This does not rerun the December 1 42-case suite or establish corpus coverage. Show the saved slide if execution fails; execution substitutes for part of the slide’s allotted time.
 
-This route preserves present uses, source scope, the complete page-to-record-to-analysis thread, the rule-domain counterexample, and evaluation. Historical terminology, the recap table, the complete-opening interpretation, the separate revision explanation, and the Bowern comparison remain available in the notes. In the abbreviated oral transitions, distinguish the historical label from present communities and explain that the small father example belongs to the complete source unit shown on slide 9. Do not compress all 32 slides into the shorter slot.
+**Studio, slides 21–23:** introduce a different passage: **unit 0067, eporapiti umẽ, “Do not kill (people),” Araújo 1686 printed p. 5 / scan p. 41**. The images are genuine qualification-report captures of the archived native interface. The current browser application is linked on slide 22. The reviewed README/help document the browser workflow; the public help page returned HTTP 200. An authenticated session could not be inspected during this revision because the browser host was unavailable.
 
-If two early questions add five minutes to the full route, omit **4, 15, and 19** (90 + 120 + 90 = **300 seconds**). Briefly preserve the language-label caution orally; slide 9 already displays the whole invocation. Keep the source/normalization distinction and the inventory limitations. If the audience wants extended discussion sooner, switch explicitly to the shorter route.
+Before class, open the desired passage in your signed-in Studio tab. Show the source region, expand a branch, and inspect its output. Keep this read-only and within the four-minute Studio segment. If the browser is not ready within **20 seconds**, stay with the prepared captures. The review example deliberately contrasts the former output/reference *eporoapiti umẽ* with the source-based correction *eporapiti umẽ*. A matching reference can conceal the same error as a generated output.
 
-## Demonstration and fallback
+**Public consultation:** slide 31 links the corpus and Nhe’enga. The corpus search result is generated from authored expressions, not a complete independent diplomatic transcription. The earlier `rub` → `uba` / `pai` → invocation lookup was observed on 3 December, not freshly reverified interactively in this revision. Its expression-index ID and stored ground-truth ID differ. Do not promise a direct source-image link in the old explorer. The current talk does not depend on that lookup.
 
-**Lookup, slide 10.** The corpus frontend's inspected implementation supports headword, alias, gloss, attested-surface, and other searches. Lexical entries link to rendered corpus occurrences. The displayed record on slide 9 is grounded in the actual local JSONL entry `araujo_catecismo_1686:0004`; its surface, source, page, and subsection were inspected on 3 December. The source crop and manuscript separately supply the diplomatic reading and scan locator. The explorer’s expression-index identifiers are a different scheme from the ground-truth `:0004` identifier. Its attestation display does not expose all page/section fields or a direct route to that stored record or facsimile; explicitly return to the separately prepared source table and scan in the slides.
+## Reveal and backup cues
 
-Integration tested the deployed [**rub** lookup](https://kiansheik.io/oldtupicorpus/?query=rub&metric=smart&sort=best_match&dir=asc) on 3 December without screenshots. Find **uba**, gloss **pai**, open its **Attestations**, and locate the complete prayer opening. The displayed ID was **`araujo_catecismo_1686:3`**, with the expected surface and visible annotations; this is distinct from stored ground-truth ID **`:0004`**. No link to the facsimile was present in that attestation. Return explicitly to slides 9 and 7 for the stored metadata and scan. This is one successful lookup, not acceptance of the whole public application. Repeat the short check before class and do not promise a stable result count. If the lookup or network fails, return to slide 9's real record and slide 7's source crop within **20 seconds**. They support the same reasoning without fabricated search output.
+- Slide 10: printed reading, then working spelling, proposed structure, and the distinction between spelling and morphology.
+- Slides 14–16: read the whole clause before isolating the recipient; introduce time and recipient after the imperative.
+- Slide 18: reveal *abá* before the overgeneralization warning.
+- Slide 19: reveal the atomic entry after the decomposed analysis, then ask what could decide between them.
+- Slide 24: working, Potĩguara, and Olivença spellings appear separately. They are declared mappings, not universal community standards.
+- Slide 27: inclusive/exclusive lesson examples. The different expressions of thanks mentioned in notes are lexical selections, not transliterations.
+- Backups: **32** source inventory; **33** ten Araújo books; **34** complete invocation; **35** dependent-form context; **36** full ENAPOL tree (click to enlarge, Esc to close); **37** framework comparison; **38–39** references.
 
-**Execution, slide 14.** From this repository, `python3 scripts/december-demo.py` imports the sibling `nhe-enga` grammar and prints nominal/vocative output plus literal annotations. Use `--engine /path/to/nhe-enga` elsewhere. The saved `shared/december-2026/demo-output.json` records the 1 December run. It is the fallback if a new live run fails. Identify saved output by its date; do not describe it as new execution. The scheduled 2.5 minutes include switching to the fallback, so a live run is a substitution rather than additional time.
+## Focused rehearsal simulations
 
-The two-expression demonstration was rerun successfully on **3 December** during integration: `python3 scripts/december-demo.py --output /tmp/december-demo-brief-20261203.json`. Both father forms and their literal annotations were reproduced; the temporary report records imported dependency hashes. This is a fresh narrow computation check.
+These are desk-based preparation exercises, not reports of audience responses or external review.
 
-The larger **1 December** replay passed 42 specified outputs and five structural/annotation comparisons, with imported dependency hashes retained in `shared/december-2026/runtime-replay.json`. It is a focused reproduction, not whole-corpus coverage or independent linguistic validation. No fresh 42-expression replay is claimed.
-
-**Studio, optional slide 28.** The existing manuscript captures show **unit 0067, eporapiti umẽ, “Do not kill (people),” Araújo 1686 p. 5 / scan p. 41**. They come from the archived native interface, not the current browser application. They do not depict the prayer opening. Use them as a separately introduced authoring/review example when asked; never imply they are the next screen in the main prayer walkthrough. A live Studio demonstration needs its own preflight and must not require login or troubleshooting during the talk.
-
-## Optional discussion index
-
-| Slides | Use when asked about |
+| Pressure on the explanation | Prepared response / resulting edit |
 |---|---|
-| 23–24 | Nominalization and competing analyses that produce the same surface |
-| 25–26 | The Ave Maria context and the limits of participant comparison |
-| 27 | How composition is represented inside the complete invocation |
-| 28 | Authoring, reference correction, and the separate prohibition example |
-| 29 | Comparing the Araújo prayer with Bettendorff's 1800 reprint |
-| 30 | The fuller Ave Maria request and its nominal/verbal alternatives |
-| 31 | Comparison with Grammatical Framework or finite-state morphology |
-| 32 | Literal runtime annotations for the father vocative |
+| A historical linguist has never read Python | The printed line and dative descriptions precede the three-line expression. Explain each object in ordinary language; slide 16 keeps the whole clause visible. |
+| A documentarian asks what “corpus” currently means | Distinguish the archive, paired doctoral scope, and dated 160-pair baseline. Preserve independent 1618 transcription/inventory rather than treating it as an extra edition label. |
+| A participant reads normalization as an automatic correction | *tecoár → tekoar* is a spelling change; *tecoár / tocoár* requires a reading decision. Keep both images and their different editions visible. |
+| A computational visitor treats a string match as validation | The two *imoetepyra* analyses match yet preserve different annotations. The Studio correction shows output and reference sharing an error. |
+| A linguist rejects “delete final a” | Reveal *abá*, describe the supported domain, and request an attested counterexample with a locator. Do not claim a complete stress/class account. |
+| An ML researcher asks about test independence | Keep related prayers, editions, and generated variants together in evaluation design; keep constructed data identifiable. No model gains are reported. |
+| A teacher asks whether orthography adaptation proves teaching benefit | Show the actual lesson examples; separate a writing mapping from lexical choices and a learning-outcome study. |
+| Someone expects regenerated “facsimiles” to be original pages | Keep the actual source image beside a clearly proposed reading-edition view. No altered historical image or completed book-generation pipeline is claimed. |
+| Studio access fails or two questions consume five minutes | Return to the prepared captures within 20 seconds; use the 7/9/17/25 cut described above. |
+
+After the talk, record the objection, cited passage, challenged decision, and next test. Preserve unresolved alternatives; invited discussion is not endorsement or programme/community approval.
 
 ## Bibliography and source locations
 
@@ -86,29 +85,3 @@ The larger **1 December** replay passed 42 specified outputs and five structural
 - Araújo da Silva, José Romildo (Guyraakanga Potiguara). *A Língua Tupinambá nas músicas do Ritual do Toré*, “Toré Rorypaba.” Existing attributed UnB teaching-material image; no new recording or community endorsement claimed.
 - Cabral, Dherek Rinaldi. 2024. *A tradução como ferramenta de revitalização entre os Potiguara (PB): a criação de neologismos nos contextos didático, literário e virtual*. MA dissertation, USP, corrected version. Used through the submitted manuscript's discussion and bibliography.
 - Santos, Clara Carolina Souza, and Karine Silva Porto. 2020. “Revitalização e recuperação de línguas originárias: o caso Tupinambá, Olivença (Bahia).” *Cenas Educacionais* 3, e8485. Used through the submitted manuscript's discussion and bibliography.
-
-## Implementation evidence inspected for this revision
-
-- `../oldtupicorpus/historic/araujo_catecismo_1686.tu.py`: the prayer-opening expression retains its source page and subsection context.
-- `../oldtupicorpus/ground_truth/records/historic/araujo_catecismo_1686.jsonl`: record `:0004`, selected fields displayed on slide 9. Its workflow status is not evidence for a count of independently reviewed linguistic analyses.
-- `../oldtupicorpus/dictionary/build_rendered_corpus.py` and `dictionary/build_dict.py`: rendered historic expressions supply the corpus export and lexical-entry build.
-- `../oldtupicorpus/frontend/src/App.jsx` and `lib.js`: search fields, lexical attestations, and links to rendered corpus lines. This establishes an implementation path, not deployed browser acceptance.
-- `../latex/doctoral-qualification/chapters/02-sources.tex`: printed/digital locators, transcription/normalization policy, source-pipeline example, and incomplete corpus census.
-- `../latex/doctoral-qualification/chapters/06-workflow.tex` (printed chapter 9): exact identity of the archived Studio images and the prohibition/reference correction.
-
-## Discussion simulations
-
-These are preparation exercises, not reports of actual audience responses or Claire's views.
-
-| Scenario | Response grounded in the deck | Consequence for delivery |
-|---|---|---|
-| A documentarian asks whether the corpus is a full transcription | Explain that the displayed searchable corpus is rendered from authored analyses; distinguish the separately retained diplomatic reading and scan. | Preserve slides 7–10 and the incomplete inventory on 18. |
-| A computational researcher asks whether the output is independent evidence | The analyst supplies the representation and target. Execution tests consequences; source collation and grammatical argument are separate. | Use slide 17, then optional 23–24 if equal-surface alternatives would clarify. |
-| A linguist challenges the vocative rule | The father contrast is supported; *abá* shows why final-vowel deletion cannot be generalized blindly. Other classes and variants remain to be tested. | Keep slide 13 and request a precise class/domain for the next experiment. |
-| A visitor assumes two editions give two independent confirmations | Related prayers retain an edition relationship; the inventory is not a count of independent confirmations. | Return to slide 6 or 18; discuss evaluation split design. |
-| A user asks whether a tool improves teaching | No learning or reading-accuracy effect was measured by these checks. Intended users need their own tasks and control over community-specific choices. | Distinguish access, usability, and learning in slide 17; invite a bounded task proposal. |
-| Someone asks to inspect Studio | Introduce optional 28 as a different source unit in an archived interface. | Avoid presenting an unrelated screenshot as the prayer workflow. |
-| Two early questions consume five minutes | Cut slides 4, 15, and 19; retain the source thread and evaluation. | Absorbs 300 seconds without speeding up all examples. |
-| Lookup or execution fails | Switch within 20 seconds to the actual record/source crop or the explicitly dated execution transcript. | No added demo segment and no invented success. |
-
-At the end, record a proposed counterexample, its source locator, the affected decision, and what further evidence it needs. Keep unresolved alternatives. Class participation and advisory review do not confer approval by Bowern, Finbow, the committee, or a community.

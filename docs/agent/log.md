@@ -269,3 +269,10 @@
 
 - Published source `68febbc` through Pages `ee1481c`; final live matrix checks all 33 slides in nine profiles with zero text/layout/image/script/HTTP failures. Chrome/Chromium and WebKit playback pass; Firefox audio remains unconfirmed.
 - Strengthened lazy-load waits after the first live pass and added an all-page PDF validator after discovering two error pages in the initial export. Regenerated, checked fonts/privacy/text and visually reviewed the corrected media pages; replaced the PDF in Pages `5b9c0ed`. Public URL and final artifact hashes are in the handoff. No merge or organizer messages.
+
+## 2026-12-07 · English historical-linguistics talk
+
+- Rebuilt only the research talk around Kian’s agreed title and Claire’s 45-minute departmental brief, using UnB source imagery and ENAPOL’s executable dative/request. Added the source inventory and paired-edition scope, then Studio and concrete research/publication/ML/teaching uses. Thirty timed slides, one resources screen, eight backups; complete comments and revised presenter guide.
+- Added authentic report details, an enlarged ENAPOL diagram, scoped `.hist26` layouts, and a fresh seven-output/orthography demo. Kept proposed outputs and the report’s dated baseline explicit. The Studio captures are archived native UI; signed-in current browser interaction remains unverified.
+- Passed build, all 12 route models, 39-slide DOM checks, four-profile production visibility/assets/keyboard/zoom tests, and 39-page PDF text/font validation plus render review. Fixed a missing nested image path, clipped caption, raw-code parsing error, and inline-code contrast exposed by review. No Playwright screenshots were taken.
+- Updated the brief, source audit, wiki and [handoff](session-handoffs/2026-12-07-historical-linguistics.md). Local review is port 3041; temporary exports remain outside tracked deliverables. Portuguese/Chorus/qualification sources and siblings are unchanged. No merge, deployment, or organizer messages.

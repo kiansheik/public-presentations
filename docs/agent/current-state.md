@@ -1,6 +1,16 @@
 # Current State
 
-Last updated: 2026-12-06
+Last updated: 2026-12-07
+
+## December 7 English historical-linguistics revision
+
+Kian has delivered today’s presentations successfully. Only the historical talk is revised: **Auto-gloss: Executable Linguistic Representations. A Research Framework and an Old Tupi Implementation.** Tuesday **8 December, 9:30, 37 Hillhouse G-08**, English, **45 minutes plus discussion**. **39 slides / 39 notes:** 30 timed slides, a resources screen, eight backups. Modeled 42:00 content + 1:00 transitions + 2:00 reserve; a 30-minute contingency also passes route checks.
+
+The source-led sequence now covers the archive’s authors/dates/genres, paired Araújo scope, reading versus normalization, the ENAPOL dative and daily-food request, vocative domain and competing analyses, Studio, and concrete edition/dataset/orthography/teaching uses. Actual report captures remain clearly identified; proposed publication/training pipelines are not presented as completed products. The fresh seven-output replay and three orthographic realizations pass.
+
+Review **http://localhost:3041/** · **http://localhost:3041/presenter/**. [Presenter guide](../../notes/december-2026/historical-linguistics-notes.md) · [source audit](../../notes/december-2026/historical-revision-20261207.md) · [handoff](session-handoffs/2026-12-07-historical-linguistics.md). Final production checks cover all 39 slides in Chrome, Firefox, WebKit, and blocked-font projector mode with zero visibility/geometry/image/script/HTTP flags; reveals/reload/zoom pass. The temporary 39-page PDF passes text/error/font checks and received render review. This is not an aloud rehearsal or a signed-in Studio test; the latter was unavailable and has a prepared capture fallback.
+
+Portuguese, Chorus, qualification sources, sibling repositories, and tracked generated deliverables are unchanged. This historical draft is **not deployed**; the existing Portuguese publication remains current. The historical deck has been built locally for review only. Current four-deck source counts: **33 / 39 / 17 / 29 = 118**. Earlier counts and routes below are dated history.
 
 ## December 6 Portuguese Pages publication
 
