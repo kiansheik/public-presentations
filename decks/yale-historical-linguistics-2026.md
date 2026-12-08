@@ -27,7 +27,7 @@ transition: none
 
 <p class="hl-title">Executable Linguistic<br>Representations</p>
 <p class="hl-subtitle">A Research Framework<br>and an Old Tupi Implementation</p>
-<p class="hl-byline">Kian Arad Sheik · University of São Paulo<br>Advisor · Thomas Daniel Finbow</p>
+<p class="hl-byline">Kian Arad Sheik<br>PhD candidate in Linguistics · University of São Paulo<br>Advisor · Dr. Thomas Daniel Finbow</p>
 </div>
 <figure><SharedImage image="facsimile-1686-title.png" alt="Title page of Araújo's catechism, second impression, 1686" /><figcaption>Araújo · <em>Catecismo brasilico</em> · 1686</figcaption></figure>
 </div>
@@ -35,7 +35,7 @@ transition: none
 <!--
 01 · title · 30 seconds in the main route.
 Thank Claire and the department. I study Old Tupi through its surviving historical documents. I am building a corpus and an executable grammatical description together, so that a passage remains connected to the decisions used to analyze it. The talk begins with the sources, develops a small analysis, and ends with the authoring environment and uses of the resulting corpus.
-The title is the one sent to Claire on 3 December. Confirmed visit: Tuesday 8 December, 9:30 a.m., 37 Hillhouse G-08; about 45 minutes, followed by discussion. Source: author-supplied correspondence; submitted qualification report, 14 November 2026. Auto-gloss is defined on slide 13.
+The title is the one sent to Claire on 3 December. Confirmed visit: Tuesday 8 December, 9:30 a.m., 37 Hillhouse G-08; about 45 minutes, followed by discussion. Source: author-supplied correspondence; submitted qualification report, 14 November 2026. Auto-gloss is defined on slide 12.
 -->
 
 ---
@@ -64,15 +64,15 @@ Sources: submitted qualification abstract, sources, framework, and programme cha
 <div><ul class="hl-profile-bullets">
 <li><strong>Tupi-Guarani family, Tupian stock.</strong> Closely related varieties recorded along Brazil’s Atlantic coast.</li>
 <li><strong>A colonial archive.</strong> Sixteenth- and seventeenth-century missionary descriptions and translated texts, alongside Indigenous correspondence.</li>
-<li><strong>Contemporary reclamation.</strong> Potĩguara and Tupinambá de Olivença projects use historical sources in schooling and language work.</li>
-</ul><p class="hl-citation">Finbow 2025: 7–16 · Araújo da Silva 2024: 8–10<br>Santos & Porto 2020: 1–4</p></div>
+<li><strong>Contemporary reclamation.</strong> Potĩguara, Tupinambá de Olivença, and Tupinakyîa (Tupiniquim, Espírito Santo): historical sources in schooling and language work.</li>
+</ul><p class="hl-citation">Finbow 2025: 7–16 · Araújo da Silva 2024: 8–10<br>Santos & Porto 2020: 1–4 · Secult-ES 2026</p></div>
 <div class="hl-author-map"><HistoricalSourcePage image="portuguese/coastal-distribution-kian.png" alt="Kian Sheik’s map of estimated sixteenth-century coastal distributions" caption="Map by Kian Sheik · approximate sixteenth-century distributions" label="Enlarge map" /></div>
 </div>
 
 <!--
 03 · language · 90 seconds in the main route.
 This is the exact map used in the completed Portuguese presentation: portuguese/coastal-distribution-kian.png, identical to latex/mestrado/rendtrans.png. The previously selected tupi-dist-mapa.jpg was the wrong asset despite its caption. Preserve the full legend and light background. The colored areas are approximate; Tapuia is a historical category, not one linguistic family. Old Tupi is a modern research designation, not necessarily the self-name of every polity shown.
-Historical sources are relevant to distinct current community projects. Do not present one orthography or educational policy as shared by all communities or claim that these projects endorse my tools. Nheengatu is a living language with its own history, not simply another spelling of Old Tupi.
+Historical sources are relevant to distinct current community projects. Tupinakyîa involves Tupiniquim school meetings and study groups in Aracruz, Espírito Santo; Secult-ES, 6 May 2026, https://secult.es.gov.br/projeto-valoriza-lingua-originaria-do-povo-tupinikim-em-aracruz. Its app, booklet, and documentary were planned outputs in that account, not verified completed products. Do not present one orthography or educational policy as shared by all communities or claim that these projects endorse my tools. Nheengatu is a living language with its own history, not simply another spelling of Old Tupi.
 Sources: Finbow 2025, A Sociophilological Account..., pp.7–9,12–16, https://cadernos.abralin.org/index.php/cadernos/article/view/806; José Romildo Araújo da Silva / Guyraakanga Potiguara 2024, Tupi Potiguara Kuapa, pp.8–10; Santos & Porto 2020, Revitalização e recuperação de línguas originárias: o caso Tupinambá, Olivença (Bahia), pp.1–4, https://www.revistas.uneb.br/index.php/cenaseducacionais/article/view/8485. Map provenance: portuguese-map-20261206.md. This is contextual orientation before the unchanged source inventory.
 -->
 
@@ -81,16 +81,16 @@ Sources: Finbow 2025, A Sociophilological Account..., pp.7–9,12–16, https://
 # A grammatical orientation
 
 <ul class="hl-typology-bullets">
-<li><strong>Agglutinative morphology.</strong> Prefixes and suffixes combine person, derivation, and other grammatical information around lexical roots.</li>
+<li><strong>Agglutinative morphology.</strong> Prefixes, suffixes, and mono- and disyllabic reduplication express grammatical distinctions.</li>
 <li v-click="1"><strong>Active–stative person-marking patterns.</strong> Traditionally described as split-S; the overall alignment analysis is debated.</li>
 <li v-click="2"><strong>Clause-sensitive realization.</strong> A preposed adverbial can trigger Indicative II, changing the predicate’s morphology and argument marking.</li>
 </ul>
 <p v-click="3" class="hl-emphasis">To generate a form, the grammar may need information beyond the word itself.</p>
-<p class="hl-citation">Ferraz Gerardi 2023: 24, 128 · Vieira 2014: 675–677<br>Anchieta 1595, ch. IX, ff. 39v–40r</p>
+<p class="hl-citation">Ferraz Gerardi 2023: 24, 128 · Rodrigues & Cabral 2012: 541<br>Vieira 2014: 675–677 · Anchieta 1595, ch. IX, ff. 39v–40r</p>
 
 <!--
 04 · typology · 90 seconds in the main route.
-Agglutinative is a useful orientation, not a claim that every boundary has one invariant exponent. Gerardi describes Tupinambá as mildly agglutinating (p.24) and reports the traditional active–stative/split-intransitive classifications (p.128), while arguing for a nominative–accusative account. Accordingly, describe the active/stative marking patterns without attributing an unqualified split-S consensus to him.
+Agglutinative is a useful orientation, not a claim that every boundary has one invariant exponent. Rodrigues & Cabral 2012, “Tupían,” p.541, describe monosyllabic and disyllabic reduplication in Tupinambá, with event-multiplicity and frequentative readings; this is not a claim that every described pattern is implemented in my grammar. Gerardi describes Tupinambá as mildly agglutinating (p.24) and reports the traditional active–stative/split-intransitive classifications (p.128), while arguing for a nominative–accusative account. Accordingly, describe the active/stative marking patterns without attributing an unqualified split-S consensus to him.
 The preposed-adverbial construction is often called Indicative II or circumstantial. Vieira analyzes its trigger as focused material, distinct from a co-occurring topic; a topicalized constituent can intervene. Anchieta’s description includes a second-person exception. Position alone is therefore not an unrestricted mechanical rule for every adverb, subject, or discourse context. The phrase “clause-sensitive” replaces “unconnected elements”: the expressions are related grammatically even if not adjacent in the string. Later dependent-form examples also require the containing predication and participant relations.
 Sources: Fabrício Ferraz Gerardi 2023, A Role and Reference Grammar Description of Tupinambá, pp.24,128, https://doi.org/10.15496/publikation-83610; Marcia Maria Damaso Vieira 2014, A Manifestação de Tópico e Foco em Línguas da Família Tupi-Guarani, DELTA30(spe):659–683, pp.675–677 and n.19, https://doi.org/10.1590/0102-445075991809767769; Anchieta1595 ch.IX ff.39v–40r; qualification 11-prayer.tex, dependent-forms section. This is not a claim that my model implements Vieira’s entire syntactic account.
 -->
@@ -104,6 +104,7 @@ Sources: Fabrício Ferraz Gerardi 2023, A Role and Reference Grammar Description
 <tr><td>Staden · 1557<br>Thevet · 1557/58</td><td>Words, names, and accounts of encounters</td></tr>
 <tr><td>Gândavo · 1576<br>Léry · 1578</td><td>Colonial description; dialogue, vocabulary, and song</td></tr>
 <tr><td>Soares de Sousa · 1587<br>Cardim · late 1500s</td><td>Lexicon, peoples, and reported language distributions</td></tr>
+<tr><td>Pero de Castilho · 1613</td><td><em>Nomes das partes do corpo humano</em><br>Anatomical vocabulary and person forms</td></tr>
 <tr><td>d’Abbeville · 1614<br>d’Évreux · 1615</td><td>Missionary accounts from Maranhão</td></tr>
 </tbody></table>
 <figure><DeckImage image="cardimtratados.png" alt="Passage from Fernão Cardim's account of coastal peoples and languages" /><figcaption>Cardim · a colonial account of peoples and languages</figcaption></figure>
@@ -112,7 +113,7 @@ Sources: Fabrício Ferraz Gerardi 2023, A Role and Reference Grammar Description
 <!--
 05 · accounts · 60 seconds in the main route.
 This is a map of the archive, not a list to read aloud in full. These works preserve different amounts of language. A name or word embedded in a European account is not equivalent to an extended dialogue. Léry is particularly useful for reported interaction and song; the Maranhão accounts extend the geographic and documentary setting.
-Dates here identify works or composition periods, not necessarily the later printed copies consulted. Thevet's 1557/58 publication dating is retained as a range; Soares's 1587 is the text date. Cardim's texts circulated and were published later. Source inventory adapted from the author's UnB deck, source cards and timeline. These contextual sources are not all encoded in the current working corpus.
+Dates here identify works or composition periods, not necessarily the later printed copies consulted. Thevet's 1557/58 publication dating is retained as a range; Soares's 1587 is the text date. Cardim's texts circulated and were published later. Castilho's Nomes das partes do corpo humano, pella lingua do Brasil is a 1613 manuscript, separately edited by Plínio Ayrosa in 1937; it is distinct from the anonymous VLB. Its fuller title specifies first-, second-, and third-person forms. Sources: CEDOCH-USP https://cedoch.fflch.usp.br/ficha004 and edition catalogue https://bibliotecadigital.mj.gov.br/handle/1/7907. Do not imply an anatomical treatise or assign Castilho authorship of the whole VLB. Source inventory adapted from the author's UnB deck, source cards and timeline. These contextual sources are not all encoded in the current working corpus.
 -->
 
 ---
@@ -225,24 +226,6 @@ The speaker group excludes the addressee. The nominal/vocative contrast will be 
 
 ---
 
-# The passage remains identifiable
-
-<div class="hl-record">
-<div><b>Document</b><p>Araújo · 1686<br><em>Padre Nosso</em></p></div>
-<div><b>Location</b><p>Printed p. 1<br>Physical PDF p. 37</p></div>
-<div><b>Reading</b><p>Source image<br>Diplomatic text</p></div>
-<div><b>Analysis</b><p>Normalized target<br>Auto-gloss and review</p></div>
-</div>
-<figure class="hl-record-source"><SharedImage image="araujo-invocation-crop.png" alt="Located Araújo invocation used throughout the analysis" /><figcaption>Invocation: “Our Father, who art in heaven, hallowed be thy name.”</figcaption></figure>
-<p class="hl-emphasis">A correction should lead back to the same passage and the decision it changes.</p>
-
-<!--
-12 · record · 45 seconds in the main route.
-The record identifier is araujo_catecismo_1686:0004 in the ground-truth JSONL; printed p.1 is scan p.37 in the selected digitization. Source regions, transcriptions, analysis drafts, and review have related but distinct records in the authoring workflow. This diagram describes the linked scholarly record, not a screenshot of a single database row.
-A public corpus entry can display generated text without being a diplomatic transcription. The explorer uses a different expression-index identifier and does not expose every source-locator field. Do not promise a direct scan link from its attestation if it is absent. Sources: inspected ground-truth entry and corpus code; qualification Sources and Studio chapters.
--->
-
----
 
 # An auto-gloss
 
@@ -251,7 +234,7 @@ A public corpus entry can display generated text without being a diplomatic tran
 <p v-click="1">I supply the analysis. Running it makes its consequences available for comparison.</p>
 
 <!--
-13 · definition · 75 seconds in the main route.
+12 · definition · 75 seconds in the main route.
 Define the term once in ordinary language. The analysis retains lexical choices, operations, and relations. Realization calculates a form in context, then an orthographic renderer writes it. “Auto” does not mean that an algorithm discovers or validates the interpretation for me.
 Pydicate is the framework; the Old Tupi implementation supplies language-specific lexical and grammatical behavior. Python is a convenient notation for constructing the objects. Operators are not automatically claims that a particular formal syntactic theory is correct. Sources: qualification abstract, framework chapter, and AUTHOR_STYLE.md definition.
 -->
@@ -269,12 +252,18 @@ $$
 <div><p><b>M⁻, M⁺</b><span><strong>Modifier lists</strong><br>Preceding and following material</span></p><p><b>F</b><span><strong>Settings</strong><br>Constructional and variant choices</span></p><p><b>π</b><span><strong>Principal link</strong><br>The containing expression that supplies context</span></p></div>
 </div>
 
-$R_L(p,k)$ gives the form; $A_L(p,k)$ gives its annotated output.
+<div class="hl-realization-functions">
 
-<p class="hl-caption">L = language · k = context · p may be a lexical or composed expression</p>
+$R_L(p,k)$: **surface-form realization** — the resulting written string.
+
+$A_L(p,k)$: **annotated realization** — the string with tags on its realized parts.
+
+</div>
+
+<p class="hl-caption">Realization functions for language L and context k · p is a lexical or composed expression</p>
 
 <!--
-14 · formal-model · 90 seconds in the main route.
+13 · formal-model · 90 seconds in the main route.
 This is the submitted report’s exact compact notation, introduced only after the ordinary-language definition. Read the tuple as a summary of what an expression retains, not as a seven-item formula the audience must memorize. ℓ is the stored lexical value, not necessarily a morphological root. c is an analytical category. A retains ordered argument positions, interpreted by the construction. M−/M+ are modifier storage lists; their names do not establish linguistic adjuncthood or every final word position. F summarizes constructional settings. π links a dependent to its containing expression, providing the nonlocal context mentioned in the language profile.
 The realization functions R_L(p,k) and A_L(p,k) name plain and annotated outputs in language L and context k. The tuple summarizes selected ordinary object fields, not a new storage format or an exhaustive theory of evidence. Source readings, definitions, identifiers, reviews, further composition links, and annotation records remain connected resources. The framework’s “predicate” is broader than a truth-valued predicate: nouns, particles and postpositions also participate.
 Source: submitted qualification04-framework.tex, Terms and a minimal formal description, table tuple-map and sections tuple-lexical through tuple-principal; realization comparison at lines190–196. This is the language-general descriptive proposal; the current base implementation still contains Tupi-specific dependencies. No second-language validation is implied.
@@ -291,12 +280,12 @@ Source: submitted qualification04-framework.tex, Terms and a minimal formal desc
 <tr><td><code>+p</code> <small>(pronoun)</small></td><td>Suppresses the independent word while retaining person marking.</td></tr>
 <tr><td><code>P &lt;&lt; D</code> / <code>D &gt;&gt; P</code></td><td>Links dependent D to principal P, following / preceding it.</td></tr>
 <tr><td><code>.voc()</code> / <code>.var(n)</code></td><td>Selects vocative realization / a numbered variant.</td></tr>
-<tr><td><code>.eval()</code><br><code>.eval(annotated=True)</code></td><td>Calculates the plain form / the form with annotation tags.</td></tr>
+<tr><td><code>.eval()</code><br><code>.eval(annotated=True)</code></td><td>Realizes the surface string / the string with annotation tags.</td></tr>
 </tbody></table>
 <p class="hl-caption">Operators construct the analysis; language-specific rules realize its forms.</p>
 
 <!--
-15 · operators · 75 seconds in the main route.
+14 · operators · 75 seconds in the main route.
 This is a reading key before the first concrete Pydicate expression or tree. For the next worked case emphasize multiplication, variant selection, and evaluation. The other rows orient later diagrams and optional examples; do not teach Python syntax in full. p, x and y stand for expression objects; P and D label principal and dependent. Method names select settings or request output; they are grouped here for practical reading although they are not all Python operators.
 The multiplication symbol is composition/argument application, not numerical multiplication. Base behavior appends the second expression to the first expression’s argument list, but noun/postposition/deverbal overrides mean that this is not a universal head-direction or word-order claim. The grammatical class determines the relation. Binary plus and unary plus do different jobs. In the verbal clause diagnostics P<<D attaches following D to P and D>>P attaches preceding D to P; language classes have special cases. Negation toggles a setting; it is not arithmetic subtraction.
 Sources: qualification04-framework.tex, argument application, composition and contextual links, and11-prayer.tex dependent-form diagnostics. Read-only runtime inspection: Predicate __mul__, __add__, __neg__, __lshift__, __rshift__, Tupilang Pronoun __pos__, and class overrides. No exponentiation operator is introduced. The table describes implemented notation, not a universal inventory of linguistic operations.
@@ -313,7 +302,7 @@ Sources: qualification04-framework.tex, argument application, composition and co
 <div v-click="1" class="hl-dative"><p class="hl-form">supé</p><p><strong>DAT · “to, for”</strong><br>A reusable postposition in the executable analysis.</p></div>
 
 <!--
-16 · supe · 75 seconds in the main route.
+15 · supe · 75 seconds in the main route.
 Reuse the strong ENAPOL comparison, translating the explanation for linguists. Anchieta describes the dative and explicitly lists special forms with personal pronouns; the visible crop includes orébe. Gerardi supplies a modern descriptive analysis. I draw on this scholarship to make a reusable object whose behavior can be checked.
 The three notations do not erase the differences between the descriptions. In particular, choosing a written variant is not discovery of that variant. Sources: unchanged ENAPOL anchietaSupe.png and gerardiSupe.png; ENAPOL notes, slide 4; qualification framework and development chapters. The exact folio/page of these existing crops has not been independently recovered in this revision, so none is invented on the slide.
 -->
@@ -322,12 +311,13 @@ The three notations do not erase the differences between the descriptions. In pa
 
 # The daily-food request
 
-<figure class="hl-strip hl-bread"><EnapolImage image="araujoPaiNosso" alt="Araújo 1686 printed page 2, daily-food request" /><figcaption>Araújo · 1686 · p. 2</figcaption></figure>
-<HistoricalBreadGloss />
-<p class="hl-gloss-key">EXCL exclusive · NA non-active · R relational · REF referential · NMLZ nominalizer</p>
+<div class="hl-glossed-example">
+<div><figure class="hl-strip hl-bread"><EnapolImage image="araujoPaiNosso" alt="Araújo 1686 printed page 2, daily-food request" /><figcaption>Araújo · 1686 · p. 2</figcaption></figure><HistoricalBreadGloss /></div>
+<HistoricalGlossKey />
+</div>
 
 <!--
-17 · bread · 120 seconds in the main route.
+16 · bread · 120 seconds in the main route.
 Read the whole normalized request and its translation before focusing on the dative. The longer phrase supplies the thing given, the imperative identifies the action and addressee, kori supplies “today,” and orébe supplies the recipients. The source's spacing and line break do not expose this structure for us.
 The segmented gloss follows qualification10-development.tex, ex:daily-bread, rather than inferred English segmentation. Read the free translation first, then identify the recipient; detailed food nominalization can remain for questions. The normalized string is freshly reproduced from the actual Araújo expression at list index 6. Typographic apostrophes on the slide correspond to the straight apostrophes in the execution transcript; they are not a diplomatic transcription. The source crop is printed page 2. Source: current corpus expression; ENAPOL slide 6; qualification development chapter. Return to this sentence if an audience member asks what the code is supposed to explain.
 -->
@@ -343,7 +333,7 @@ The segmented gloss follows qualification10-development.tex, ex:daily-bread, rat
 <div v-click="1" class="hl-annotation"><p><code>recipient.eval(annotated=True)</code></p><div class="hl-annotation-parts"><div><strong>oré</strong><code>[PATIENT_PREFIX:1ppe]</code></div><div><strong>be</strong><code>[POSTPOSITION:DATIVE]</code></div></div><p class="hl-caption">The pronominal-series tag and the dative tag remain attached to their realized parts.</p></div>
 
 <!--
-18 · execute · 130 seconds in the main route.
+17 · execute · 115 seconds in the main route.
 Explain the expression before the code. Multiplication composes the two units; variant1 selects orébe from the documented alternatives. Read the ordinary gloss “to/for us,” then reveal the actual annotated evaluation. This is the literal runtime string oré[PATIENT_PREFIX:1ppe]be[POSTPOSITION:DATIVE], line-broken between its two chunks for display. No tag has been invented or renamed.
 PATIENT_PREFIX is the implementation’s name for the pronominal series, not a claim that the recipient has the semantic role patient. In this giving construction its role is recipient. 1ppe labels first-person plural exclusive; DAT marks the relation. The code preserves these annotations even though the written output is one word. Qualification10-development.tex explicitly distinguishes the series label from the semantic role. The current realizer selects stored pronominal forms and uses separate supé with other nominal hosts.
 Optional execution substitutes for explaining the saved output: PYTHONDONTWRITEBYTECODE=1 python3 scripts/historical-demo.py. The feedback revision also reproduces both dative variants and the three full-clause spelling mappings. These controlled outputs are not a grammar-accuracy score.
@@ -351,18 +341,41 @@ Optional execution substitutes for explaining the saved output: PYTHONDONTWRITEB
 
 ---
 
+# From an analysis to a corpus entry
+
+<div class="hl-report-views">
+<div>
+<figure><SharedImage image="historical/qualification-daily-food-source.png" alt="Qualification report excerpt: historical source and generated daily-food request" /><figcaption>“Give us today our food of each day.”</figcaption></figure>
+<p>One structure supplies text, morpheme annotations, and lexical links.</p>
+<p v-click="1">Group realized occurrences under lexical headwords.</p>
+<p class="hl-corpus-link"><a href="https://kiansheik.io/oldtupicorpus/?query=uba&amp;metric=headword&amp;sort=best_match&amp;dir=asc" target="_blank" rel="noopener noreferrer">Open corpus explorer ↗</a><br><span>Headword → attested forms → complete passages</span></p>
+</div>
+<div><HistoricalSourcePage image="historical/qualification-daily-food-features.png" expandedImage="historical/qualification-daily-food-page.png" alt="Qualification report: emitted morphemes and features for the daily-food request" caption="Qualification report · p. 283 · extracts from the same entry" label="Open complete report page" /></div>
+</div>
+
+<!--
+18 · outputs · 90 seconds in the main route.
+Immediately after the dative execution, show what the whole encoded request can supply. These are unchanged crops from the submitted qualification report, printed p.283 / physical PDF291, Passage7. The full page opens from the feature table. It preserves the source region (Araújo1686 printed p.2, scan38), normalized reference, 15 emitted pieces, and the beginning of the composition table. Its continuation on p.284 also contains the expression and lexical declarations. Explain one or two rows, not the whole table. This is one report layout derived from the structure, not a limit on its possible outputs: choose a surface reading, selected features, a full composition, lexical index, or a teaching view as needed.
+The report page records workflow status “approved,” but explicitly states no saved diplomatic transcription, translation, selected source check, or independent linguistic review. Do not equate that label with external validation. The English translation on the slide comes from the worked gloss, not a saved translation field in that entry. Crops remove surrounding furniture for legibility; the complete page retains the evidence statement. Exact report SHA256 and crop bounds are in historical-outputs-sources-20261208.md.
+Optional public demo within this allocation: the link opens headword uba (“father”). Open Attestations; compare tuba, oré rub, tubamo, and nde ruba in their complete passages, letting the interface show each occurrence and annotations. The source code groups encoded occurrences by lexical headword/category; it is not a separately exhaustive list of all possible inflections. Explain that the representation can support minimally or maximally detailed products. Keep the corpus tab ready; if it is not ready within20 seconds, use these report extracts and continue. Do not imply that every explorer entry includes the original scan or a diplomatic transcription. The earlier unclear “passage remains identifiable” diagram is replaced by this actual output.
+Sources: submitted qualification corpus appendix p.283–284; oldtupicorpus dictionary/build_entries.py31–73,110–174, utils.py150–176, frontend/lib.js397–476, frontend/App.jsx732–770. Public root returned successfully on8December; current live counts and every interaction are not independently verified.
+-->
+
+---
+
 # The rest of the clause stays available
 
-<HistoricalBreadGloss />
+<div class="hl-glossed-example hl-clause-example"><div><HistoricalBreadGloss />
 <div class="hl-clause hl-clause-compact">
-<div class="hl-clause-main"><b>Giving · imperative</b><p><em>eîme’eng</em></p><span>giver: you<br>thing given: our food for each day</span></div>
+<div class="hl-clause-main"><b>Giving · imperative</b><p><em>eîme’eng</em></p><span>giver: you<br>given: our daily food</span></div>
 <div v-click="1"><b>Time</b><p><em>kori</em></p><span>today</span></div>
 <div v-click="2"><b>Recipient</b><p><em>orébe</em></p><span>oré + supé</span></div>
 </div>
+</div><HistoricalGlossKey /></div>
 <p v-click="3" class="hl-caption">The analysis retains both the internal structure of each expression and its role in this clause.</p>
 
 <!--
-19 · composition · 90 seconds in the main route.
+19 · composition · 75 seconds in the main route.
 Keep the linguistic relations readable; do not ask the audience to parse the entire Python expression. This is a simplified explanatory diagram of the encoded request, not a claim that the runtime is only a phrase-structure tree. The fuller composition is available in the backup. In this implementation the dative is attached through the expression's composition/adjunct mechanism; “recipient” here names its interpreted role, not a claim about the implementation's argument-number slot.
 The food phrase itself is composed and nominalized. Shared lexical objects can participate in other passages, which is why revising one rule can have consequences beyond this sentence. Source: actual Araújo expression at index 6; qualification framework/development chapters; ENAPOL generated tree.
 -->
@@ -396,7 +409,7 @@ Sources: Araújo 1686 p.1; Anchieta 1595, chapter IV, ff.8r–8v (recto misnumbe
 <p v-click="2">Lexical class, stress, and the reported consonant alternatives belong in the comparison.</p>
 
 <!--
-21 · domain · 90 seconds in the main route.
+21 · domain · 75 seconds in the main route.
 The second row challenges an overgeneralization immediately. Abá retains its stressed final vowel. The current implementation reproduces the illustrated father and abá contrasts; that does not amount to a complete stress-sensitive account of every lexical class. Anchieta also reports a b/p alternative that needs to remain visible rather than being erased by one selected output.
 A useful criticism names a domain and an attested counterexample that would require us to revise it. I would welcome that kind of feedback at the end. Source: Anchieta 1595, chapter IV, ff.8r–8v; qualification worked descriptive specification. The rule-domain issue is linguistic, not merely a software error.
 -->
@@ -420,15 +433,14 @@ Do not claim that this slide establishes the historical derivation of “honor.�
 
 ---
 
-# Revising an analysis
+# Bootstrapping the corpus and grammar
 
-<div class="hl-loop"><div><b>1</b><p>Read a passage</p></div><div><b>2</b><p>Propose an analysis</p></div><div><b>3</b><p>Generate and compare</p></div><div><b>4</b><p>Revise a reading, entry, rule, or structure</p></div><div><b>5</b><p>Rerun earlier passages</p></div></div>
-<p v-click="1" class="hl-emphasis">Each accepted comparison becomes a regression test.</p>
-<p v-click="2">A new rule should explain its new case and make its effects on earlier cases visible.</p>
+<HistoricalBootstrappingCycle />
+<p class="hl-caption">Each accepted comparison becomes a regression test for the shared grammar.</p>
 
 <!--
 23 · regression · 75 seconds in the main route.
-This is the methodological center of the ENAPOL talk, now with time to explain the scholarly decisions. The reference is the stored comparison target, not an infallible truth. A failure can come from transcription, normalization, lexical classification, composition, or a shared realization rule. A good correction records which decision changed and why.
+This is the methodological center of the ENAPOL talk, now with time to explain the scholarly decisions. Its native source/structure/output/comparison/revision/regression/next-line flowchart is adapted into an English clockwise cycle. Source and structure become “encode a source line”; acceptance is explicit. Follow the gold path: encode, generate, compare, accept a supported case, rerun every accepted passage, then take the next line. The dashed branches return mismatches and regressions to revision before proceeding. The reference is the stored comparison target, not an infallible truth. A failure can come from transcription, normalization, lexical classification, composition, or a shared realization rule. A good correction records which decision changed and why.
 “Regression test” means repeating an earlier comparison after a change. It does not replace grammatical argument. The next Studio example is useful precisely because a matching target once concealed a discrepancy with the printed source. Sources: ENAPOL cumulative-revision slide; qualification Studio, development, and evaluation chapters.
 -->
 
@@ -616,6 +628,7 @@ The author confirmed the qualification date in the current request. Keep a recor
 <p><strong>Corpus explorer</strong><br><a href="https://kiansheik.io/oldtupicorpus/">kiansheik.io/oldtupicorpus</a></p>
 <p><strong>Nhe’enga dictionary and tools</strong><br><a href="https://kiansheik.io/nhe-enga/">kiansheik.io/nhe-enga</a></p>
 <p><strong>Studio and contributor guide</strong><br><a href="https://studio.academiatupi.com/help">studio.academiatupi.com/help</a></p>
+<p><strong>Community dictionary and neologisms</strong><br><a href="https://neo.academiatupi.com/">neo.academiatupi.com</a></p>
 <p><strong>Code and research in progress</strong><br><a href="https://github.com/kiansheik">github.com/kiansheik</a></p>
 </div>
 <p class="hl-caption">Kian Arad Sheik · University of São Paulo</p>
@@ -635,7 +648,7 @@ The public corpus consists of generated representations from authored analyses, 
 <table class="hl-compact"><thead><tr><th>Material</th><th>Authors / dates</th><th>Comparative use</th></tr></thead><tbody>
 <tr><td>Early accounts</td><td>Staden; Thevet · 1557/58<br>Gândavo · 1576; Léry · 1578</td><td>Lexicon, reported speech, and encounter settings</td></tr>
 <tr><td>Description and ethnography</td><td>Soares · 1587; Cardim · late 1500s<br>d’Abbeville · 1614; d’Évreux · 1615</td><td>Geographic and documentary comparison</td></tr>
-<tr><td>Grammars and vocabulary</td><td>Anchieta · 1595; Figueira · early 1600s<br>VLB manuscript tradition</td><td>Rules, paradigms, meanings, and examples</td></tr>
+<tr><td>Grammars and vocabulary</td><td>Anchieta · 1595; Figueira · early 1600s<br>VLB; Castilho’s anatomy glossary · 1613</td><td>Rules, paradigms, meanings, and examples</td></tr>
 <tr><td>Extended religious texts</td><td>Anchieta; Araújo · 1618/1686<br>Bettendorff · 1687; reprint 1800</td><td>Construction and discourse in translated genres</td></tr>
 <tr><td>Other situated texts</td><td>Chorus · 1619<br>Potĩguara letters · 1645</td><td>Performance and political correspondence</td></tr>
 </tbody></table>

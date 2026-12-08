@@ -1,6 +1,14 @@
 # Current State
 
-Last updated: 2026-12-07
+Last updated: 2026-12-08
+
+## December 8 credentials, corpus outputs, and bootstrapping
+
+The English talk remains **42 slides / 42 notes**, with **42:00 content + 1:00 transitions + 2:00 reserve** in the main route and a 30-minute contingency. The cover now gives **PhD candidate in Linguistics** and **Dr. Thomas Daniel Finbow**. The overview includes Tupinakyîa (Tupiniquim, Espírito Santo), mono-/disyllabic reduplication, and Castilho’s 1613 anatomy glossary, distinguished from its 1937 edition.
+
+**Formal model13, operators14, glossed request16, executable dative17, actual report/corpus output18, clause19, bootstrapping23.** The unclear record diagram is replaced with source/text/features extracts from the submitted qualification, printed p.283, plus complete-page enlargement and a direct corpus-headword demo link. Upper-right gloss tables appear on16/19. Realization functions explicitly produce surface strings and annotated strings. Resources34 now includes the neologism dictionary. The ENAPOL cycle on23 connects the worked analysis to Studio.
+
+Review **http://localhost:3041/** · [report outputs](http://localhost:3041/18) · [bootstrapping](http://localhost:3041/23). [Current handoff](session-handoffs/2026-12-08-historical-outputs.md) · [presenter guide](../../notes/december-2026/historical-linguistics-notes.md) · [source audit](../../notes/december-2026/historical-outputs-sources-20261208.md). Temporary exports are in `/tmp/yale-historical-review-20261208/`. Build, timing, runtime, and PDF checks pass. All42 slides pass Chrome/Firefox/WebKit and blocked-font projector checks; report enlargement, cycle, and navigation pass. Revised PDF layouts were visually reviewed. Other decks, tracked deliverables, and sibling repositories remain unchanged. No historical deployment; preceding states below are dated history.
 
 ## December 7 author feedback and formal-model introduction
 

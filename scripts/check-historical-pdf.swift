@@ -14,6 +14,7 @@ guard let doc = PDFDocument(url: url), let cg = CGPDFDocument(url as CFURL) else
 require(doc.pageCount == 42, "Expected 42 pages.")
 require(doc.page(at: 0)!.string?.contains("Auto-gloss") == true, "Incorrect cover.")
 require(doc.page(at: 0)!.string?.contains("8 DECEMBER 2026") == true, "Incorrect cover date.")
+require(doc.page(at: 0)!.string?.contains("PhD candidate in Linguistics") == true, "Cover credentials missing.")
 var links = 0
 func checkFont(_ font: CGPDFDictionaryRef) {
     var descriptor: CGPDFDictionaryRef?
@@ -60,6 +61,6 @@ for i in 0..<doc.pageCount {
         }, nil)
     }
 }
-require(doc.page(at: 17)!.string?.contains("orébe") == true, "Executable dative example missing.")
+require(doc.page(at: 16)!.string?.contains("orébe") == true, "Executable dative example missing.")
 require(doc.page(at: 38)!.string?.contains("encoded daily-food request") == true, "Diagram backup missing.")
 print("42 readable pages; correct title/date; embedded fonts checked; \(links) links; no export-error pages.")

@@ -1,7 +1,7 @@
 <script setup>
 import { ref, nextTick, onMounted, onBeforeUnmount } from 'vue'
 import SharedImage from './SharedImage.vue'
-defineProps({ image: { type: String, required: true }, alt: { type: String, required: true }, caption: { type: String, default: '' }, label: { type: String, default: 'Enlarge diagram' } })
+defineProps({ image: { type: String, required: true }, expandedImage: { type: String, default: '' }, alt: { type: String, required: true }, caption: { type: String, default: '' }, label: { type: String, default: 'Enlarge diagram' } })
 const expanded = ref(false)
 const opener = ref(null)
 const closer = ref(null)
@@ -28,7 +28,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', key, true))
   <Teleport to="body">
     <div v-if="expanded" class="hl-source-dialog" role="dialog" aria-modal="true" :aria-label="alt" @click.self="close">
       <button ref="closer" type="button" @click.stop="close">Back to slide · Esc</button>
-      <SharedImage :image="image" :alt="alt" />
+      <SharedImage :image="expandedImage || image" :alt="alt" />
     </div>
   </Teleport>
 </template>

@@ -17,7 +17,7 @@
 .hist26 .hl-cover .kicker{font-size:16px;line-height:1.55;margin:0}
 .hist26 .hl-cover .hl-title{font-size:35px;line-height:1.22;color:#fff1c6;margin:20px 0}
 .hist26 .hl-cover .hl-subtitle{font-size:27px;margin:22px 0}
-.hist26 .hl-cover .hl-byline{font:20px/1.5 Arial,sans-serif;margin-top:35px}
+.hist26 .hl-cover .hl-byline{font:19px/1.5 Arial,sans-serif;margin-top:30px}
 .hist26 .hl-cover img{width:100%;height:440px;max-height:440px}
 .hist26 .hl-strip img{width:100%;height:235px;max-height:235px;object-fit:contain}
 .hist26 .hl-strip figcaption{text-align:center}
@@ -26,8 +26,8 @@
 .hist26 .hl-opening p{margin:8px 0}
 .hist26 .hl-map img{height:435px!important;max-height:435px!important}
 .hist26 .hl-catalog{display:grid;grid-template-columns:1.55fr .8fr;gap:30px;align-items:center}
-.hist26 .hl-catalog table{font-size:23px;margin:0}
-.hist26 .hl-catalog td{padding:13px 8px}
+.hist26 .hl-catalog table{font-size:22px;margin:0}
+.hist26 .hl-catalog td{padding:10px 8px}
 .hist26 .hl-catalog th{padding:8px}
 .hist26 .hl-catalog img{width:100%;height:340px;max-height:340px}
 .hist26 .hl-description{grid-template-columns:.85fr 1.1fr}
@@ -107,10 +107,10 @@
 .hist26 .hl-evaluation p{font-size:26px;line-height:1.5}
 .hist26 .hl-questions{margin:35px 0 42px}
 .hist26 .hl-questions p{font-size:30px;border-left:3px solid #dcc06a;padding-left:24px;margin:0 0 29px}
-.hist26 .hl-resource-list{display:grid;grid-template-columns:1fr 1fr;gap:20px 40px;margin:35px 0}
-.hist26 .hl-resource-list p{font-size:27px;line-height:1.6}
-.hist26 .hl-compact{font-size:21px;margin:0}
-.hist26 .hl-compact td{padding:12px 10px}
+.hist26 .hl-resource-list{display:grid;grid-template-columns:1fr 1fr;gap:14px 40px;margin:25px 0}
+.hist26 .hl-resource-list p{font-size:25px;line-height:1.45;margin:12px 0}
+.hist26 .hl-compact{font-size:20px;margin:0}
+.hist26 .hl-compact td{padding:10px}
 .hist26 .hl-book-table{font-size:22px;margin:0}
 .hist26 .hl-book-table td{padding:12px}
 .hist26 .hl-bibliography{font-size:22px;line-height:1.35}
@@ -127,8 +127,8 @@
 .hist26 .hl-project-bullets{font-size:30px;line-height:1.45;margin:35px 0 30px;padding-left:30px}
 .hist26 .hl-project-bullets li{margin:23px 0;padding-left:8px}
 .hist26 .hl-geography{display:grid;grid-template-columns:1fr 1.08fr;gap:35px;align-items:start}
-.hist26 .hl-profile-bullets{font-size:25px;line-height:1.35;padding-left:24px;margin:0}
-.hist26 .hl-profile-bullets li{margin:0 0 23px;padding-left:4px}
+.hist26 .hl-profile-bullets{font-size:24px;line-height:1.35;padding-left:24px;margin:0}
+.hist26 .hl-profile-bullets li{margin:0 0 19px;padding-left:4px}
 .hist26 .hl-author-map .hl-source-open img{height:365px;max-height:365px;background:#f5f3eb;padding:8px;object-fit:contain}
 .hist26 .hl-citation{font:17px/1.4 Arial,sans-serif;color:#c6ced1;margin-top:22px}
 .hist26 .hl-typology-bullets{font-size:29px;line-height:1.45;padding-left:28px;margin:28px 0}
@@ -186,8 +186,8 @@
 .hist26 .hl-questions p{font-size:28px;line-height:1.35}
 .hist26 .hl-geography>*{min-width:0}
 .hist26 .katex-display{font-size:34px;margin:24px 0 28px}
-.hist26 .hl-formal-fields{display:grid;grid-template-columns:1fr 1fr;gap:45px;margin:18px 0 25px}
-.hist26 .hl-formal-fields p{display:flex;gap:22px;align-items:baseline;margin:15px 0;font-size:23px;line-height:1.35}
+.hist26 .hl-formal-fields{display:grid;grid-template-columns:1fr 1fr;gap:45px;margin:14px 0 18px}
+.hist26 .hl-formal-fields p{display:flex;gap:22px;align-items:baseline;margin:12px 0;font-size:23px;line-height:1.35}
 .hist26 .hl-formal-fields b{min-width:105px;font-size:31px;font-style:italic;color:#fff1c6}
 .hist26 .hl-formal-fields strong{font-weight:600}
 .hist26 .hl-operators{font-size:23px;line-height:1.3;margin:12px 0 18px}
@@ -196,3 +196,32 @@
 .hist26 .hl-operators td:first-child{width:355px}
 .slidev-layout.dec26.hist26 .hl-operators code{font-size:21px}
 .hist26 .hl-operators small{font-size:18px}
+
+/* Corpus products and reusable abbreviation guides for the worked request. */
+.hist26 .hl-realization-functions p{font-size:23px;margin:9px 0}
+.hist26 .hl-glossed-example{display:grid;grid-template-columns:minmax(0,1fr) 275px;gap:28px;align-items:start}
+.hist26 .hl-glossed-example .hl-interlinear{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px 18px;margin:18px 0 12px}
+.hist26 .hl-glossed-example .hl-interlinear>div{grid-column:span 3!important}
+.hist26 .hl-glossed-example .hl-interlinear>div:nth-child(-n+3){grid-column:span 2!important}
+.hist26 .hl-glossed-example .hl-igt-form{font-size:25px}
+.hist26 .hl-glossed-example .hl-igt-gloss{font-size:17px}
+.hist26 .hl-glossed-example .hl-translation{font-size:24px;margin:12px 0}
+.hist26 .hl-glossed-example .hl-bread img{height:145px;max-height:145px}
+.hist26 .hl-abbreviation-table{font:16px/1.3 Arial,sans-serif;margin:0;width:100%;color:#e1e5e5}
+.hist26 .hl-abbreviation-table th,.hist26 .hl-abbreviation-table td{padding:6px 7px;vertical-align:top}
+.hist26 .hl-abbreviation-table thead th{color:#dcc06a;font-weight:600}
+.hist26 .hl-abbreviation-table tbody th{font-weight:400;text-align:left;white-space:nowrap}
+.hist26 .hl-abbreviation-table td{white-space:nowrap}
+.hist26 .hl-clause-example .hl-interlinear{margin-top:0}
+.hist26 .hl-clause-example .hl-abbreviation-table th,.hist26 .hl-clause-example .hl-abbreviation-table td{padding:4px 7px}
+.hist26 .hl-clause-example .hl-clause{margin-top:19px;gap:16px;grid-template-columns:1.4fr .7fr .85fr}
+.hist26 .hl-clause-example .hl-clause p{margin:9px 0;font-size:26px}
+.hist26 .hl-clause-example .hl-clause b{font-size:24px}
+.hist26 .hl-clause-example .hl-clause span{font-size:20px}
+.hist26 .hl-report-views{display:grid;grid-template-columns:.85fr 1.15fr;gap:35px;align-items:start}
+.hist26 .hl-report-views>div{min-width:0}
+.hist26 .hl-report-views>div>figure>img{width:100%;height:auto;max-height:175px;object-fit:contain;background:#fff}
+.hist26 .hl-report-views p{font-size:25px;line-height:1.35;margin:22px 0}
+.hist26 .hl-report-views .hl-source-open img{height:325px;max-height:325px;background:white;object-fit:contain;padding:8px}
+.hist26 .hl-report-views .hl-corpus-link{border-top:1px solid #87948f;padding-top:17px;font-size:24px}
+.hist26 .hl-corpus-link span{font:18px/1.5 Arial,sans-serif;color:#c6ced1}

@@ -284,3 +284,11 @@
 - Added the report’s exact tuple and an operator key before concrete code; added real annotated output, aligned clause glosses, translations for smaller examples, three actual full-clause mappings, and stronger questions. Forty-two slides; 45/30-minute modeled routes preserved and all notes updated.
 - Focused research subtasks verified citations, morphology, source identity, runtime output and operator meanings. A separate internal read-only content pass found no further substantive corrections. This is preparation, not external adjudication.
 - Build, modeled routes, 42-slide DOM, eight-output replay, PDF text/fonts and changed-page render review pass. Final browser results and remaining limits are in the [handoff](session-handoffs/2026-12-07-historical-feedback.md). Fixed a map-wrapper class collision; production deduplicates identical images, so the map check uses the exact byte hash instead of assuming a filename. No browser screenshots, merge, deployment, sibling changes, or organizer messages.
+
+## 2026-12-08 — historical talk: outputs and bootstrapping
+
+- Added the requested credentials, Tupinakyîa, reduplication, and Castilho inventory entry with source distinctions.
+- Moved the unclear passage-record diagram out; its replacement after execution shows authentic qualification source/text/features extracts, full-page enlargement, and corpus-headword lookup. Corpus products are described at the level supported by the inspected builder.
+- Defined surface/annotated realization functions explicitly, added upper-right gloss tables to both worked-clause slides, and linked the community neologism dictionary.
+- Restored the ENAPOL bootstrapping cycle in English before Studio; preserved 42-slide and 45/30-minute routes.
+- Updated the guide, source audit, browser/PDF assertions, repo map, current state, and [handoff](session-handoffs/2026-12-08-historical-outputs.md). Final verification details are recorded there.
