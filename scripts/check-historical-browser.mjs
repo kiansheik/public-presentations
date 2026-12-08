@@ -1,6 +1,7 @@
 // Historical talk: local production assets, readable text, reveals, and diagram controls. No screenshots.
 import assert from 'node:assert/strict'
 import { writeFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 import { chromium, firefox, webkit } from 'playwright-core'
 
 const base = (process.env.HISTORICAL_DECK_URL || 'http://127.0.0.1:4178/public-presentations/yale-historical-linguistics-2026/').replace(/\/?$/, '/')
@@ -30,7 +31,7 @@ for (const profile of profiles.filter(p=>!requested || requested.includes(p.name
   })
   const slides=[]
   try {
-    for(let n=1;n<=39;n++) {
+    for(let n=1;n<=42;n++) {
       const response=await page.goto(`${base}#/${n}?clicks=999`,{waitUntil:'domcontentloaded'})
       if(response)assert(response.ok(),`${name}: failed direct slide URL`)
       const slide=page.locator(`[data-slidev-no="${n}"]`)
@@ -72,9 +73,37 @@ for (const profile of profiles.filter(p=>!requested || requested.includes(p.name
       assert(check.fonts.length>=4&&check.fonts.every(f=>f.display==='swap'),`${name}: text can be hidden while fonts load`)
       slides.push({number:n,...check})
     }
+    // The author's map must be the same asset used in the Portuguese workshop.
+    await page.goto(`${base}#/3`,{waitUntil:'domcontentloaded'})
+    const map=page.locator('[data-slidev-no="3"] .hl-author-map img')
+    await map.waitFor({state:'visible'})
+    await map.evaluate(im=>im.decode())
+    assert(await map.evaluate(im=>im.naturalWidth===3507 && im.naturalHeight===2480))
+    // Vite can deduplicate the identical UnB copy under a different filename.
+    const mapResponse=await page.request.get(await map.evaluate(im=>im.currentSrc))
+    assert(mapResponse.ok())
+    assert.equal(createHash('sha256').update(await mapResponse.body()).digest('hex'),'5d7613ab27160abb65b35a2777f7e123f42248707ae381c51ed7ce4f0962be7d')
+    // The formal key comes before the first worked code expression.
+    await page.goto(`${base}#/14`,{waitUntil:'domcontentloaded'})
+    await page.locator('[data-slidev-no="14"] .katex').first().waitFor({state:'visible'})
+    await page.goto(`${base}#/15`,{waitUntil:'domcontentloaded'})
+    await page.locator('[data-slidev-no="15"] .hl-operators').waitFor({state:'visible'})
+    for(const n of [17,19]) {
+      await page.goto(`${base}#/${n}?clicks=999`,{waitUntil:'domcontentloaded'})
+      await page.locator(`[data-slidev-no="${n}"] .hl-igt-gloss`).first().waitFor({state:'visible'})
+      assert.equal(await page.locator(`[data-slidev-no="${n}"] .hl-igt-gloss`).count(),7)
+    }
+    await page.goto(`${base}#/18?clicks=999`,{waitUntil:'domcontentloaded'})
+    const tags=page.locator('[data-slidev-no="18"] .hl-annotation-parts code')
+    await tags.first().waitFor({state:'visible'})
+    assert.deepEqual(await tags.allTextContents(),['[PATIENT_PREFIX:1ppe]','[POSTPOSITION:DATIVE]'])
+    await page.goto(`${base}#/28?clicks=999`,{waitUntil:'domcontentloaded'})
+    const renderings=page.locator('[data-slidev-no="28"] .hl-three-renderings>div')
+    await renderings.first().waitFor({state:'visible'})
+    assert.equal(await renderings.count(),3)
     // Verify actual keyboard reveals on the three-part evidence slide.
-    await page.goto(`${base}#/10`,{waitUntil:'domcontentloaded'})
-    const layer=page.locator('[data-slidev-no="10"] .hl-layers>div')
+    await page.goto(`${base}#/11`,{waitUntil:'domcontentloaded'})
+    const layer=page.locator('[data-slidev-no="11"] .hl-layers>div')
     await layer.first().waitFor({state:'visible'})
     const revealed=()=>layer.evaluateAll(els=>els.filter(el=>!el.classList.contains('slidev-vclick-hidden')).length)
     assert.equal(await revealed(),1)
@@ -85,17 +114,17 @@ for (const profile of profiles.filter(p=>!requested || requested.includes(p.name
     await page.waitForTimeout(150)
     assert.equal(await revealed(),3)
     await page.reload({waitUntil:'domcontentloaded'})
-    await page.locator('[data-slidev-no="10"] h1').waitFor({state:'visible'})
+    await page.locator('[data-slidev-no="11"] h1').waitFor({state:'visible'})
     // Enlargement closes on Escape, restores focus, and preserves navigation.
-    await page.goto(`${base}#/36`,{waitUntil:'domcontentloaded'})
-    const opener=page.locator('[data-slidev-no="36"] .hl-source-open')
+    await page.goto(`${base}#/39`,{waitUntil:'domcontentloaded'})
+    const opener=page.locator('[data-slidev-no="39"] .hl-source-open')
     await opener.click()
     await page.getByRole('dialog').waitFor({state:'visible'})
     await page.keyboard.press('Escape')
     assert.equal(await page.getByRole('dialog').count(),0)
     assert(await opener.evaluate(el=>el===document.activeElement))
     await page.keyboard.press('ArrowRight')
-    await page.locator('[data-slidev-no="37"]').waitFor({state:'visible'})
+    await page.locator('[data-slidev-no="40"]').waitFor({state:'visible'})
     results.push({profile:name,version:browser.version(),slides,errors,failedResponses})
     console.log(`${name}: ${slides.length} slides; ${slides.reduce((n,s)=>n+s.issues.length,0)} visibility/layout/asset flags; ${errors.length} script errors; ${failedResponses.length} failed HTTP responses; reveals/reload/zoom pass`)
   } catch(e) {results.push({profile:name,version:browser.version(),error:e.message,slides,errors,failedResponses});console.error(`${name}: ${e.message}`)}

@@ -2,11 +2,13 @@
 
 **Tuesday 8 December 2026, 9:30 a.m. · 37 Hillhouse G-08 · English · approximately 45 minutes, followed by discussion.** The title follows Kian’s 3 December reply to Claire: *Auto-gloss: Executable Linguistic Representations. A Research Framework and an Old Tupi Implementation.* Claire has invited the department; corpus building, documentation, evidence, and computation all matter.
 
-Revised 7 December. **39 slides: 30 timed, one resources screen, eight discussion backups.** The source comments contain the complete presenter notes. Review at **http://localhost:3041/** and **http://localhost:3041/presenter/**. The Portuguese presentation has been delivered and is unchanged.
+Revised 7 December. **42 slides: 33 timed, one resources screen, eight discussion backups.** The source comments contain the complete presenter notes. Review at **http://localhost:3041/** and **http://localhost:3041/presenter/**. The Portuguese presentation has been delivered and is unchanged.
 
 ## Argument
 
-Begin with a printed form, *orébe*, and the proposal that relates it to *oré* and *supé*. Establish the archive before showing the code. Distinguish contextual documents from the paired Araújo editions committed to the doctorate. Work through a reading decision, transcription, normalization, and grammatical interpretation. Reuse the ENAPOL dative and daily-food request, explain the vocative domain and equal-output alternatives, then bring the parts together in Studio.
+Begin with the doctoral project, then the correct author map, historical/community context, and a cited grammatical orientation. The original isolated *orébe* opening is removed. Preserve the successful archive inventory and paired Araújo scope. Treat Bettendorff as a proposed historical comparison: Navarro’s transition claim is tested against the transmitted text and construction distributions, not assumed from its date.
+
+Introduce the attested *orébe/orébo* alternatives through Araújo’s occurrence and Anchieta’s original paradigm. Distinguish transcription, normalization, and analysis through the translated invocation, without assuming an unexplained missing nominal ending. After the plain-language auto-gloss definition, explain the generic representation and the operator key before showing any concrete Pydicate expression or tree. Reuse the ENAPOL daily-food request with interlinear glosses. Reveal the literal dative annotations and explain their series label; then show how Studio connects source checking and revision.
 
 The conclusion develops concrete uses: multiple written realizations, revision-aware reading editions, source-linked training data, and existing teaching examples. Separate demonstrated outputs from proposed pipelines and experiments. The project supplies an explicit analysis; execution does not discover or adjudicate that analysis. Ask for specific counterexamples and evaluation designs before the 16 December qualification.
 
@@ -14,39 +16,54 @@ The conclusion develops concrete uses: multiple written realizations, revision-a
 
 | Content clock | Slides | Task |
 |---|---|---|
-| 0:00–3:00 | 1–3 | Title, printed problem, language and geography |
-| 3:00–9:40 | 4–8 | Authors, dates, genres, cutoff, paired doctoral corpus |
-| 9:40–15:10 | 9–11 | Reading variation, editorial layers, stable passage identity |
-| 15:10–23:35 | 12–16 | Define auto-gloss; ENAPOL dative and the complete request |
-| 23:35–29:05 | 17–20 | Vocative domain, competing analyses, revision |
-| 29:05–33:05 | 21–23 | Studio source, structure, and reference correction |
-| 33:05–38:35 | 24–27 | Orthography, reading editions, datasets, teaching |
-| 38:35–42:00 | 28–30 | Dated baseline, evaluation, questions |
-| During discussion | 31; 32–39 as needed | Resources and optional evidence |
+| 0:00–4:15 | 1–4 | Project, language/history, grammatical orientation |
+| 4:15–9:55 | 5–9 | Source inventory, proposed historical boundary, doctoral corpus |
+| 9:55–13:40 | 10–12 | Dative variation, editorial layers, stable passage identity |
+| 13:40–17:40 | 13–15 | Auto-gloss definition, generic representation, operator key |
+| 17:40–24:35 | 16–19 | Dative descriptions, glossed request, annotated execution, clause relations |
+| 24:35–29:20 | 20–23 | Vocative domain, equal-output alternatives, revision |
+| 29:20–33:20 | 24–26 | Studio source, structure, and reference correction |
+| 33:20–38:35 | 27–30 | Three spellings, reading editions, datasets, teaching |
+| 38:35–42:00 | 31–33 | Baseline, evaluation, focused discussion questions |
+| During discussion | 34; 35–42 as needed | Resources and optional evidence |
 
 **42:00 content + 1:00 transitions + 2:00 reserve = 45:00.** Discussion follows; its length is not fixed by this plan. These are modeled allocations, not an aloud rehearsal. The route manifest is authoritative for individual seconds. Checkpoints exclude the shared transition allowance.
 
-The 30-minute contingency uses slides **1,2,3,4,5,6,8,10,12,13,14,15,18,20,21,23,24,26,27,28,29,30,31**: 27 minutes content, one minute transitions, two minutes reserve. Do not rush all 39 slides. If five minutes are lost during the full route, skip **7,9,17,25** (5:10); preserve the source/analysis distinction, the rule-domain counterexample, Studio correction, and evaluation.
+The 30-minute contingency uses slides **1,2,3,4,9,11,13,14,15,16,17,18,21,23,24,26,27,29,31,32,33,34**: 27 minutes content, one minute transitions, two minutes reserve. Give the archive overview orally while on the language/typology slides, then move directly to doctoral scope. Preserve both the formal representation and operator key before the executable example. Do not rush all 42 slides.
+
+If five minutes are lost during the full route, skip **19,20,25,28** (**1:30 + 1:00 + 1:30 + 1:00 = 5:00**). These are duplicate explanatory views, not protected route evidence: the complete gloss remains on 17, the vocative contrast can be recalled on the rule-domain slide 21, Studio’s source and correction remain on 24/26, and orthographic variation remains on 27. The full-clause edition view on 28 is available again during questions. Keep the formal/operator introduction, source-reading distinctions, historical comparison, worked dative, correction, and evaluation.
+
+## Introducing the formal notation
+
+**Slide 14** uses the submitted report’s exact summary, `p = ⟨ℓ, c, A, M⁻, M⁺, F, π⟩`: lexical value, analytical category, ordered arguments, preceding/following modifier lists, constructional settings, and a principal link to the containing expression. Define these locally rather than asking the audience to memorize the tuple. The stored lexical value is not necessarily a morphological root. The construction interprets argument positions; a slot is not universally “subject” or “object.” Modifier lists are implementation structures, not automatic proof of linguistic adjuncthood. The principal link supplies context for dependent realization.
+
+`R_L(p,k)` names the plain form and `A_L(p,k)` the annotated output, for analysis p in language L and context k. The tuple summarizes selected object fields; source readings, definitions, normalization choices, and review records remain linked outside it. The framework’s “predicate” is broader than a truth-valued predicate and includes nouns, particles, and postpositions. Source: submitted `04-framework.tex`, “Terms and a minimal formal description,” tuple-map and tuple component sections, followed by “From stored relations to realization.”
+
+**Slide 15** supplies the reading key before the first concrete code on **18**. Emphasize `*`, `.var(n)`, and evaluation because those are needed immediately. Multiplication composes units but has no universal head/argument direction: class-specific operations interpret its operands. Binary `+` attaches modifying material; unary `+` on a pronoun suppresses its independent word while retaining person marking. Unary minus toggles negation. In the clause diagnostics, `P << D` makes D a following dependent of P, and `D >> P` makes D a preceding dependent of P; class-specific behavior prevents interpreting these as universal word-order arrows. `.voc()` and `.var(n)` select realization choices; `.eval()` requests output. The table groups these methods with operators as a practical reading aid, not as a claim that they are the same Python construct. Sources: `04-framework.tex` argument/modifier/realization sections; `11-prayer.tex` operator explanations and principal–dependent diagnostics; inspected implementation overrides. No `**` operation is assumed.
 
 ## Demonstrations and fallback
 
-**Grammar, slide 15:** `PYTHONDONTWRITEBYTECODE=1 python3 scripts/historical-demo.py --output /tmp/historical-demo-20261207.json`. This reads sibling `nhe-enga` and `oldtupicorpus` without changing them. Seven output checks reproduce the selected dative, possessed noun, vocative, abá control, two nominalization alternatives, and the complete daily-food request. The two nominalizations share a surface but differ in annotations. Three orthographic renderings are also checked. The saved report includes hashes of imported Python sources. This does not rerun the December 1 42-case suite or establish corpus coverage. Show the saved slide if execution fails; execution substitutes for part of the slide’s allotted time.
+**Grammar, slide 18:** `PYTHONDONTWRITEBYTECODE=1 python3 scripts/historical-demo.py --output /tmp/historical-demo-20261207.json`. This reads sibling `nhe-enga` and `oldtupicorpus` without changing them. Eight output checks reproduce both dative variants, possessed noun, vocative, abá control, two nominalization alternatives, and the complete daily-food request. The two nominalizations share a surface but differ in annotations. Three word renderings and three full-clause renderings are also checked. The literal annotated dative is asserted as `oré[PATIENT_PREFIX:1ppe]be[POSTPOSITION:DATIVE]`; PATIENT_PREFIX labels the pronominal series, not the recipient’s semantic role. The saved report includes hashes of imported Python sources. This does not rerun the December 1 42-case suite or establish corpus coverage. Show the saved slide if execution fails; execution substitutes for part of the slide’s allotted time.
 
-**Studio, slides 21–23:** introduce a different passage: **unit 0067, eporapiti umẽ, “Do not kill (people),” Araújo 1686 printed p. 5 / scan p. 41**. The images are genuine qualification-report captures of the archived native interface. The current browser application is linked on slide 22. The reviewed README/help document the browser workflow; the public help page returned HTTP 200. An authenticated session could not be inspected during this revision because the browser host was unavailable.
+**Studio, slides 24–26:** introduce a different passage: **unit 0067, eporapiti umẽ, “Do not kill (people),” Araújo 1686 printed p. 5 / scan p. 41**. The images are genuine qualification-report captures of the archived native interface. The current browser application is linked on slide 25. The reviewed README/help document the browser workflow; the public help page returned HTTP 200. An authenticated session could not be inspected during this revision because the browser host was unavailable.
 
 Before class, open the desired passage in your signed-in Studio tab. Show the source region, expand a branch, and inspect its output. Keep this read-only and within the four-minute Studio segment. If the browser is not ready within **20 seconds**, stay with the prepared captures. The review example deliberately contrasts the former output/reference *eporoapiti umẽ* with the source-based correction *eporapiti umẽ*. A matching reference can conceal the same error as a generated output.
 
-**Public consultation:** slide 31 links the corpus and Nhe’enga. The corpus search result is generated from authored expressions, not a complete independent diplomatic transcription. The earlier `rub` → `uba` / `pai` → invocation lookup was observed on 3 December, not freshly reverified interactively in this revision. Its expression-index ID and stored ground-truth ID differ. Do not promise a direct source-image link in the old explorer. The current talk does not depend on that lookup.
+**Public consultation:** slide 34 links the corpus and Nhe’enga. The corpus search result is generated from authored expressions, not a complete independent diplomatic transcription. The earlier `rub` → `uba` / `pai` → invocation lookup was observed on 3 December, not freshly reverified interactively in this revision. Its expression-index ID and stored ground-truth ID differ. Do not promise a direct source-image link in the old explorer. The current talk does not depend on that lookup.
 
 ## Reveal and backup cues
 
-- Slide 10: printed reading, then working spelling, proposed structure, and the distinction between spelling and morphology.
-- Slides 14–16: read the whole clause before isolating the recipient; introduce time and recipient after the imperative.
-- Slide 18: reveal *abá* before the overgeneralization warning.
-- Slide 19: reveal the atomic entry after the decomposed analysis, then ask what could decide between them.
-- Slide 24: working, Potĩguara, and Olivença spellings appear separately. They are declared mappings, not universal community standards.
-- Slide 27: inclusive/exclusive lesson examples. The different expressions of thanks mentioned in notes are lexical selections, not transliterations.
-- Backups: **32** source inventory; **33** ten Araújo books; **34** complete invocation; **35** dependent-form context; **36** full ENAPOL tree (click to enlarge, Esc to close); **37** framework comparison; **38–39** references.
+- Slide 3 uses the exact Portuguese-deck map. Click **Enlarge map** for its full legend. Slide 4 introduces agglutinative morphology, debated active–stative alignment, and Indicative II with citations. A preposed focused adverbial can affect verbal realization; do not generalize this to every adverb or confuse the observation with unrestricted topicalization.
+- Slide 8 states Navarro’s proposed transition and a test using the earlier-text grammar. Hold a baseline fixed, compare located constructions and required revisions, and distinguish grammatical differences from spelling, translation, and editorial transmission.
+- Slide 10 compares Araújo’s *orébe* with Anchieta’s *orébe/orébo* paradigm. The source page opens in full on click; both forms are already attested in 1595. The inspected Bettendorff page reads *orébe*, so its stored *orébo* output is not evidence for a dated change.
+- Slide 11 translates “our Father!” before separating the printed spelling, working spelling, and proposed analysis. The nominal/vocative contrast comes later in its own context.
+- Slides 14–15 introduce the exact generic representation and operator key; retain them in both prepared routes. No concrete Pydicate expression or tree precedes this explanation.
+- Slides 17 and 19 use the report’s aligned morpheme gloss. Read the English translation first. The literal annotated dative appears after a click on 18; distinguish its implementation series label from its recipient role.
+- Slide 21 reveals *abá*, “person,” before the rule-domain conclusion; slide 22 translates both equal-output nominalizations. Both analyses preserve a form, but their annotations retain different morphological information.
+- Slides 27–28 reveal the three word/clause mappings. They are implemented conventions used in the lesson materials, not universal community standards. The working clause is `oré rembi'u 'ara îabi'õndûara eîme'eng kori orébe`; Potĩguara mapping gives `oré rembi'u 'ara iabi'õnduara eime'eng kori orébe`; Olivença mapping gives `oré rembi'u 'ara îabi'õndwara eîme'eng kori orébe`. The same translation and analysis accompany all three.
+- Slide 30 keeps the translated inclusive/exclusive lesson examples. Expressions of thanks mentioned in notes are lexical selections, not transliterations.
+- Slide 33 asks how to distinguish grammatical change from editorial change, which unseen constructions best test the earlier-text grammar, and what corpus evidence can discriminate between analyses with identical outputs. Invite a source, construction, or test design rather than a general verdict.
+- Backups: **35** inventory; **36** ten books; **37** invocation; **38** dependent forms; **39** full ENAPOL tree; **40** framework comparison; **41–42** references.
 
 ## Focused rehearsal simulations
 
@@ -54,15 +71,15 @@ These are desk-based preparation exercises, not reports of audience responses or
 
 | Pressure on the explanation | Prepared response / resulting edit |
 |---|---|
-| A historical linguist has never read Python | The printed line and dative descriptions precede the three-line expression. Explain each object in ordinary language; slide 16 keeps the whole clause visible. |
+| A historical linguist has never read Python | Slides 14–15 define the generic representation and notation before concrete code on 18. The source and dative descriptions precede execution; 17/19 keep the clause glossed and translated. |
 | A documentarian asks what “corpus” currently means | Distinguish the archive, paired doctoral scope, and dated 160-pair baseline. Preserve independent 1618 transcription/inventory rather than treating it as an extra edition label. |
-| A participant reads normalization as an automatic correction | *tecoár → tekoar* is a spelling change; *tecoár / tocoár* requires a reading decision. Keep both images and their different editions visible. |
+| A participant reads a stored variant as historical evidence | Anchieta documents both dative alternatives. The inspected Bettendorff page reads *orébe* despite the stored *orébo* output; source inspection controls the reading. |
 | A computational visitor treats a string match as validation | The two *imoetepyra* analyses match yet preserve different annotations. The Studio correction shows output and reference sharing an error. |
 | A linguist rejects “delete final a” | Reveal *abá*, describe the supported domain, and request an attested counterexample with a locator. Do not claim a complete stress/class account. |
 | An ML researcher asks about test independence | Keep related prayers, editions, and generated variants together in evaluation design; keep constructed data identifiable. No model gains are reported. |
 | A teacher asks whether orthography adaptation proves teaching benefit | Show the actual lesson examples; separate a writing mapping from lexical choices and a learning-outcome study. |
 | Someone expects regenerated “facsimiles” to be original pages | Keep the actual source image beside a clearly proposed reading-edition view. No altered historical image or completed book-generation pipeline is claimed. |
-| Studio access fails or two questions consume five minutes | Return to the prepared captures within 20 seconds; use the 7/9/17/25 cut described above. |
+| Studio access fails or two questions consume five minutes | Return to the prepared captures within 20 seconds; use the 19/20/25/28 cut described above. |
 
 After the talk, record the objection, cited passage, challenged decision, and next test. Preserve unresolved alternatives; invited discussion is not endorsement or programme/community approval.
 
@@ -85,3 +102,7 @@ After the talk, record the objection, cited passage, challenged decision, and ne
 - Araújo da Silva, José Romildo (Guyraakanga Potiguara). *A Língua Tupinambá nas músicas do Ritual do Toré*, “Toré Rorypaba.” Existing attributed UnB teaching-material image; no new recording or community endorsement claimed.
 - Cabral, Dherek Rinaldi. 2024. *A tradução como ferramenta de revitalização entre os Potiguara (PB): a criação de neologismos nos contextos didático, literário e virtual*. MA dissertation, USP, corrected version. Used through the submitted manuscript's discussion and bibliography.
 - Santos, Clara Carolina Souza, and Karine Silva Porto. 2020. “Revitalização e recuperação de línguas originárias: o caso Tupinambá, Olivença (Bahia).” *Cenas Educacionais* 3, e8485. Used through the submitted manuscript's discussion and bibliography.
+
+## Feedback revision source additions
+
+[Source evidence and the Bettendorff reading discrepancy](historical-feedback-sources-20261207.md). The grammatical orientation cites Ferraz Gerardi 2023:24,128 (https://doi.org/10.15496/publikation-83610) and Vieira 2014:675–677 (https://doi.org/10.1590/0102-445075991809767769). Gerardi disputes an overall split-S alignment, so the slide distinguishes the marking patterns from their analysis. Vieira’s focused-adverbial account is not reduced to unrestricted topicalization. The history/reclamation slide cites Finbow 2025:7–16, Araújo da Silva2024:8–10, and Santos & Porto2020:1–4. Full bibliography and source boundaries are in the slide comments.

@@ -1,5 +1,7 @@
 # Historical revision evidence · 7 December 2026
 
+**Preceding revision, superseded where noted:** the later [author-feedback source audit](historical-feedback-sources-20261207.md) corrects the map selection/attribution and replaces the *tocoár* comparison. The actual earlier historical asset was the simpler `tupi-dist-mapa.jpg`, despite the caption attributing it to Kian; the revised source uses his exact Portuguese-deck map. Current count is42, with a formal/operator introduction and eight-output replay. Other evidence below is preserved as the preceding inspection record.
+
 ## Brief and source identity
 
 Only the English historical-linguistics presentation is revised. Kian reported that today’s presentations were successful and supplied his 3 December email with the exact qualification-report title. Claire’s correspondence establishes Tuesday 8 December, 9:30 a.m., 37 Hillhouse G-08, approximately 45 minutes plus discussion, and an invitation to the department. The title and source-first sequence now follow that reply. No organizer was contacted.

@@ -1,7 +1,7 @@
 <script setup>
 import { ref, nextTick, onMounted, onBeforeUnmount } from 'vue'
 import SharedImage from './SharedImage.vue'
-defineProps({ image: { type: String, required: true }, alt: { type: String, required: true }, caption: { type: String, default: '' } })
+defineProps({ image: { type: String, required: true }, alt: { type: String, required: true }, caption: { type: String, default: '' }, label: { type: String, default: 'Enlarge diagram' } })
 const expanded = ref(false)
 const opener = ref(null)
 const closer = ref(null)
@@ -21,7 +21,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', key, true))
   <figure class="hl-zoom-figure">
     <button ref="opener" class="hl-source-open" type="button" :aria-label="`Enlarge: ${alt}`" @click.stop="open" @keydown="resume">
       <SharedImage :image="image" :alt="alt" />
-      <span>Enlarge diagram</span>
+      <span>{{ label }}</span>
     </button>
     <figcaption>{{ caption }}</figcaption>
   </figure>

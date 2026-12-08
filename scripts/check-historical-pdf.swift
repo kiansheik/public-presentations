@@ -11,7 +11,7 @@ let url = URL(fileURLWithPath: CommandLine.arguments[1])
 guard let doc = PDFDocument(url: url), let cg = CGPDFDocument(url as CFURL) else {
     fputs("Cannot open release PDF.\n", stderr); exit(1)
 }
-require(doc.pageCount == 39, "Expected 39 pages.")
+require(doc.pageCount == 42, "Expected 42 pages.")
 require(doc.page(at: 0)!.string?.contains("Auto-gloss") == true, "Incorrect cover.")
 require(doc.page(at: 0)!.string?.contains("8 DECEMBER 2026") == true, "Incorrect cover date.")
 var links = 0
@@ -60,6 +60,6 @@ for i in 0..<doc.pageCount {
         }, nil)
     }
 }
-require(doc.page(at: 14)!.string?.contains("orébe") == true, "Executable dative example missing.")
-require(doc.page(at: 35)!.string?.contains("encoded daily-food request") == true, "Diagram backup missing.")
-print("39 readable pages; correct title/date; embedded fonts checked; \(links) links; no export-error pages.")
+require(doc.page(at: 17)!.string?.contains("orébe") == true, "Executable dative example missing.")
+require(doc.page(at: 38)!.string?.contains("encoded daily-food request") == true, "Diagram backup missing.")
+print("42 readable pages; correct title/date; embedded fonts checked; \(links) links; no export-error pages.")

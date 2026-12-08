@@ -21,3 +21,7 @@ Integration subsequently verified one deployed lookup on 3 December: search `rub
 ## English departmental revision, 7 December
 
 The current 39-slide route and evidence audit are in [historical-revision-20261207.md](historical-revision-20261207.md). It supersedes prior slide numbers and talk-title descriptions. The source inventory is broader, the ENAPOL daily-food request (printed **p. 2**) is central, and the archived Studio correction is part of the core talk. The dated 160-pair baseline is still the November 14 report’s baseline, not a newly counted corpus. A fresh seven-output execution plus three orthographic realizations passed; the older 42-case replay remains a dated prior result.
+
+## Author feedback and formal introduction, 7 December
+
+The subsequent **42-slide** draft corrects the map attribution/file mismatch, gives the language a cited typological introduction, and replaces the typo example with Anchieta’s attested *orébe/orébo* paradigm. It adds the report’s formal tuple/operator key before concrete code, actual annotation output, interlinear glosses, three full-clause spellings, and evidence-specific final questions. The [feedback source audit](historical-feedback-sources-20261207.md) records the verified Bettendorff printed/stored reading discrepancy and the modern transition references; this supersedes the preceding variant comparison and source-identity assertions.

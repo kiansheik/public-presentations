@@ -2,6 +2,14 @@
 
 Last updated: 2026-12-07
 
+## December 7 author feedback and formal-model introduction
+
+The English historical talk now has **42 slides / 42 notes**: **33 timed, resources at34, eight backups**. The 45-minute route remains 42:00 content +1:00 transitions +2:00 reserve, with a30-minute contingency. The corpus inventory is retained. The opening now introduces the project and language; slide3 uses **the exact map from the completed Portuguese presentation**, correcting the previous file/caption mismatch. A cited typological profile follows, and Navarro/Barros frame the proposed Bettendorff comparison.
+
+The report’s formal tuple is slide14 and the operator key15, before concrete code18 and any trees. The dative comparison uses Anchieta’s original f.11r paradigm; the old typo example is removed. Aligned glosses, literal morpheme annotations, full-clause orthographic renderings, and more specific research questions address Kian’s review. The inspected Bettendorff1800 page reads **orébe** while the stored/generated record has **orébo**; this remains a separate source-audit issue, not a false printed contrast or an upstream edit.
+
+Review **http://localhost:3041/** · **http://localhost:3041/14** (formal model) · **http://localhost:3041/15** (operators). [Current handoff](session-handoffs/2026-12-07-historical-feedback.md) · [presenter guide](../../notes/december-2026/historical-linguistics-notes.md) · [feedback source audit](../../notes/december-2026/historical-feedback-sources-20261207.md). Temporary PDF/notes are in `/tmp/yale-historical-feedback-20261207/`. All42 slides pass dev geometry/assets and four production browser/font profiles; math/operator, literal annotation, aligned gloss, exact-map hash, reveal/reload/zoom checks pass. The42-page PDF passes text/error/font checks and changed-page render review. Completed Portuguese, Chorus, qualification, tracked exports, and siblings remain unchanged; no deployment. Four-deck source total: **33+42+17+29=121**. The preceding39-slide state below is historical.
+
 ## December 7 English historical-linguistics revision
 
 Kian has delivered today’s presentations successfully. Only the historical talk is revised: **Auto-gloss: Executable Linguistic Representations. A Research Framework and an Old Tupi Implementation.** Tuesday **8 December, 9:30, 37 Hillhouse G-08**, English, **45 minutes plus discussion**. **39 slides / 39 notes:** 30 timed slides, a resources screen, eight backups. Modeled 42:00 content + 1:00 transitions + 2:00 reserve; a 30-minute contingency also passes route checks.

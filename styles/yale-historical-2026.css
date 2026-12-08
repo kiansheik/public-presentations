@@ -122,3 +122,77 @@
 
 .hist26 .hl-code-panel{background:#edf0ea;border:1px solid #87948f}
 .slidev-layout.dec26.hist26 .hl-code-panel>code{color:#234d56;background:none;padding:0;font-size:23px}
+
+/* Author feedback: language orientation, aligned glosses, and actual output. */
+.hist26 .hl-project-bullets{font-size:30px;line-height:1.45;margin:35px 0 30px;padding-left:30px}
+.hist26 .hl-project-bullets li{margin:23px 0;padding-left:8px}
+.hist26 .hl-geography{display:grid;grid-template-columns:1fr 1.08fr;gap:35px;align-items:start}
+.hist26 .hl-profile-bullets{font-size:25px;line-height:1.35;padding-left:24px;margin:0}
+.hist26 .hl-profile-bullets li{margin:0 0 23px;padding-left:4px}
+.hist26 .hl-author-map .hl-source-open img{height:365px;max-height:365px;background:#f5f3eb;padding:8px;object-fit:contain}
+.hist26 .hl-citation{font:17px/1.4 Arial,sans-serif;color:#c6ced1;margin-top:22px}
+.hist26 .hl-typology-bullets{font-size:29px;line-height:1.45;padding-left:28px;margin:28px 0}
+.hist26 .hl-typology-bullets li{margin:0 0 24px;padding-left:6px}
+.hist26 .hl-boundary-bullets{font-size:26px;line-height:1.4;padding-left:25px;margin:20px 0 30px}
+.hist26 .hl-boundary-bullets li{margin-bottom:18px}
+.hist26 .hl-boundary-test{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:25px 0}
+.hist26 .hl-boundary-test>div{border-top:2px solid #dcc06a;padding-top:15px}
+.hist26 .hl-boundary-test b{color:#dcc06a;font-size:27px}
+.hist26 .hl-boundary-test p{font-size:25px;margin:10px 0}
+.hist26 .hl-variants{gap:40px}
+.hist26 .hl-variant-context img{height:245px;max-height:245px;width:100%;object-fit:contain}
+.hist26 .hl-variant-context{margin-bottom:35px}
+.hist26 .hl-variant-paradigm .hl-source-open img{height:245px;max-height:245px;object-fit:cover;object-position:50% 12%;background:#f5f3eb}
+.hist26 .hl-variant-paradigm .hl-source-open span{margin-top:5px}
+.hist26 .hl-variant-paradigm figcaption{margin-top:8px}
+.hist26 .hl-variants .hl-form{font-size:37px;margin:14px 0 8px}
+.hist26 .hl-variants .hl-gloss{font-size:22px;margin:8px 0}
+.hist26 .hl-layers-compact{margin:30px 0}
+.hist26 .hl-layers-compact p{margin:20px 0}
+.hist26 .hl-interlinear{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:15px 20px;margin:17px 0 13px}
+.hist26 .hl-interlinear>div{min-width:0;border-top:1px solid #71828a;padding-top:8px}
+.hist26 .hl-igt-form{display:block;font-size:26px;font-style:italic;color:#fff1c6;white-space:nowrap}
+.hist26 .hl-igt-gloss{display:block;font:18px/1.4 Arial,sans-serif;margin-top:5px;white-space:nowrap}
+.hist26 .hl-gloss-key{font:17px/1.3 Arial,sans-serif;color:#c6ced1;margin:15px 0}
+.hist26 .hl-bread img{height:155px;max-height:155px}
+.hist26 .hl-execution{gap:34px}
+.hist26 .hl-execution p{font-size:24px;margin:8px 0 15px}
+.hist26 .hl-execution .hl-code{padding:19px!important;margin:0 0 14px}
+.hist26 .hl-execution .hl-gloss{font-size:21px;margin-top:21px}
+.hist26 .hl-annotation{border-top:1px solid #87948f;padding-top:12px;margin-top:17px}
+.hist26 .hl-annotation>p{font-size:22px;margin:6px 0 13px}
+.hist26 .hl-annotation-parts{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+.hist26 .hl-annotation-parts>div{display:flex;gap:17px;align-items:center;background:#283d46;padding:17px}
+.hist26 .hl-annotation-parts strong{font-size:31px;font-style:italic;color:#fff1c6}
+.slidev-layout.dec26.hist26 .hl-annotation-parts code{font-size:20px;color:#edf0ea}
+.hist26 .hl-annotation .hl-caption{font-size:17px;margin-top:14px}
+.hist26 .hl-clause-compact{margin-top:22px}
+.hist26 .hl-clause-compact>div{padding:11px 5px 8px 0}
+.hist26 .hl-clause-compact p{font-size:29px;margin:12px 0}
+.hist26 .hl-clause-compact span{font-size:21px}
+.hist26 .hl-rule small{display:block;font-size:21px;line-height:1.3;margin-top:5px}
+.hist26 .hl-rule{margin:20px 0;font-size:30px}
+.hist26 .hl-rule td{padding:12px 18px}
+.hist26 .hl-word-translation{font-size:22px;margin:0 0 13px}
+.hist26 .hl-alternatives .hl-form{margin:15px 0 8px}
+.hist26 .hl-alternatives p{margin-top:10px}
+.hist26 .hl-spellings-compact{margin:35px 0 30px}
+.hist26 .hl-edition-renderings{display:grid;grid-template-columns:.85fr 1.4fr;gap:35px;align-items:center}
+.hist26 .hl-edition-renderings img{width:100%;height:245px;max-height:245px;object-fit:contain}
+.hist26 .hl-three-renderings{padding:16px 22px}
+.hist26 .hl-three-renderings>div+div{border-top:1px solid #9daaa9;padding-top:9px;margin-top:9px}
+.hist26 .hl-three-renderings span{font:17px/1.3 Arial,sans-serif;color:#395961}
+.hist26 .hl-three-renderings p{font-size:26px;font-style:italic;line-height:1.3;margin:6px 0}
+.hist26 .hl-questions p{font-size:28px;line-height:1.35}
+.hist26 .hl-geography>*{min-width:0}
+.hist26 .katex-display{font-size:34px;margin:24px 0 28px}
+.hist26 .hl-formal-fields{display:grid;grid-template-columns:1fr 1fr;gap:45px;margin:18px 0 25px}
+.hist26 .hl-formal-fields p{display:flex;gap:22px;align-items:baseline;margin:15px 0;font-size:23px;line-height:1.35}
+.hist26 .hl-formal-fields b{min-width:105px;font-size:31px;font-style:italic;color:#fff1c6}
+.hist26 .hl-formal-fields strong{font-weight:600}
+.hist26 .hl-operators{font-size:23px;line-height:1.3;margin:12px 0 18px}
+.hist26 .hl-operators td{padding:13px 10px}
+.hist26 .hl-operators th{padding:9px 10px}
+.hist26 .hl-operators td:first-child{width:355px}
+.slidev-layout.dec26.hist26 .hl-operators code{font-size:21px}
+.hist26 .hl-operators small{font-size:18px}
