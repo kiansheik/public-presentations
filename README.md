@@ -177,3 +177,18 @@ PUBLISHED_DECK_URL=http://127.0.0.1:4177/public-presentations/yale-portuguese-20
 A matriz verifica todos os slides em perfis de navegador, fontes bloqueadas, modo escuro, alto contraste e telas diferentes, além de revelações, recarga e áudio. Repetir os testes sobre o URL público após a publicação. Um alvo de compilação antigo não significa que todas as versões antigas foram executadas; registrar versões efetivamente testadas no handoff.
 
 No slide 33, **Preparar vídeo** permite colar o link pessoal no computador da sala. Ele fica somente na aba (`sessionStorage`), não no endereço, no build público ou no PDF. O arquivo local ignorado continua disponível para desenvolvimento.
+
+### Historical linguistics publication
+
+The English Yale talk is published at `https://kiansheik.io/public-presentations/yale-historical-linguistics-2026/`. Its direct slide links use hashes, for example `#/23`. The landing page and initial loading screen offer `auto-gloss-yale-2026.pdf` as an offline fallback.
+
+Build only this authorized deck using a current, checked PDF:
+
+```sh
+SLIDEV_DECKS=yale-historical-linguistics-2026 \
+SLIDEV_HISTORICAL_PDF=/tmp/yale-historical-review-20261208/yale-historical-linguistics-2026.pdf npm run build
+```
+
+For an additive release, copy only the resulting historical directory and its landing-page entry into a clean, up-to-date Pages worktree. Preserve the published Portuguese, UnB, and ENAPOL files. Do not replace the entire Pages tree with this one-deck build or include the unpublished Chorus/qualification drafts.
+
+Run `scripts/check-historical-browser.mjs` against the local release and then the public URL using `HISTORICAL_DECK_URL`. Set `HISTORICAL_PDF_SHA256` to the verified PDF hash to check the no-JavaScript fallback and downloaded bytes in each browser profile. See the December8 publication handoff for exact release identity and results.

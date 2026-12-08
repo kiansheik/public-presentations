@@ -52,22 +52,46 @@ for (const deck of decks) {
   }
 }
 
-if (process.env.SLIDEV_PORTUGUESE_PDF && decks.some(deck => deck.slug === 'yale-portuguese-2026')) {
-  copyFileSync(process.env.SLIDEV_PORTUGUESE_PDF, 'dist/yale-portuguese-2026/oficina-tupi-antigo.pdf');
+const pdfBackups = {
+  'yale-portuguese-2026': {
+    source: process.env.SLIDEV_PORTUGUESE_PDF,
+    filename: 'oficina-tupi-antigo.pdf',
+    title: 'Oficina de tupi antigo',
+    loading: 'Abrindo a apresentação. Se ela não abrir, use o PDF.',
+    link: 'Abrir PDF para apresentar sem internet',
+    indexLink: 'PDF para baixar e apresentar sem internet',
+  },
+  'yale-historical-linguistics-2026': {
+    source: process.env.SLIDEV_HISTORICAL_PDF,
+    filename: 'auto-gloss-yale-2026.pdf',
+    title: 'Auto-gloss: Executable Linguistic Representations',
+    loading: 'Opening the presentation. If it does not load, use the PDF.',
+    link: 'Open PDF for offline presentation',
+    indexLink: 'Download PDF for offline presentation',
+  },
+};
+
+for (const deck of decks) {
+  const backup = pdfBackups[deck.slug];
+  if (!backup?.source) continue;
+  copyFileSync(backup.source, `dist/${deck.slug}/${backup.filename}`);
   // This stays readable without JS, fonts, or a supported browser. Vue replaces
   // it when the presentation starts successfully.
   for (const name of ['index.html', '404.html']) {
-    const file = `dist/yale-portuguese-2026/${name}`;
-    const fallback = '<div id="app"><main style="font:22px/1.5 Arial,sans-serif;color:#263238;background:#fff;padding:3rem;min-height:100vh"><h1>Oficina de tupi antigo</h1><p>Abrindo a apresentação. Se ela não abrir, use o PDF.</p><a style="color:#165899;text-decoration:underline" href="./oficina-tupi-antigo.pdf">Abrir PDF para apresentar sem internet</a></main></div>';
-    writeFileSync(file, readFileSync(file, 'utf8').replace('<div id="app"></div>', fallback));
+    const file = `dist/${deck.slug}/${name}`;
+    const fallback = `<div id="app"><main style="font:22px/1.5 Arial,sans-serif;color:#263238;background:#fff;padding:3rem;min-height:100vh"><h1>${backup.title}</h1><p>${backup.loading}</p><a style="color:#165899;text-decoration:underline" href="./${backup.filename}">${backup.link}</a></main></div>`;
+    const html = readFileSync(file, 'utf8');
+    if (!html.includes('<div id="app"></div>')) throw new Error(`Missing app root in ${file}`);
+    writeFileSync(file, html.replace('<div id="app"></div>', fallback));
   }
 }
 
 const links = decks
   .map((deck) => {
     const context = deck.context ? `<span>${deck.context}</span>` : "";
-    const backup = deck.slug === 'yale-portuguese-2026' && process.env.SLIDEV_PORTUGUESE_PDF
-      ? '<span><a href="./yale-portuguese-2026/oficina-tupi-antigo.pdf">PDF para baixar e apresentar sem internet</a></span>' : '';
+    const pdf = pdfBackups[deck.slug];
+    const backup = pdf?.source
+      ? `<span><a href="./${deck.slug}/${pdf.filename}">${pdf.indexLink}</a></span>` : '';
     return `      <li><a href="./${deck.slug}/">${deck.title}</a>${context}${backup}</li>`;
   })
   .join("\n");

@@ -155,7 +155,22 @@ for (const profile of profiles.filter(p=>!requested || requested.includes(p.name
     assert(await opener.evaluate(el=>el===document.activeElement))
     await page.keyboard.press('ArrowRight')
     await page.locator('[data-slidev-no="40"]').waitFor({state:'visible'})
-    results.push({profile:name,version:browser.version(),slides,errors,failedResponses})
+    // Published releases remain usable when scripts cannot start.
+    if (process.env.HISTORICAL_PDF_SHA256) {
+      const fallbackContext=await browser.newContext({...options,javaScriptEnabled:false})
+      const fallbackPage=await fallbackContext.newPage()
+      await fallbackPage.goto(base,{waitUntil:'domcontentloaded'})
+      const link=fallbackPage.getByRole('link',{name:'Open PDF for offline presentation'})
+      assert(await link.isVisible(),`${name}: missing no-JS PDF fallback`)
+      const pdfURL=new URL(await link.getAttribute('href'),base).href
+      const pdf=await fallbackContext.request.get(pdfURL)
+      assert(pdf.ok(),`${name}: PDF download failed`)
+      const bytes=await pdf.body()
+      assert(bytes.subarray(0,5).toString()==='%PDF-',`${name}: backup is not a PDF`)
+      assert.equal(createHash('sha256').update(bytes).digest('hex'),process.env.HISTORICAL_PDF_SHA256)
+      await fallbackContext.close()
+    }
+    results.push({profile:name,version:browser.version(),slides,errors,failedResponses,pdfFallback:!!process.env.HISTORICAL_PDF_SHA256})
     console.log(`${name}: ${slides.length} slides; ${slides.reduce((n,s)=>n+s.issues.length,0)} visibility/layout/asset flags; ${errors.length} script errors; ${failedResponses.length} failed HTTP responses; reveals/reload/zoom pass`)
   } catch(e) {results.push({profile:name,version:browser.version(),error:e.message,slides,errors,failedResponses});console.error(`${name}: ${e.message}`)}
   finally {await browser.close()}
