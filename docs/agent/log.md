@@ -194,3 +194,116 @@
 - Verified with `curl -I https://kiansheik.io/oldtupicorpus/`, `npm run build`, generated slide count/raw-marker checks, `git diff --check`, a no-screenshot Chromium DOM check for slide 9 anchors and QR/grid overlap, and both PDF export commands. The exported PDFs are compressed, so `strings` did not expose the URL directly; link-target verification came from the live Slidev DOM.
 - Made the final-slide neologisms QR image and visible `neo.academiatupi.com` label clickable to `https://neo.academiatupi.com`, preserving the restored one-resource final slide.
 - Verified with `npm run build`, generated slide count/raw-marker checks, `git diff --check`, a no-screenshot Chromium DOM check confirming both final-slide anchors and no QR/stats overlap, and both ENAPOL PDF export commands.
+
+## 2026-12-01
+
+- Prepared four complete Yale/USP presentation drafts on `codex/yale-usp-presentations-20261201`, retaining Slidev and the prior UnB/ENAPOL sources. The author confirmed the November 14 manuscript and UnB Chorus base.
+- Added a scoped shared theme, bundled Charis fonts, canonical examples, source-image components, page numbers, bibliography, actual grammar outputs, four-deck manifest, export/notes helpers, and DOM checking.
+- Delivered 21 Portuguese teaching slides, 29 historical-linguistics slides, 17 Chorus discussion slides, and 29 qualification slides, with PDFs and notes for every slide. Added classroom handouts, Beinecke speaking notes, source audits, a decision register, and qualification rehearsal/committee preparation.
+- Passed all six active web builds, four final PDF exports, 96-slide/96-note parser checks, all-page PDF rendering and visual review, final DOM checks with no geometry/image/markup flags, and `git diff --check`. Fixed review findings and retained their dispositions in the verification record.
+- The current grammar replay passed 42 output checks and five structural/annotation comparisons; the two-expression demonstration also passed. These do not establish independent historical correctness or corpus coverage.
+- Recorded exact final artifact hashes in `deliverables/december-2026/qa/manifest.json`. No dissertation changes, deployment, push, or organizer messages. See `session-handoffs/2026-12-01-yale-usp-presentations.md`.
+
+## 2026-12-03
+
+- Assessed the December branch against UnB/ENAPOL with three focused editing subtasks and cross-reviews. Identified source-poor exposition and a visual break from the author's existing work; retained the careful source/analysis/validation distinctions.
+- Revised all four editable decks (21/29/17/29 slides), shared scoped slate/ivory/gold theme, covers, source layouts, fuller worked examples, concrete student prompts, source/rehearsal comparison, and contribution framing. Reused original assets without altering them.
+- Added four dated reviews, an overall assessment, explicit short/full routes and interruption/failure scenarios. All eight route plans pass arithmetic, order, protected-evidence, asset-path, and note checks. These are modeled estimates, not human rehearsal.
+- Updated guide/source/wiki docs and added the context-rich-agent prompt in [the handoff](session-handoffs/2026-12-03-yale-usp-revision.md). New Lisa/Kevin/Claire correspondence was unavailable; no new requirements were attributed to them. The public Beinecke end time was rechecked but remains subordinate to direct organizer instructions.
+- All six web builds and 96-note extraction to `/tmp` pass, as does `git diff --check`. The Portuguese subtask passed a no-screenshot DOM check. Full-set Chromium launch was sandbox-blocked; both automatic escalation reviews timed out, and explicit permission was requested. No full revised-set visual or geometry approval is claimed.
+- Preserved tracked generated PDFs/notes/QA as December 1 snapshots and marked them stale. Export helpers now allow temporary output paths. No screenshot, new grammar replay, manuscript edit, organizer message, merge, or site deployment.
+
+## 2026-12-03 · organizer-brief alignment
+
+- Fetched origin, safely checked out the requested branch and pulled with `--ff-only` from clean `8eb7a48`; no local work was discarded.
+- Reconciled Claire's direct emails with the supplied planning synthesis in `CONFIRMED_BRIEF.md`: research talk December 8 at 9:30, 45 minutes plus discussion; Portuguese three 50-minute classes; shared Lisa/Anna class; supplied Beinecke 16:00–17:30. Contribution targets remain distinct from confirmed allocations.
+- Used three focused subtasks and audience/interruption simulations. Portuguese now starts loanword discovery with complete sentences; research follows one actual source record through access, editorial decisions, authored analysis and evaluation; Chorus opens with a printed source and provides a short contribution with optional history. Preserved the UnB style and submitted qualification scope.
+- Current counts are 21/32/17/29 with 99 notes. All 12 modeled routes, six builds, four DOM checks and four temporary PDF exports pass. PDFKit verifies page counts; direct visual acceptance and human rehearsal remain pending. No Playwright screenshots were taken.
+- Reran the two-expression demo and checked a deployed `rub` lookup through `uba` to the prayer attestation. Corrected the deck's description of UI identifiers and the separate return to source metadata/scan. The larger 42-expression replay remains dated December 1.
+- Recorded the failed Copia catalogue retrieval without inventing a shelfmark or contents. Checked the Anchieta quotation against its local digital text/crop without claiming physical folio collation.
+- Updated guides, source audits, reviews, manifest/routes, verification and wiki; added [the new handoff](session-handoffs/2026-12-03-organizer-brief-alignment.md). Current exports are in `/tmp/december-2026-brief-review/`; tracked generated artifacts remain labeled December 1 snapshots. Local previews run on ports 3040–3043.
+- No merge, deployment, organizer communication, sibling-repository edit or whole-corpus validation. Commit and push target the existing requested branch.
+
+## 2026-12-06 · Portuguese personal story and historical reading
+
+- Revised only the Portuguese deck from the author’s detailed autobiographical account and feedback: 31 slides, quick trajectory sequence, English loanword opening, UnB history, Anchieta reading, dictionary-based Portuguese examples, and visible peanut warning.
+- Removed audience-visible editorial provenance and all scripted group exercises; moved detail to comments. The former activity handout is now an optional reference sheet.
+- Three focused source subtasks verified English etymologies, dictionary/source-page evidence and readable Anchieta facsimiles; a final copy review corrected phrasing and the old-spelling key. Added scoped `.pt26` styles and literal source images with provenance.
+- Portuguese build, all route checks, 31-slide DOM/image/markup checks, temporary PDF/notes export and rendered visual inspection passed. Fixed two image-path errors caught by the first DOM pass and enlarged the paçoca source after visual review. No Playwright screenshots of slides; requested source-detail screenshots only.
+- Current guide models 34:30 speech/reading plus transitions and free time within 50 min; timing is not a human rehearsal. Preview remains http://localhost:3040/. Temporary exports: `/tmp/portuguese-review-20261206/`.
+- Updated source/brief/decision/verification/wiki docs and [new handoff](session-handoffs/2026-12-06-portuguese-personal-story.md). Other deck sources, sibling repos and tracked generated deliverables unchanged. No merge, deployment or organizer communication.
+
+## 2026-12-06 · Portuguese photographs, staged reveals and full-page reading
+
+- Reworked only Portuguese to 30 slides: consolidated biography, eight attributed real photographs, actual public Go/Tupinizando captures, sequential English/Portuguese cards and etymology reveals. Added quarar and requested place names from audited dictionary entries.
+- Expanded Anchieta to three readings from two complete pages, with hidden modern paraphrases and spelling/Latin/Tupi keys. Added accessible enlargement and tested keyboard/Esc/focus behavior. Peanut warning moved to 26.
+- Fixed the layout checker: current Slidev dev mode does not serve `/print`, so previous hidden-node geometry passes were not reliable. It now visits real numbered slides and rejects zero-sized canvases. Portuguese passed all 30; other decks were not rerun in this scope.
+- Build, all 12 route models, click/zoom regression checks, temporary PDF/notes and PDF-render review passed. Corrected a clipped source caption and focus-related shortcut failure. No Playwright screenshots of slides; requested public source captures only.
+- Modeled route: 40:25 content/reading, 2:00 transitions, 7:35 free in 50 minutes. This is not human rehearsal. Updated source/guide/wiki/verification and [new handoff](session-handoffs/2026-12-06-portuguese-visual-reveals.md); local preview 3040. Other deck sources and tracked generated artifacts unchanged; no merge/deploy/messages.
+
+## 2026-12-06 · Introductory Portuguese workshop and live-preview image fix
+
+- Renamed/reordered Portuguese as **Oficina de tupi antigo**, 32 slides: 7:40 personal introduction, then English/Portuguese words, complete indicative table and historical Portuguese. Socar/paçoca/allergy are consecutive 12–14. Added readings, new sharing/Lisa Voigt narrative and @taco_chip closing.
+- Reused Kian's own UnB/LaTeX map with metadata/history verification; captured the entire live dictionary table and inline entry; added locally licensed jundiá and bone-hook photos. Preserved the actual Lapa do Santo provenance and corrected pindaíba from the dictionary.
+- Reproduced six empty image URLs in the author's existing port 3040 server. Files were already local; restarted only the verified stale Slidev process. Extended checks to accept the actual preview URL and to block external requests/reject external image URLs for Portuguese. All 32 visible slides and keyboard/zoom checks pass there.
+- Portuguese build, all 12 route checks and temporary PDF/notes export pass. Rendered PDF inspection covered the new content. Modeled 39:00 content + 2:00 transitions + 9:00 discussion; no human-rehearsal claim. Updated [handoff](session-handoffs/2026-12-06-portuguese-workshop.md), guides, sources, brief and wiki. Other decks, generated deliverables and sibling repos unchanged; no merge/deploy/messages.
+
+## 2026-12-06 · Optional personal-video listening bonus
+
+- Added only Portuguese slide 33: portrait video and concise listening prompts after the closing. Core timing remains unchanged; personal context and 9-alqueire conversion stay in notes.
+- Kept the unlisted video ID in ignored local dev configuration and out of public source/build output. Added deliberate loading, direct fallback, and stop/reset on navigation.
+- Described variable agreement and the R-caipira/Língua Geral contact hypothesis without claiming the clip proves Tupi origin or assigning ancestry from appearance.
+- Build, 12 routes, 33-slide local DOM/assets and video lifecycle/public-bundle privacy checks pass. Actual YouTube metadata loaded, but streaming/audio remains unconfirmed after a timeout. No slide screenshots, other-deck changes, tracked-export replacement, merge, deployment or messages. See [handoff](session-handoffs/2026-12-06-portuguese-listening-bonus.md).
+
+## 2026-12-06 · Toré QR audio
+
+- Located the matching *Tupi Potiguara Kuapa* chapter page after confirming the shorter presentation lacked the QR. Decoded the book page 35 QR and downloaded its actual `Capítulo 4.mp3` unchanged.
+- Added the local 1:53 recording and manual controls on Portuguese slide 28, with pause on leaving and original-source link. Notes preserve timing with an optional short excerpt.
+- Build, modeled routes and actual offline-request-blocked browser playback/seek/navigation checks pass. Source hashes and verification are in the [handoff](session-handoffs/2026-12-06-portuguese-tore-audio.md). Other decks, tracked generated files and private-video configuration unchanged; no merge/deploy/messages.
+
+## 2026-12-06 · Portuguese publication preparation
+
+- Author authorized Pages publication and confirmed 8 December cover. Added font swap/fallback coverage, conservative compilation targets, static hash routes and corrected invalid image preloads.
+- Added fresh PDF/no-JS backup and session-only setup for the personal video on classroom computers; fixed bulk-export privacy.
+- All 33 slides pass text/layout/image checks in nine profiles; Chrome playback and private-video lifecycle pass. Firefox/WebKit playback remains unconfirmed. Updated guide/wiki and [publication handoff](session-handoffs/2026-12-06-portuguese-pages-publication.md); deployment evidence follows there.
+
+- Published source `68febbc` through Pages `ee1481c`; final live matrix checks all 33 slides in nine profiles with zero text/layout/image/script/HTTP failures. Chrome/Chromium and WebKit playback pass; Firefox audio remains unconfirmed.
+- Strengthened lazy-load waits after the first live pass and added an all-page PDF validator after discovering two error pages in the initial export. Regenerated, checked fonts/privacy/text and visually reviewed the corrected media pages; replaced the PDF in Pages `5b9c0ed`. Public URL and final artifact hashes are in the handoff. No merge or organizer messages.
+
+## 2026-12-07 · English historical-linguistics talk
+
+- Rebuilt only the research talk around Kian’s agreed title and Claire’s 45-minute departmental brief, using UnB source imagery and ENAPOL’s executable dative/request. Added the source inventory and paired-edition scope, then Studio and concrete research/publication/ML/teaching uses. Thirty timed slides, one resources screen, eight backups; complete comments and revised presenter guide.
+- Added authentic report details, an enlarged ENAPOL diagram, scoped `.hist26` layouts, and a fresh seven-output/orthography demo. Kept proposed outputs and the report’s dated baseline explicit. The Studio captures are archived native UI; signed-in current browser interaction remains unverified.
+- Passed build, all 12 route models, 39-slide DOM checks, four-profile production visibility/assets/keyboard/zoom tests, and 39-page PDF text/font validation plus render review. Fixed a missing nested image path, clipped caption, raw-code parsing error, and inline-code contrast exposed by review. No Playwright screenshots were taken.
+- Updated the brief, source audit, wiki and [handoff](session-handoffs/2026-12-07-historical-linguistics.md). Local review is port 3041; temporary exports remain outside tracked deliverables. Portuguese/Chorus/qualification sources and siblings are unchanged. No merge, deployment, or organizer messages.
+
+## 2026-12-07 · Author feedback, glosses, and formal notation
+
+- Replaced the isolated opening with project context; corrected the map to the exact Portuguese-deck asset and added cited historical/community and grammatical orientation. Preserved the corpus inventory.
+- Recast the Bettendorff boundary as a proposed comparison grounded in Navarro2012 and Barros2003. Replaced the typo example with Anchieta1595 f.11r’s actual orébe/orébo paradigm. Recorded the inspected Bettendorff orébe / stored orébo discrepancy without editing siblings.
+- Added the report’s exact tuple and an operator key before concrete code; added real annotated output, aligned clause glosses, translations for smaller examples, three actual full-clause mappings, and stronger questions. Forty-two slides; 45/30-minute modeled routes preserved and all notes updated.
+- Focused research subtasks verified citations, morphology, source identity, runtime output and operator meanings. A separate internal read-only content pass found no further substantive corrections. This is preparation, not external adjudication.
+- Build, modeled routes, 42-slide DOM, eight-output replay, PDF text/fonts and changed-page render review pass. Final browser results and remaining limits are in the [handoff](session-handoffs/2026-12-07-historical-feedback.md). Fixed a map-wrapper class collision; production deduplicates identical images, so the map check uses the exact byte hash instead of assuming a filename. No browser screenshots, merge, deployment, sibling changes, or organizer messages.
+
+## 2026-12-08 — historical talk: outputs and bootstrapping
+
+- Added the requested credentials, Tupinakyîa, reduplication, and Castilho inventory entry with source distinctions.
+- Moved the unclear passage-record diagram out; its replacement after execution shows authentic qualification source/text/features extracts, full-page enlargement, and corpus-headword lookup. Corpus products are described at the level supported by the inspected builder.
+- Defined surface/annotated realization functions explicitly, added upper-right gloss tables to both worked-clause slides, and linked the community neologism dictionary.
+- Restored the ENAPOL bootstrapping cycle in English before Studio; preserved 42-slide and 45/30-minute routes.
+- Updated the guide, source audit, browser/PDF assertions, repo map, current state, and [handoff](session-handoffs/2026-12-08-historical-outputs.md). Final verification details are recorded there.
+
+## 2026-12-08 — historical talk published
+
+- Added an English PDF fallback via `SLIDEV_HISTORICAL_PDF` and optional downloaded-PDF checks in the browser matrix.
+- Published only the historical folder and landing entry in Pages commit `ab9e0a5`; verified451 existing published files remain byte-identical.
+- GitHub Pages reports built. Live HTML and11 initial JS/CSS resources match release hashes; the downloaded42-page PDF passes text/font checks and matches its validated hash.
+- Added [publication handoff](session-handoffs/2026-12-08-historical-publication.md), updated README/wiki and publication authorization. Live browser results and transient connectivity limits are recorded in the handoff.
+- Final live matrix:42 slides in each of four browser/font profiles, zero historical display/asset/script/HTTP failures; all PDF fallback/hash checks pass. Preserved earlier connection-failure reports and documented the pre-existing UnB preload requests separately.
+
+## 2026-12-08 · Lisa class English UnB copy
+
+- Replaced only the Lisa/Chorus deck with61 translated UnB history/background slides, preserving source order, content, citations and31 uses of25 unchanged images. Updated the cover; omitted technical analysis and the broad roadmap. The author explicitly rejected timing-based cuts; the old timed source-bank routes are removed.
+- Reused UnB templates with scoped `.lisa26` fit/contrast fixes and locally bundled Average/Oswald fonts/licenses. Recovered mis-associated notes and kept editorial metadata off the audience canvas.
+- Build, rehearsal integrity, all61 notes, image/HTML parity, documented geometry/assets,61-page PDF/font/error checks and visual PDF review completed. Four browser/font profiles cover244 slide states without visibility/contrast/clipping/asset failures. The strict text-box diagnostic retains small font-metric intersections; details and the earlier optional WebKit wake-lock denial are recorded.
+- Added a complete source mapping, updated the presenter guide/brief/wiki, and preserved the earlier17-slide source bank in Git at `d98d833`. Delivered decks, tracked exports, and Pages content are unchanged. Review on port3042. [Handoff](session-handoffs/2026-12-08-lisa-unb-english.md).

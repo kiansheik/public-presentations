@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-01",
+  "scope": "Final source, PDF and extracted-note identities after all-slide review",
+  "manuscript_sha256": "407ca82693ef0172da0adb45405e2c8697656afab45c4c5bfb76336a16013598",
+  "decks": [
+    {
+      "slug": "yale-portuguese-2026",
+      "source": "decks/yale-portuguese-2026.md",
+      "source_sha256": "7415869e5cf59552d34efbdcbe64ac5b2601783b2365ab26bcb6dc805fe564fd",
+      "pdf": "deliverables/december-2026/yale-portuguese-2026.pdf",
+      "pdf_sha256": "0db22a7f4555e7e309b4a80e30bf0a299e88063115bf870c1578e10149c0c4c7",
+      "pages": 21,
+      "speaker_notes": "deliverables/december-2026/yale-portuguese-2026-speaker-notes.md",
+      "speaker_notes_sha256": "14a448fb2e230bd518bbe96a49b28f25bfd9aa52e1b9418631348518a79f21c5",
+      "speaker_note_sections": 21,
+      "layout_flags": 0
+    },
+    {
+      "slug": "yale-historical-linguistics-2026",
+      "source": "decks/yale-historical-linguistics-2026.md",
+      "source_sha256": "687cca9b8421b9278c0397bdd1d66a29def4eb355c217cae7bbb071d69a65568",
+      "pdf": "deliverables/december-2026/yale-historical-linguistics-2026.pdf",
+      "pdf_sha256": "d0b8893c019fdce97670b8bc3debff1b6c863667c50bb032e19a674797fe188d",
+      "pages": 29,
+      "speaker_notes": "deliverables/december-2026/yale-historical-linguistics-2026-speaker-notes.md",
+      "speaker_notes_sha256": "690ebdce837cb687a810c8365cb692217823dc609230fbb22d8128209d8464c9",
+      "speaker_note_sections": 29,
+      "layout_flags": 0
+    },
+    {
+      "slug": "yale-chorus-2026",
+      "source": "decks/yale-chorus-2026.md",
+      "source_sha256": "3217c0502883f0a8fee0656eb2a0f1b33bcbdf8b048878a84cc5683a48172048",
+      "pdf": "deliverables/december-2026/yale-chorus-2026.pdf",
+      "pdf_sha256": "f1625bce9402980a5f0ca25b04b8e03524905444dbdaeb9e4715d0d998e64065",
+      "pages": 17,
+      "speaker_notes": "deliverables/december-2026/yale-chorus-2026-speaker-notes.md",
+      "speaker_notes_sha256": "61a22a5875a642515899a4a6dfe973d419c7c8547271a50f3405620b83135a46",
+      "speaker_note_sections": 17,
+      "layout_flags": 0
+    },
+    {
+      "slug": "usp-qualification-2026",
+      "source": "decks/usp-qualification-2026.md",
+      "source_sha256": "38220033c513edfdb1c2ec2309c354cc2fcf06c4dfaf627ea278305d30f9e888",
+      "pdf": "deliverables/december-2026/usp-qualification-2026.pdf",
+      "pdf_sha256": "71dc3ca07cc58d5844210e5307dd2ca817c122eab45e118908ef68b340c7ee01",
+      "pages": 29,
+      "speaker_notes": "deliverables/december-2026/usp-qualification-2026-speaker-notes.md",
+      "speaker_notes_sha256": "54f715133a188d82d3e651445eec45dcefe1ada9465470b573bc95d4a2224d8f",
+      "speaker_note_sections": 29,
+      "layout_flags": 0
+    }
+  ],
+  "shared_files": {
+    "styles/december-2026.css": "cfa82b2508cf640f82bdfb1b8673ad37aa4b34a4221f4ce89eac40313c399546",
+    "decks/styles/index.css": "a8183981ecea8e78b56512a7ee41553f9bfd1c54ba7d6e0242a84b5751a91469",
+    "decks/slide-top.vue": "c51583c2d5889839885a98e71d0cb31a35672363368cd249c9c79f243168e32c",
+    "decks/components/EvidenceExample.vue": "e06f0dc926a2a00dde9189c1f9e2e9aef49935fa4887a978180925ff5df08b16",
+    "decks/components/SharedImage.vue": "f50b541f811119c659472afc1be626b82b637765ad8852a5522c91a9431e47c2",
+    "shared/december-2026/decks.json": "28d2bd9c9b974373ff198e7e7dae9cb696eccf698d5cc6475e0097e8aa213daf",
+    "shared/december-2026/demo-output.json": "cc87e700bf521f2f4492cdaf36f388aa1d753ed5d1e3a94fe49148ff596bd14c",
+    "shared/december-2026/examples.json": "e52a882f4ca3ee135f01707f115268080ec6d42754f5fcf32cca6dbcbbd6ce92",
+    "shared/december-2026/references.bib": "5b05122abb85c537cfd25c3d2b91748070a2b2624e4c227212a3ed602c80f1a2",
+    "shared/december-2026/runtime-replay.json": "617927d576f13094c893610d67526299b71c679bf95e6c2f98d5c5983c81dfca"
+  },
+  "layout_result_sha256": "f195f6c7464b234c8c1aa696a5b5eea292e31b1f7d2daf925fed7813b00097ba",
+  "total_slides": 96
+}

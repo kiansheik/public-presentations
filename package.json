@@ -18,7 +18,15 @@
     "export:oficina:pptx": "slidev export oficina-tupi-antigo.md --format pptx",
     "export:oficina:png": "slidev export oficina-tupi-antigo.md --format png",
     "export:lingua-geral:pdf": "slidev export lingua-geral-brasil.md --format pdf",
-    "export:anchieta:pdf": "slidev export anchieta-contexto.md --format pdf"
+    "export:anchieta:pdf": "slidev export anchieta-contexto.md --format pdf",
+    "build:december": "node scripts/december-2026.mjs build",
+    "export:december": "node scripts/december-2026.mjs pdf",
+    "notes:december": "node scripts/december-2026.mjs notes",
+    "demo:december": "python3 scripts/december-demo.py",
+    "dev:yale-portuguese-2026": "slidev decks/yale-portuguese-2026.md",
+    "dev:yale-historical-linguistics-2026": "slidev decks/yale-historical-linguistics-2026.md",
+    "dev:yale-chorus-2026": "slidev decks/yale-chorus-2026.md",
+    "dev:usp-qualification-2026": "slidev decks/usp-qualification-2026.md"
   },
   "dependencies": {
     "@slidev/cli": "latest",

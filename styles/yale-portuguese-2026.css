@@ -1,0 +1,155 @@
+/* Portuguese-only layouts; retain UnB's slate, ivory, gold and source-led frame. */
+.slidev-layout.pt26 .slidev-vclick-target {transition:opacity .18s ease}
+.slidev-layout.pt26 .pt-hero {font-size:44px; line-height:1.2; color:#fff1c6; margin:22px 0 30px}
+.slidev-layout.pt26 .pt-visual-story {display:grid; grid-template-columns:1.08fr 1fr; gap:44px; align-items:start}
+.slidev-layout.pt26 .pt-visual-story .lead {font-size:29px; margin-top:0}
+.slidev-layout.pt26 .pt-visual-story p {font-size:27px; margin:21px 0}
+.slidev-layout.pt26 .pt-photo {margin:0}
+.slidev-layout.pt26 .pt-photo img {width:100%; height:390px; max-height:390px; object-fit:cover; object-position:50% 50%}
+.slidev-layout.pt26 .pt-campus img {object-position:67% 50%}
+.slidev-layout.pt26 .pt-photo figcaption {font-size:14px}
+.slidev-layout.pt26 .pt-loans {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px 30px; margin:0}
+.slidev-layout.pt26 .pt-loan {margin:0; min-width:0}
+.slidev-layout.pt26 .pt-loan img {width:100%; height:139px; max-height:139px; object-fit:cover; border-radius:3px}
+.slidev-layout.pt26 .pt-cashew img {object-position:45% 60%}
+.slidev-layout.pt26 .pt-maraca img {object-fit:contain; background:#d5d5d5}
+.slidev-layout.pt26 .pt-tapir img {object-position:62% 50%}
+.slidev-layout.pt26 .pt-jaguar img {object-position:65% 50%}
+.slidev-layout.pt26 .pt-piranha img {object-position:45% 60%}
+.slidev-layout.pt26 .pt-toucan img {object-position:48% 40%}
+.slidev-layout.pt26 .pt-loan-names {display:flex; align-items:baseline; justify-content:space-between; gap:8px; margin-top:6px; white-space:nowrap}
+.slidev-layout.pt26 .pt-loan strong {font-size:29px; line-height:1.2}
+.slidev-layout.pt26 .pt-loan-names>span {font-size:21px}
+.slidev-layout.pt26 .pt-loan figcaption {font-size:11px; margin:4px 0 0; line-height:1.2; color:#c6ced1}
+.slidev-layout.pt26 .pt-loan figcaption a {color:inherit; text-decoration:none}
+.slidev-layout.pt26 .pt-loan-takeaway {font-size:23px; margin:17px 0 0; color:#fff1c6}
+.slidev-layout.pt26 .pt-channel-layout {display:grid; grid-template-columns:0.95fr 1.05fr; gap:40px; align-items:start}
+.slidev-layout.pt26 .pt-channel-layout figure {margin:30px 0 0}
+.slidev-layout.pt26 .pt-channel-layout img {width:100%; height:280px; max-height:280px; object-fit:contain}
+.slidev-layout.pt26 .pt-channel-layout p {font-size:26px}
+.slidev-layout.pt26 .pt-channel-layout blockquote {font-size:34px}
+.slidev-layout.pt26 .pt-channel-layout figcaption {font-size:16px}
+.slidev-layout.pt26 .pt-journey {position:relative; display:grid; grid-template-columns:repeat(3,1fr); gap:32px; margin:70px 0 0}
+.slidev-layout.pt26 .pt-journey>div {border-top:3px solid #dcc06a; padding-top:24px}
+.slidev-layout.pt26 .pt-step {font-family:Arial,sans-serif; font-size:20px; color:#dcc06a}
+.slidev-layout.pt26 .pt-journey p {font-size:29px; margin-top:26px}
+.slidev-layout.pt26 .pt-book-layout {display:grid; grid-template-columns:1.2fr 0.8fr; gap:48px; align-items:start}
+.slidev-layout.pt26 .pt-book-layout figure {margin:0; text-align:center}
+.slidev-layout.pt26 .pt-book-layout img {width:100%; height:430px; max-height:430px}
+.slidev-layout.pt26 .pt-conjugation {display:grid; grid-template-columns:1fr 1fr; gap:36px; margin:50px 0 45px}
+.slidev-layout.pt26 .pt-conjugation>div {border-left:3px solid #dcc06a; padding-left:28px}
+.slidev-layout.pt26 .pt-conjugation .pt-form {font-size:40px; margin:10px 0 20px}
+.slidev-layout.pt26 .pt-statement {min-height:470px; display:flex; flex-direction:column; justify-content:center; border-left:3px solid #dcc06a; padding-left:36px}
+.slidev-layout.pt26 .pt-statement h1 {font-size:52px; line-height:1.18}
+.slidev-layout.pt26 .pt-academic-path {display:flex; align-items:center; justify-content:space-between; gap:18px; margin:44px 0 0; padding-top:24px; border-top:1px solid #87948f}
+.slidev-layout.pt26 .pt-academic-path span {font-family:Arial,sans-serif; font-size:19px; color:#dcc06a}
+.slidev-layout.pt26 .pt-academic-path p {font-size:27px}
+.slidev-layout.pt26 .pt-academic-path>b {font-size:40px; color:#dcc06a}
+.slidev-layout.pt26 .pt-go-layout {display:grid; grid-template-columns:0.85fr 1.15fr; gap:40px; align-items:start}
+.slidev-layout.pt26 .pt-go-layout figure {margin:0}
+.slidev-layout.pt26 .pt-go-layout img {width:100%; height:405px; max-height:405px; object-fit:contain; object-position:top center; background:#f8f8f8}
+.slidev-layout.pt26 .pt-go-layout .lead {margin-top:0}
+.slidev-layout.pt26 .pt-go-layout p {font-size:27px}
+.slidev-layout.pt26 .pt-three-steps {display:grid; grid-template-columns:repeat(3,1fr); gap:38px; margin:55px 0 45px}
+.slidev-layout.pt26 .pt-three-steps>div {border-top:2px solid #dcc06a; padding-top:20px}
+.slidev-layout.pt26 .pt-three-steps span {font-size:29px; color:#dcc06a; font-weight:700}
+.slidev-layout.pt26 .pt-three-steps p {font-size:28px; margin-top:20px}
+.slidev-layout.pt26 .pt-interface img {height:420px; max-height:420px}
+.slidev-layout.pt26 .pt-map img {height:405px; max-height:405px}
+.slidev-layout.pt26 .pt-reading-grid {display:grid; grid-template-columns:0.94fr 1.06fr; gap:34px; align-items:start}
+.slidev-layout.pt26 .pt-reading-support p {font-size:24px; line-height:1.29; margin:14px 0}
+.slidev-layout.pt26 .pt-reading-support>div:first-child p:first-child {margin-top:0}
+.slidev-layout.pt26 .pt-reading-support .pt-reading-label {font-family:Arial,sans-serif; font-size:16px; letter-spacing:.04em; text-transform:uppercase; color:#dcc06a; margin:0 0 12px}
+.slidev-layout.pt26 .pt-reading-support .pt-reading-title {font-size:26px; color:#fff1c6}
+.slidev-layout.pt26 .pt-reading-key {border-top:1px solid #87948f; padding-top:10px; margin-top:20px}
+.slidev-layout.pt26 .pt-reading-key p {font-size:21px; margin:9px 0}
+.slidev-layout.pt26 .pt-reading-key b {color:#dcc06a}
+.slidev-layout.pt26 .pt-tupi-examples {font-style:italic; color:#fff1c6}
+.slidev-layout.pt26 .pt-evidence {display:grid; grid-template-columns:0.85fr 1.15fr; gap:40px; align-items:center; min-height:400px}
+.slidev-layout.pt26 .pt-evidence figure {margin:0}
+.slidev-layout.pt26 .pt-evidence img {width:100%; max-height:335px; object-fit:contain; object-position:left center}
+.slidev-layout.pt26 .pt-root {font-size:54px; color:#dcc06a; font-style:italic; margin:0 0 12px}
+.slidev-layout.pt26 .pt-definition {font-size:30px; margin:15px 0 25px}
+.slidev-layout.pt26 .pt-link {font-size:30px; color:#fff1c6; border-top:1px solid #87948f; padding-top:18px; margin-top:28px}
+.slidev-layout.pt26 .pt-word-parts {display:flex; align-items:center; gap:35px; margin:55px 0 40px}
+.slidev-layout.pt26 .pt-word-parts>div {flex:1}
+.slidev-layout.pt26 .pt-word-parts strong {font-size:57px; font-style:italic}
+.slidev-layout.pt26 .pt-word-parts span {display:block; font-size:25px; margin-top:15px}
+.slidev-layout.pt26 .pt-word-parts>b {font-size:38px; color:#87948f}
+.slidev-layout.pt26 .pt-result {font-size:42px; color:#fff1c6; border-top:1px solid #87948f; padding-top:25px}
+.slidev-layout.pt26 .pt-sun-layout {display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center; margin-top:30px}
+.slidev-layout.pt26 .pt-sun-scene {height:350px; position:relative; border-bottom:1px solid #87948f}
+.slidev-layout.pt26 .pt-sun {text-align:center; color:#f0d887; font-family:Arial,sans-serif; font-size:145px; line-height:1; margin:0 0 46px}
+.slidev-layout.pt26 .pt-clothesline {display:flex; justify-content:space-evenly; border-top:3px solid #87948f; padding:0 20px}
+.slidev-layout.pt26 .pt-clothesline span {display:block; width:85px; height:95px; background:#e1e5e5; border-top:5px solid #dcc06a; transform:rotate(-4deg)}
+.slidev-layout.pt26 .pt-clothesline span:nth-child(2) {height:115px; transform:rotate(3deg)}
+.slidev-layout.pt26 .pt-place-pair {display:grid; grid-template-columns:1fr 1fr; gap:48px; margin:45px 0 30px}
+.slidev-layout.pt26 .pt-place-pair>div {border-top:2px solid #dcc06a; padding-top:20px}
+.slidev-layout.pt26 .pt-place-pair h2 {font-size:37px; margin:0 0 40px}
+.slidev-layout.pt26 .pt-place-parts {font-size:31px; font-style:italic; color:#dcc06a; margin-bottom:30px}
+.slidev-layout.pt26 .pt-place-meaning {font-size:35px; color:#fff1c6; margin-top:20px}
+.slidev-layout.pt26 .pt-place-result>p:first-child {font-size:42px}
+.slidev-layout.pt26 .pt-allergy {border-left:7px solid #f0d887; padding-left:40px; margin-top:28px}
+.slidev-layout.pt26 .pt-allergy h1 {font-size:61px; color:#fff1c6; margin:24px 0 8px}
+.slidev-layout.pt26 .pt-allergy .pt-peanut {font-family:Arial,sans-serif; font-size:33px; color:#dcc06a; margin:0 0 34px}
+.slidev-layout.pt26 .pt-pira-source {margin:22px 0 0}
+.slidev-layout.pt26 .pt-pira-source img {width:700px; max-width:100%; height:55px; object-fit:contain; object-position:left center}
+.slidev-layout.pt26 .pt-pacoca-intro {display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:start; margin-top:35px}
+.slidev-layout.pt26 .pt-pacoca-source {margin:20px 0 0}
+.slidev-layout.pt26 .pt-pacoca-source img {width:100%; height:auto; max-height:100px; object-fit:contain; object-position:left center}
+
+/* Workshop sequence: full paradigms, author's map, illustrated place names. */
+.slidev-layout.pt26 .pt-reflection {font-size:31px; margin:28px 0}
+.slidev-layout.pt26 .pt-fields {font-size:26px; color:#dcc06a; margin:24px 0}
+.slidev-layout.pt26 .pt-author-map {display:grid; grid-template-columns:1.45fr .75fr; gap:38px; align-items:start}
+.slidev-layout.pt26 .pt-author-map .pt-source-open img {background:#f8f8f4; height:430px; max-height:430px}
+.slidev-layout.pt26 .pt-author-map .lead {font-size:30px; margin-top:0}
+.slidev-layout.pt26 .pt-author-map p {font-size:25px}
+.slidev-layout.pt26 .pt-conjugator-source {display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:start}
+.slidev-layout.pt26 .pt-conjugator-source .pt-source-open img {height:460px; max-height:460px}
+.slidev-layout.pt26 .pt-conjugator-context p {font-size:26px; margin:0 0 16px}
+.slidev-layout.pt26 .pt-conjugator-context .pt-source-open img {height:375px; max-height:375px}
+.slidev-layout.pt26 .pt-place-photos {margin:0; gap:40px}
+.slidev-layout.pt26 .pt-place-photos>div {padding-top:14px}
+.slidev-layout.pt26 .pt-place-photos h2 {font-size:35px; margin:0 0 12px}
+.slidev-layout.pt26 .pt-place-photos figure {margin:0}
+.slidev-layout.pt26 .pt-place-photos img {width:100%; height:165px; max-height:165px; object-fit:contain; background:#f6f4ed}
+.slidev-layout.pt26 .pt-place-photos figcaption {font-size:12px; margin:6px 0 14px; min-height:33px}
+.slidev-layout.pt26 .pt-place-photos .pt-place-parts {font-size:28px; margin:14px 0}
+.slidev-layout.pt26 .pt-place-photos .pt-place-meaning {font-size:30px; margin:12px 0}
+.slidev-layout.pt26 .pt-pindaiba {font-size:27px; border-top:1px solid #87948f; padding-top:17px; margin-top:20px; color:#fff1c6}
+.slidev-layout.pt26 .pt-reading-list {display:grid; grid-template-columns:1fr 1fr; gap:64px; margin-top:38px}
+.slidev-layout.pt26 .pt-reading-list h2 {font-size:30px; color:#dcc06a; border-top:2px solid #dcc06a; padding-top:20px}
+.slidev-layout.pt26 .pt-reading-list p {font-size:27px; margin:25px 0}
+.slidev-layout.pt26 .pt-sharing-path {margin-top:38px}
+.slidev-layout.pt26 .pt-sharing-path>div {display:grid; grid-template-columns:1fr 1.2fr; gap:30px; border-top:1px solid #87948f; padding:18px 0}
+.slidev-layout.pt26 .pt-sharing-path h2 {font-size:30px; color:#dcc06a; margin:0}
+.slidev-layout.pt26 .pt-sharing-path p {font-size:27px; margin:0}
+.slidev-layout.pt26 .pt-open-ending {border-left:3px solid #dcc06a; padding-left:32px; padding-top:14px}
+.slidev-layout.pt26 .pt-open-ending h1 {font-size:47px; line-height:1.15; margin-bottom:30px}
+.slidev-layout.pt26 .pt-open-ending .lead {font-size:30px}
+.slidev-layout.pt26 .pt-open-ending>p {font-size:26px}
+.slidev-layout.pt26 .pt-contact {display:flex; justify-content:space-between; gap:30px; border-top:1px solid #87948f; margin-top:30px; padding-top:14px}
+.slidev-layout.pt26 .pt-contact p {font-size:26px; margin:0}
+
+/* Optional classroom listening: portrait video and a few listening prompts. */
+.slidev-layout.pt26 .pt-listening-bonus {display:grid; grid-template-columns:260px 1fr; gap:58px; align-items:start; margin-top:16px}
+.slidev-layout.pt26 .pt-private-video-frame {width:242px; height:430px; background:#18262b; display:flex; align-items:center; justify-content:center}
+.slidev-layout.pt26 .pt-private-video iframe {width:100%; height:100%; border:0}
+.slidev-layout.pt26 .pt-private-video button {width:100%; height:100%; color:#f0d887; font:inherit; font-size:25px; padding:24px; cursor:pointer; background:transparent; border:1px solid #87948f}
+.slidev-layout.pt26 .pt-private-video button span {display:block; font-size:48px; margin-bottom:20px}
+.slidev-layout.pt26 .pt-private-video button:focus-visible {outline:3px solid #f0d887; outline-offset:3px}
+.slidev-layout.pt26 .pt-private-video>a {display:inline-block; font-size:19px; margin-top:10px}
+.slidev-layout.pt26 .pt-private-video-placeholder {font-size:24px; text-align:center; color:#f0d887}
+.slidev-layout.pt26 .pt-video-setup {position:absolute; inset:155px auto auto 300px; width:600px; z-index:40; background:#f5f5f5; color:#263238; padding:28px; border:2px solid #dcc06a}
+.slidev-layout.pt26 .pt-video-setup label {display:block; font-size:27px; margin-bottom:18px}
+.slidev-layout.pt26 .pt-video-setup input {display:block; width:100%; background:white; color:#263238; border:1px solid #67767c; padding:12px; font-size:22px}
+.slidev-layout.pt26 .pt-video-setup p {font-size:20px}
+.slidev-layout.pt26 .pt-video-setup button {width:auto; height:auto; padding:8px 20px; font-size:23px; color:#263238; margin-right:16px}
+.slidev-layout.pt26 .pt-listening-prompts h2 {font-size:31px; margin:10px 0 25px; color:#dcc06a}
+.slidev-layout.pt26 .pt-listening-prompts li {font-size:29px; line-height:1.35; margin-bottom:23px}
+.slidev-layout.pt26 .pt-listening-prompts .takeaway {font-size:27px; margin-top:30px}
+.slidev-layout.pt26 .pt-tore-audio {margin-top:28px; border-top:1px solid #87948f; padding-top:16px}
+.slidev-layout.pt26 .pt-tore-audio p {font-size:23px; margin:0 0 12px; color:#dcc06a}
+.slidev-layout.pt26 .pt-tore-audio audio {display:block; width:100%; height:54px}
+.slidev-layout.pt26 .pt-tore-audio a {display:inline-block; font-size:18px; margin-top:10px}

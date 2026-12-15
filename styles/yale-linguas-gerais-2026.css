@@ -1,0 +1,95 @@
+/* English copy of UnB: retain its layout and typography, with local fonts.
+   Aliases keep these font additions from changing any other presentation. */
+@font-face {
+  font-family: LisaAverage;
+  src: url('../public/assets/december-2026/fonts/Average-Regular.ttf') format('truetype');
+  font-display: swap;
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: LisaOswald;
+  src: url('../public/assets/december-2026/fonts/Oswald-Variable.ttf') format('truetype');
+  font-display: swap;
+  font-weight: 200 700;
+  font-style: normal;
+}
+.slidev-layout.oficina-unb.lisa26 {
+  --oficina-serif: LisaAverage, Georgia, 'Times New Roman', serif;
+  --oficina-heading: LisaOswald, 'Arial Narrow', Arial, sans-serif;
+}
+.slidev-layout.oficina-unb.lisa26 p,
+.slidev-layout.oficina-unb.lisa26 h1 + p {
+  opacity: 1;
+}
+.lisa26 .title-kicker { font-size: .9rem; line-height: 1.3; }
+.lisa26 .title-presenter { width: 50%; }
+.lisa26 .title-presenter-role { font-size: .92rem; }
+
+/* The theme also styles h1, blockquote and language-* (as code). Give the
+   copied UnB elements explicit scope so their intended colors win. */
+.slidev-layout.oficina-unb.lisa26 .section-divider-title {
+  color: var(--oficina-title);
+  font-size: 3.65rem;
+  line-height: .98;
+  width: 53%;
+  background: none;
+  -webkit-text-fill-color: currentColor;
+}
+.slidev-layout.oficina-unb.lisa26 blockquote {
+  background: transparent;
+  color: var(--oficina-title);
+}
+.lisa26 .amazonia-longquote p:not(.source) { color: var(--oficina-title); }
+.slidev-layout.oficina-unb.lisa26 .language-source-list {
+  background: transparent;
+  color: var(--oficina-body);
+  font-family: var(--oficina-serif);
+  font-size: inherit;
+  line-height: inherit;
+  white-space: normal;
+  padding: 0;
+  overflow: visible;
+}
+.slidev-layout.oficina-unb.lisa26 .language-source {
+  position: relative;
+  display: block;
+  padding-left: 3.6rem;
+  font-family: var(--oficina-serif);
+  line-height: 1.18;
+  white-space: normal;
+  background: transparent;
+}
+.lisa26 .language-source span { position: absolute; left: 0; top: .58rem; }
+.slidev-layout.oficina-unb.lisa26 .slide-title.title-tight { font-size: 2.2rem; }
+.lisa26 .language-case-block { top: 33.5%; }
+[data-slidev-no="4"] .lisa26 .pos-left-standard { top: 34%; }
+
+/* Keep translated witness quotations clear of the unchanged source images. */
+.lisa26 .witness-quote-panel { top: 8.5%; }
+.slidev-layout.oficina-unb.lisa26 .witness-quote-panel .quote-text {
+  font-size: 1.25rem;
+  line-height: 1.18;
+  margin-top: .5rem !important;
+}
+.lisa26 .witness-quote-panel .source { font-size: .8rem; margin-top: .5rem !important; }
+.lisa26 .witness-quote-panel ~ .pos-anchieta-main { top: 38% !important; height: 46%; }
+.lisa26 .pos-quechua-detail { top: 56.3%; }
+.lisa26 .pos-nahuatl-main { height: 72.3%; }
+.lisa26 .collage-guarani { height: 49.1%; }
+.lisa26 .collage-tupi { height: 26.5%; }
+
+/* The two complete manuscript pages must fit the grid's fixed canvas. */
+.lisa26 .distribution-map-slide > section[style] {
+  grid-template-rows: minmax(0, 1fr);
+  padding: 24px;
+  box-sizing: border-box;
+}
+.lisa26 .distribution-map-slide > section[style] > img { min-height: 0; max-height: 100%; }
+.lisa26 .name-sequence-grid { bottom: 18%; }
+.lisa26 .name-sequence-card { font-size: .82rem; line-height: 1.18; }
+.lisa26 .name-sequence-card strong { font-size: .93rem; line-height: 1.12; min-height: 0; }
+.lisa26 .name-sequence-card p { line-height: 1.18; }
+.lisa26 .name-sequence-source { font-size: .65rem; }
+.lisa26 .name-timeline-note { bottom: 5%; }
+.lisa26 .ms1089-slide .slide-title { top: 12%; font-size: 2.28rem; }

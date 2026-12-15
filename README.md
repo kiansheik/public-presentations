@@ -1,5 +1,9 @@
 # Public Presentations
 
+## December 2026 Yale and USP presentations
+
+The four complete December decks, PDFs, shared examples, presenter notes, classroom handouts, and qualification preparation guide are indexed in [DECEMBER_2026.md](DECEMBER_2026.md). See [SOURCE_MAP.md](SOURCE_MAP.md) for provenance and [REVIEW.md](REVIEW.md) for the remaining author decisions.
+
 Repositório de apresentações públicas em Slidev. A ideia é manter cada apresentação como um deck editável, com textos em Markdown/HTML, estilos versionados e imagens locais em `public/assets/`.
 
 O deck principal atual é [decks/oficina-unb.md](./decks/oficina-unb.md), uma recriação editável da oficina UnB a partir dos arquivos exportados do Google Slides. O texto continua em Markdown/HTML editável, e as imagens são assets locais extraídos do PPTX.
@@ -88,7 +92,7 @@ npm run export:anchieta:pdf
 - `decks/components/` — componentes Vue disponíveis para decks dentro de `decks/`
 - `decks/styles/index.css` — entrada global de CSS para decks dentro de `decks/`
 - `scripts/build-all.mjs` — build multi-deck para GitHub Pages
-- `.github/workflows/deploy.yml` — deploy de `dist` via GitHub Actions
+- `.github/workflows/deploy.yml` — verificação de build; publicação pela branch `gh-pages`
 - `components/` — componentes Vue dos decks antigos na raiz
 - `styles/oficina-unb.css` — estilo fiel ao visual do Google Slides original
 - `styles/custom.css` — estilo dos decks iniciais de rascunho
@@ -148,3 +152,43 @@ Se ajustar esse deck, prefira mudar as classes/variáveis em `styles/oficina-unb
 6. Adicione o deck ao array `decks` em `scripts/build-all.mjs`.
 7. Adicione scripts `dev:<slug>` e `export:<slug>:pdf` em `package.json` se forem úteis.
 8. Rode `npm run build` antes de publicar.
+
+## Publicação testada para sala de aula
+
+O build usa rotas com `#` para abrir e recarregar slides diretamente no GitHub Pages. Para publicar apenas a oficina de português e as duas apresentações já públicas, sem incluir os outros rascunhos de dezembro:
+
+```sh
+DECEMBER_OUTPUT_DIR=/tmp/portuguese-release node scripts/december-2026.mjs pdf yale-portuguese-2026
+SLIDEV_DECKS=yale-portuguese-2026,oficina-unb,enapol-2026-executable-grammar \
+SLIDEV_PORTUGUESE_PDF=/tmp/portuguese-release/yale-portuguese-2026.pdf npm run build
+```
+
+No macOS, validar todas as páginas, fontes e privacidade antes do build: `swift -module-cache-path /tmp/presentations-swift-cache scripts/check-portuguese-pdf.swift /tmp/portuguese-release/yale-portuguese-2026.pdf`. O teste lê o identificador pessoal do arquivo local ignorado; nunca o copia para a saída.
+
+O PDF é copiado para `yale-portuguese-2026/oficina-tupi-antigo.pdf`; a página inicial e a tela anterior à inicialização do aplicativo oferecem esse plano de reserva. Os exports antigos em `deliverables/` não são usados nessa publicação.
+
+Servir `dist` sob `/public-presentations/` em um servidor estático, sem redirecionamento de SPA. Instalar Firefox e WebKit de teste com `node node_modules/playwright-core/cli.js install firefox webkit` (ou usar `PLAYWRIGHT_BROWSERS_PATH` para um diretório temporário). A matriz usa também o Chrome instalado:
+
+```sh
+PUBLISHED_DECK_URL=http://127.0.0.1:4177/public-presentations/yale-portuguese-2026/ node scripts/check-published-portuguese.mjs
+PUBLISHED_DECK_URL=http://127.0.0.1:4177/public-presentations/yale-portuguese-2026/ node scripts/check-portuguese-video.mjs
+```
+
+A matriz verifica todos os slides em perfis de navegador, fontes bloqueadas, modo escuro, alto contraste e telas diferentes, além de revelações, recarga e áudio. Repetir os testes sobre o URL público após a publicação. Um alvo de compilação antigo não significa que todas as versões antigas foram executadas; registrar versões efetivamente testadas no handoff.
+
+No slide 33, **Preparar vídeo** permite colar o link pessoal no computador da sala. Ele fica somente na aba (`sessionStorage`), não no endereço, no build público ou no PDF. O arquivo local ignorado continua disponível para desenvolvimento.
+
+### Historical linguistics publication
+
+The English Yale talk is published at `https://kiansheik.io/public-presentations/yale-historical-linguistics-2026/`. Its direct slide links use hashes, for example `#/23`. The landing page and initial loading screen offer `auto-gloss-yale-2026.pdf` as an offline fallback.
+
+Build only this authorized deck using a current, checked PDF:
+
+```sh
+SLIDEV_DECKS=yale-historical-linguistics-2026 \
+SLIDEV_HISTORICAL_PDF=/tmp/yale-historical-review-20261208/yale-historical-linguistics-2026.pdf npm run build
+```
+
+For an additive release, copy only the resulting historical directory and its landing-page entry into a clean, up-to-date Pages worktree. Preserve the published Portuguese, UnB, and ENAPOL files. Do not replace the entire Pages tree with this one-deck build or include the unpublished Chorus/qualification drafts.
+
+Run `scripts/check-historical-browser.mjs` against the local release and then the public URL using `HISTORICAL_DECK_URL`. Set `HISTORICAL_PDF_SHA256` to the verified PDF hash to check the no-JavaScript fallback and downloaded bytes in each browser profile. See the December8 publication handoff for exact release identity and results.
