@@ -1,5 +1,7 @@
 # Yale and USP presentations · December 2026
 
+**8 December Lisa revision:** [Old Tupi and línguas gerais](decks/yale-chorus-2026.md) is the full English copy of UnB’s selected history/background:61 slides, unchanged source images/content, technical analyses omitted, and no timing-based cuts. [Local preview](http://localhost:3042/) · [guide](notes/december-2026/chorus-presenter.md) · [handoff](docs/agent/session-handoffs/2026-12-08-lisa-unb-english.md). This revision is not published. The historical talk was published and successfully delivered; [its publication handoff](docs/agent/session-handoffs/2026-12-08-historical-publication.md) supersedes the older unpublished status below.
+
 **7 December historical talk revision:** [Auto-gloss](decks/yale-historical-linguistics-2026.md) now follows the agreed English title and 45-minute departmental brief: archive and paired corpus, cited language profile, formal model/operator key, glossed ENAPOL analysis, Studio, then research/training/edition/teaching uses. **33 timed slides + resources + eight backups.** [Review locally](http://localhost:3041/) · [presenter view](http://localhost:3041/presenter/) · [guide](notes/december-2026/historical-linguistics-notes.md) · [handoff](docs/agent/session-handoffs/2026-12-07-historical-feedback.md). The user has delivered today’s presentations; Portuguese is unchanged. This research revision has not been deployed.
 
 **6 December Portuguese workshop revision:** [Oficina de tupi antigo — 32 slides + listening bonus](decks/yale-portuguese-2026.md). A 7:40 personal introduction leads into English/Portuguese words, the complete indicative table and historical Portuguese reading. The ending includes further reading, sharing work in progress and @taco_chip. [Open the verified local preview](http://localhost:3040/) or read the [current handoff](docs/agent/session-handoffs/2026-12-06-portuguese-workshop.md). An optional [personal-video bonus](http://localhost:3040/33) follows the closing; its unlisted address is kept local. [Bonus handoff](docs/agent/session-handoffs/2026-12-06-portuguese-listening-bonus.md). The other three deck sources remain unchanged.
@@ -16,7 +18,7 @@ The package includes four editable Slidev presentations, presenter guides, two c
 |---|---|---|---|
 | Portuguese classes, 7 December | [Teaching deck](deliverables/december-2026/yale-portuguese-2026.pdf) | [Markdown](decks/yale-portuguese-2026.md) | 32 core + 1 optional bonus; 39:00 modeled content, 2:00 transitions, 9:00 open discussion within 50 min |
 | Historical linguistics, 8 December | [Research deck](deliverables/december-2026/yale-historical-linguistics-2026.pdf) | [Markdown](decks/yale-historical-linguistics-2026.md) | 33 timed + resources + 8 discussion backups; 42 min content + 1 min transitions + 2 min reserve |
-| Multilingual Encounters, 8 December | [Chorus discussion](deliverables/december-2026/yale-chorus-2026.pdf) | [Markdown](decks/yale-chorus-2026.md) | 17 selectable source slides; prepare 12 min, with 10/15/25-min alternatives only if useful or invited |
+| Multilingual Encounters, 8 December | Current local review: `http://localhost:3042/`; tracked PDF is the old source bank | [English UnB background](decks/yale-chorus-2026.md) | 61 copied/translated history slides; no timing-based cuts; author chooses where to stop |
 | USP qualification, 16 December | [Qualification deck](deliverables/december-2026/usp-qualification-2026.pdf) | [Markdown](decks/usp-qualification-2026.md) | 23 core + 6 supplements; 28:15 modeled including transitions; 20-min cut |
 
 The qualification duration is a rehearsal choice. The consulted Linguistics programme rules do not specify oral presentation length. Confirm the expected duration locally before final rehearsal.
@@ -24,7 +26,7 @@ The qualification duration is a rehearsal choice. The consulted Linguistics prog
 Local previews started for this review (they require the local processes to remain running):
 
 - [Portuguese workshop](http://localhost:3040/) · [research talk](http://localhost:3041/)
-- [Chorus, starting with the printed page](http://localhost:3042/4) · [qualification](http://localhost:3043/)
+- [Lisa’s class: Old Tupi and línguas gerais](http://localhost:3042/) · [qualification](http://localhost:3043/)
 
 Use `/presenter/` on the same port for notes. To restart the four previews, run the commands below in separate terminals.
 
@@ -32,8 +34,8 @@ Use `/presenter/` on the same port for notes. To restart the four previews, run 
 
 - [Portuguese presenter guide](notes/december-2026/portuguese-presenter.md) and [word and source sheet](notes/december-2026/portuguese-activity-handout.md).
 - [Historical linguistics guide, full references, and demo instructions](notes/december-2026/historical-linguistics-notes.md).
-- [Chorus presenter guide and full media credits](notes/december-2026/chorus-presenter.md) and [ten-minute preparatory reading](notes/december-2026/chorus-handout.md).
-- [Beinecke speaking notes](notes/december-2026/beinecke.md), reusing selected Chorus slides.
+- [Lisa’s class guide and UnB source mapping](notes/december-2026/chorus-presenter.md). The [earlier Chorus handout](notes/december-2026/chorus-handout.md) remains separate.
+- [Earlier Beinecke speaking notes](notes/december-2026/beinecke.md); their slide references belong to the former Chorus source bank, preserved in Git at `d98d833`.
 - [Qualification preparation, likely committee questions, evidence-based responses, and rehearsal plan](notes/december-2026/qualification-preparation.md).
 - [Current delivery brief](notes/december-2026/CONFIRMED_BRIEF.md), [Portuguese brief review](notes/december-2026/review-portuguese-brief-20261203.md), [research brief review](notes/december-2026/review-historical-brief-20261203.md), and [Chorus brief review](notes/december-2026/review-chorus-brief-20261203.md).
 - [Source map](SOURCE_MAP.md), [remaining decisions](REVIEW.md), and [validation record](notes/december-2026/VERIFICATION.md).

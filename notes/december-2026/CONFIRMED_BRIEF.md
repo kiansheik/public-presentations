@@ -10,6 +10,10 @@ This is a concise requirements record, not a transcript of private correspondenc
 | Beinecke, Tuesday 8 December | **16:00–17:30, Room 38/39**, shared with Lisa, Anna, and Erika in the supplied plan. | Prepare a five-minute account of linguistic contribution and one decision. This is a preparation target, not a confirmed exclusive allocation. No separate deck. |
 | USP qualification, Wednesday 16 December | Portuguese; expected oral duration still to confirm. Submitted November 14 manuscript remains the academic anchor. | Preserve the research argument, results and limits, and completion plan. Maintain a 30-minute preparation route and an explicit 20-minute alternative. |
 
+## Lisa’s class update supplied by Kian on 8 December
+
+This supersedes the earlier lyric/performance source-bank plan for this class. Lisa has her own Chorus Brasilicus slides and asks Kian for the general history of Tupi and línguas gerais. Kian explicitly requests copying and translating the existing UnB background slides into **English**, preserving their content and images, fixing the cover and formatting, and omitting technical linguistic analyses. He explicitly rejects timing-based cuts: keep the sequence available and let him decide where to stop. The resulting 61 slides have no modeled duration or mandatory completion route. The previously proposed 12-minute contribution and unconfirmed-language item are no longer current requirements. See [current guide](chorus-presenter.md).
+
 ## Historical talk update supplied by Kian on 7 December
 
 The author’s 3 December reply fixes the title as **Auto-gloss: Executable Linguistic Representations. A Research Framework and an Old Tupi Implementation.** English; about 45 minutes before discussion; 8 December at 9:30, 37 Hillhouse G-08. Begin with historical sources and corpus building, then show how computation develops and tests grammatical analysis. Include the actual source inventory, ENAPOL examples, qualification-report evidence, and Studio toward the end. Explain applications to research, generated material, multiple orthographies, and future training data without claiming all proposed uses are finished. Invite criticism before the 16 December qualification. Kian reports that today’s presentations went well; this revision changes only the historical talk, with the successful Portuguese material as the visual precedent. Current route after author feedback: 33 timed slides + resources + eight backups; 42 minutes content, one minute transitions, two minutes reserve.
@@ -30,7 +34,7 @@ The class times and 50-minute duration stand. The author supplied his full perso
 
 ## Still requiring author or organizer information
 
-1. Lisa's spoken language and how the conversation will be shared with Anna. English source slides remain usable; original Tupi and Portuguese stay intact.
+1. The entry cue and sharing of the class conversation remain flexible. English and the UnB background scope are confirmed by Kian’s 8 December instruction; no duration confirmation is needed to prepare this translation.
 2. A real CELPE-Bras detail or anecdote if Kian wants to include one. The suggestion to mention it does not establish a result, date, or remembered experience.
 3. Exact selected media excerpts and room playback. They are optional and must not expand the fixed teaching/research allocations.
 4. USP oral duration. Yale feedback can refine explanations and evaluation questions; it does not authorize changing the submitted project's scope.

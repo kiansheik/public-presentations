@@ -2,6 +2,16 @@
 
 Last updated: 2026-12-08
 
+## December 8 Lisa class: English UnB history
+
+The author reports the historical talk went well and has moved work to Lisa’s class. **Only the Lisa deck is revised:** `decks/yale-chorus-2026.md` now contains61 English slides copied from UnB’s history/background sequence, preserving all31 image uses (25 distinct assets), citations, and source order. Source selection:1,3–35,37–55,60–67. Technical paradigms/negation/prayer analysis and the full-workshop roadmap are omitted. Lisa has her own Chorus slides. **No timing-based cuts or modeled speaking route:** Kian chooses where to stop.
+
+Review **http://localhost:3042/** · [presenter view](http://localhost:3042/presenter/) · [guide](../../notes/december-2026/chorus-presenter.md) · [source mapping](../../notes/december-2026/lisa-unb-translation-20261208.md) · [handoff](session-handoffs/2026-12-08-lisa-unb-english.md). Temporary61-page PDF/notes: `/tmp/lisa-unb-review-20261208/`. Original UnB layouts are reused with `.lisa26` formatting fixes and locally bundled Average/Oswald aliases. The previous17-slide Chorus bank remains in Git at `d98d833`; its old numbered routes no longer apply.
+
+Build,61-note/source parity, documented geometry/assets check, and PDF text/font/error checks pass. Across244 slide/profile combinations (Chrome, Firefox, WebKit, blocked-font projector), no missing images, invisible text, contrast failures, canvas clipping, local HTTP failures, or final script errors remain. The additional strict overlap diagnostic retains font line-box intersections; rendered PDF review found no colliding painted text. An earlier WebKit error was traced to optional screen wake-lock denial. Full details and temporary reports are in the handoff. No Playwright screenshots were taken.
+
+The delivered Portuguese/historical talks, original UnB/ENAPOL, qualification source, tracked exports, and Pages publication remain unchanged. This Lisa revision is for local/source-branch review; it has **not** been published to Pages. Four December sources now total33+42+61+29=165 slides.
+
 ## December 8 historical talk published
 
 The author explicitly authorized publishing the English historical talk. **Live:** [presentation](https://kiansheik.io/public-presentations/yale-historical-linguistics-2026/) · [PDF backup](https://kiansheik.io/public-presentations/yale-historical-linguistics-2026/auto-gloss-yale-2026.pdf). Pages commit **ab9e0a5** is built; content source **4144abb**, PDF-fallback support **2c34b70**. The landing links four authorized decks. All451 files from Portuguese, UnB, and ENAPOL remain unchanged; Chorus and qualification are excluded.

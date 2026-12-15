@@ -19,15 +19,9 @@
     },
     {
       "slug": "yale-chorus-2026",
-      "expectedSlides": 17,
-      "routes": [
-        {"name": "12-minute prepared class contribution", "budgetSeconds": 720, "segments": [{"slides": [4], "seconds": 120}, {"slides": [5], "seconds": 150}, {"slides": [6], "seconds": 150}, {"slides": [7], "seconds": 150}, {"slides": [14], "seconds": 60}], "transitionSeconds": 40, "bufferSeconds": 50, "requiredSlides": [4, 5, 6, 7, 14]},
-        {"name": "10-minute prepared class contribution", "budgetSeconds": 600, "segments": [{"slides": [4], "seconds": 120}, {"slides": [5], "seconds": 150}, {"slides": [6], "seconds": 150}, {"slides": [14], "seconds": 60}], "transitionSeconds": 30, "bufferSeconds": 90, "requiredSlides": [4, 5, 6, 14]},
-        {"name": "15-minute invited source comparison", "budgetSeconds": 900, "segments": [{"slides": [4], "seconds": 120}, {"slides": [5], "seconds": 150}, {"slides": [6], "seconds": 150}, {"slides": [7], "seconds": 150}, {"slides": [8], "seconds": 180}, {"slides": [14], "seconds": 60}], "transitionSeconds": 50, "bufferSeconds": 40, "requiredSlides": [4, 5, 6, 7, 8, 14]},
-        {"name": "25-minute invited source and listening module", "budgetSeconds": 1500, "segments": [{"slides": [4], "seconds": 120}, {"slides": [5], "seconds": 150}, {"slides": [6], "seconds": 150}, {"slides": [7], "seconds": 150}, {"slides": [8], "seconds": 180}, {"slides": [9], "seconds": 90}, {"slides": [10], "seconds": 90}, {"slides": [11], "seconds": 180}, {"slides": [14], "seconds": 60}], "transitionSeconds": 80, "bufferSeconds": 250, "requiredSlides": [4, 5, 6, 7, 8, 10, 11, 14]},
-        {"name": "5-minute prepared Beinecke contribution", "budgetSeconds": 300, "segments": [{"slides": [4], "seconds": 75}, {"slides": [6], "seconds": 90}, {"slides": [10], "seconds": 60}, {"slides": [14], "seconds": 30}], "transitionSeconds": 30, "bufferSeconds": 15, "requiredSlides": [4, 6, 10, 14]},
-        {"name": "3-minute prepared Beinecke contribution", "budgetSeconds": 180, "segments": [{"slides": [4], "seconds": 45}, {"slides": [6], "seconds": 75}, {"slides": [14], "seconds": 30}], "transitionSeconds": 20, "bufferSeconds": 10, "requiredSlides": [4, 6, 14]}
-      ]
+      "expectedSlides": 61,
+      "basis": "Author requests the complete translated UnB history/background sequence, without timing-based cuts. The author will choose where to stop; Lisa has her own Chorus Brasilicus slides.",
+      "routes": []
     },
     {
       "slug": "usp-qualification-2026",

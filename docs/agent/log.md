@@ -300,3 +300,10 @@
 - GitHub Pages reports built. Live HTML and11 initial JS/CSS resources match release hashes; the downloaded42-page PDF passes text/font checks and matches its validated hash.
 - Added [publication handoff](session-handoffs/2026-12-08-historical-publication.md), updated README/wiki and publication authorization. Live browser results and transient connectivity limits are recorded in the handoff.
 - Final live matrix:42 slides in each of four browser/font profiles, zero historical display/asset/script/HTTP failures; all PDF fallback/hash checks pass. Preserved earlier connection-failure reports and documented the pre-existing UnB preload requests separately.
+
+## 2026-12-08 · Lisa class English UnB copy
+
+- Replaced only the Lisa/Chorus deck with61 translated UnB history/background slides, preserving source order, content, citations and31 uses of25 unchanged images. Updated the cover; omitted technical analysis and the broad roadmap. The author explicitly rejected timing-based cuts; the old timed source-bank routes are removed.
+- Reused UnB templates with scoped `.lisa26` fit/contrast fixes and locally bundled Average/Oswald fonts/licenses. Recovered mis-associated notes and kept editorial metadata off the audience canvas.
+- Build, rehearsal integrity, all61 notes, image/HTML parity, documented geometry/assets,61-page PDF/font/error checks and visual PDF review completed. Four browser/font profiles cover244 slide states without visibility/contrast/clipping/asset failures. The strict text-box diagnostic retains small font-metric intersections; details and the earlier optional WebKit wake-lock denial are recorded.
+- Added a complete source mapping, updated the presenter guide/brief/wiki, and preserved the earlier17-slide source bank in Git at `d98d833`. Delivered decks, tracked exports, and Pages content are unchanged. Review on port3042. [Handoff](session-handoffs/2026-12-08-lisa-unb-english.md).
